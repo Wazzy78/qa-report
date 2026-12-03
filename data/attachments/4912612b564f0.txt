@@ -1,0 +1,75 @@
+RESPONSE
+STATUS: 200
+TIME: 979ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:04:41 GMT
+  Content-Type: application/json
+  Content-Length: 978
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 7c402e6b60c94e00
+
+BODY:
+{
+  "pages_count": 18826,
+  "items_count": 94129,
+  "current_page": 1,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/account/user/?page=2&page_size=5",
+  "previous": null,
+  "results": [
+    {
+      "id": 567153,
+      "username": "qa_user_a",
+      "avatar": null,
+      "balance": 50000000,
+      "is_active": true,
+      "is_verified": false,
+      "date_joined": "2026-12-03T02:45:29.042528+05:00"
+    },
+    {
+      "id": 567152,
+      "username": "business-qa_realtor",
+      "avatar": null,
+      "balance": 50000000,
+      "is_active": true,
+      "is_verified": false,
+      "date_joined": "2026-12-03T02:38:37.821719+05:00"
+    },
+    {
+      "id": 567151,
+      "username": "business-qa_agency_admin",
+      "avatar": null,
+      "balance": 49971000,
+      "is_active": true,
+      "is_verified": false,
+      "date_joined": "2026-12-03T02:38:37.614375+05:00"
+    },
+    {
+      "id": 567148,
+      "username": "qa_moderator",
+      "avatar": null,
+      "balance": 50000000,
+      "is_active": true,
+      "is_verified": true,
+      "date_joined": "2026-12-03T02:38:36.925479+05:00"
+    },
+    {
+      "id": 567147,
+      "username": "qa_user_b",
+      "avatar": null,
+      "balance": 49956000,
+      "is_active": true,
+      "is_verified": false,
+      "date_joined": "2026-12-03T02:38:36.652662+05:00"
+    }
+  ]
+}

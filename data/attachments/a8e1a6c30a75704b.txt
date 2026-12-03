@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 201
+TIME: 577ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:11:34 GMT
+  Content-Type: application/json
+  Content-Length: 179
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: faee4219fda847c5
+
+BODY:
+{
+  "id": 143,
+  "slug": "qa-autotest-ksgmbaai",
+  "name_uz": "[QA autotest] category xzowtr",
+  "name_ru": null,
+  "name_en": null,
+  "order": 999,
+  "cover_image": null,
+  "is_active": false,
+  "article_count": 0
+}

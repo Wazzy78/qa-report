@@ -1,0 +1,14 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/members/invite/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 26
+
+BODY:
+{
+  "phone": "+99***"
+}

@@ -1,0 +1,14 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/account/user/567147/block/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 11
+
+BODY:
+{
+  "type": 1
+}

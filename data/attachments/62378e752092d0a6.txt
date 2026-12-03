@@ -1,0 +1,15 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/account/user/update/phone/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 65
+
+BODY:
+{
+  "verification_token": "qa-2***"
+}

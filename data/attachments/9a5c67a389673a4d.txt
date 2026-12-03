@@ -1,0 +1,10 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/members/invites/999999999/cancel/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 0

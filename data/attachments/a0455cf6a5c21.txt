@@ -1,0 +1,14 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/settings/plan/999999999/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 13
+
+BODY:
+{
+  "name": "x"
+}

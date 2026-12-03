@@ -1,0 +1,3 @@
+banner_type: standard
+platform: None
+size: None

@@ -1,0 +1,16 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/reported/617430/update/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 33
+
+BODY:
+{
+  "is_checked": true,
+  "status": 6
+}

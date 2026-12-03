@@ -1,0 +1,16 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/payment/generate_link/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 31
+
+BODY:
+{
+  "amount": 5000,
+  "provider": 3
+}

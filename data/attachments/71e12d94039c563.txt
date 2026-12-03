@@ -1,0 +1,250 @@
+RESPONSE
+STATUS: 200
+TIME: 658ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:13:45 GMT
+  Content-Type: application/json
+  Content-Length: 3459
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 7ddb66bb587d4792
+
+BODY:
+{
+  "pages_count": 3,
+  "items_count": 22,
+  "current_page": 1,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/billing/plan/bought/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 33760,
+      "plan": {
+        "id": 2685,
+        "name": "[QA autotest] plan ruhuqe"
+      },
+      "announcement": {
+        "id": 617379,
+        "title": "[QA autotest] buy request wigklp",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1849,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T11:57:44.912247+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T11:57:44.868249+05:00"
+    },
+    {
+      "id": 33759,
+      "plan": {
+        "id": 2677,
+        "name": "[QA autotest] plan fdfals"
+      },
+      "announcement": {
+        "id": 617283,
+        "title": "[QA autotest] buy request elxwri",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1848,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:47:37.900140+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:47:37.888338+05:00"
+    },
+    {
+      "id": 33758,
+      "plan": {
+        "id": 2668,
+        "name": "[QA autotest] plan qjkhue"
+      },
+      "announcement": {
+        "id": 617143,
+        "title": "[QA autotest] buy request tvtpls",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1847,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:39:36.603091+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:39:36.585093+05:00"
+    },
+    {
+      "id": 33757,
+      "plan": {
+        "id": 2659,
+        "name": "[QA autotest] plan oxtzrs"
+      },
+      "announcement": {
+        "id": 617099,
+        "title": "[QA autotest] buy request rpftzp",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1846,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:38:31.205017+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:38:31.188728+05:00"
+    },
+    {
+      "id": 33756,
+      "plan": {
+        "id": 2641,
+        "name": "[QA autotest] plan ccmrki"
+      },
+      "announcement": {
+        "id": 617040,
+        "title": "[QA autotest] buy request itvnba",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1845,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:33:26.926461+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:33:26.907182+05:00"
+    },
+    {
+      "id": 33755,
+      "plan": {
+        "id": 2632,
+        "name": "[QA autotest] plan fserxo"
+      },
+      "announcement": {
+        "id": 616949,
+        "title": "[QA autotest] buy request qkxlfk",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1844,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:28:40.571004+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:28:40.558642+05:00"
+    },
+    {
+      "id": 33754,
+      "plan": {
+        "id": 2623,
+        "name": "[QA autotest] plan nfrsme"
+      },
+      "announcement": {
+        "id": 616945,
+        "title": "[QA autotest] buy request nubfjd",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1843,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:28:12.208523+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:28:12.188894+05:00"
+    },
+    {
+      "id": 33753,
+      "plan": {
+        "id": 2614,
+        "name": "[QA autotest] plan bpboqm"
+      },
+      "announcement": {
+        "id": 616927,
+        "title": "[QA autotest] buy request rmlrvt",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1842,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:27:37.012853+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:27:36.989570+05:00"
+    },
+    {
+      "id": 33752,
+      "plan": {
+        "id": 2605,
+        "name": "[QA autotest] plan nczouo"
+      },
+      "announcement": {
+        "id": 616906,
+        "title": "[QA autotest] buy request deofhe",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1841,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T10:27:04.883476+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T10:27:04.856770+05:00"
+    },
+    {
+      "id": 33751,
+      "plan": {
+        "id": 2596,
+        "name": "[QA autotest] plan fwzoyp"
+      },
+      "announcement": {
+        "id": 616826,
+        "title": "[QA autotest] buy request cupcog",
+        "is_valid": false
+      },
+      "subscriptions": [
+        {
+          "id": 1840,
+          "type": 3,
+          "type_display": "Raise",
+          "expiry_date": "2026-12-04T09:07:34.915060+05:00"
+        }
+      ],
+      "price": 2000,
+      "activated_at": "2026-12-03T09:07:34.898357+05:00"
+    }
+  ]
+}

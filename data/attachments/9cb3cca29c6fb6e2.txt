@@ -1,0 +1,9 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/payment/click/complete/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/x-www-form-urlencoded
+  Accept-Language: en
+  Content-Length: 0

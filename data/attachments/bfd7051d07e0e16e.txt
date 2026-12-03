@@ -1,0 +1,9 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/payment/octo/notify/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 2

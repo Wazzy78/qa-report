@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 409
+TIME: 197ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:01:55 GMT
+  Content-Type: application/json
+  Content-Length: 146
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: DELETE, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: dfbc9aed1a4b4f89
+
+BODY:
+{
+  "message": "The ***",
+  "message_key": "cannot_remove_master",
+  "errors": {},
+  "exception_class": "ConflictException"
+}

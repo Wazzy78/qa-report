@@ -1,0 +1,34 @@
+RESPONSE
+STATUS: 201
+TIME: 570ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:16:29 GMT
+  Content-Type: application/json
+  Content-Length: 173
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 740b73941a374a57
+
+BODY:
+{
+  "id": 323,
+  "name": "[QA autotest] filter",
+  "summary": "Apartment",
+  "new_count": 0,
+  "filters": {
+    "category": [
+      8
+    ],
+    "price_from": "329000"
+  },
+  "created_at": "2026-12-03T12:16:29.553062+05:00"
+}

@@ -1,0 +1,22 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/service/consultation/application/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 176
+
+BODY:
+{
+  "full_name": "[QA ***",
+  "phone": "+99***",
+  "goal": 1,
+  "property_type": 16,
+  "region": 451,
+  "price_from": 2000,
+  "price_to": 1000,
+  "currency": 1
+}

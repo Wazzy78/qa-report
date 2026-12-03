@@ -1,0 +1,231 @@
+RESPONSE
+STATUS: 200
+TIME: 246ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:55:13 GMT
+  Content-Type: application/json
+  Content-Length: 5177
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 247120080e85449e
+
+BODY:
+{
+  "page": 1,
+  "total_pages": 21,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/?category=8&page=2",
+  "previous": null,
+  "total_count": 2028,
+  "filtered_count": 126,
+  "results": [
+    {
+      "id": 548971,
+      "title": "Продаётся 2 комнатная квартира в Новостройке!!!",
+      "created_by": {
+        "id": 562955,
+        "username": "zastroishchika_1",
+        "first_name": "За***",
+        "last_name": "Кап***",
+        "full_name": "Заст***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "57000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": 3,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016298.webp",
+      "ads_at": "2026-07-06T18:19:13.830644+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    },
+    {
+      "id": 561139,
+      "title": "Квартира сотилади",
+      "created_by": {
+        "id": 562955,
+        "username": "zastroishchika_1",
+        "first_name": "За***",
+        "last_name": "Кап***",
+        "full_name": "Заст***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "57000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": 3,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/65eaf391551f4bebaf109a50b6ddf3a8.webp",
+      "ads_at": "2026-07-06T18:18:47.978839+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    },
+    {
+      "id": 355704,
+      "title": "Чиланзор 13 кв 2*3/1/5",
+      "created_by": {
+        "id": 564326,
+        "username": "aziz_4645",
+        "first_name": "А***",
+        "last_name": "***",
+        "full_name": "А***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/ed47e14e50c94df8a504656552c1904e.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "61800.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/17/95ddb00dda8341eb9eea9f7343ea9052.webp",
+      "ads_at": "2026-05-17T22:39:43.106114+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Chilonzor tumani"
+    },
+    {
+      "id": 227582,
+      "title": "Жарарик 299 мактаб5/1/7200кв140000 Санузел 2 таМебель техникаси билан",
+      "created_by": {
+        "id": 554507,
+        "username": "nazar_1",
+        "first_name": "N***",
+        "last_name": "***",
+        "full_name": "N***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_D2Y66br.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "140000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/6284.webp",
+      "ads_at": "2026-02-08T12:28:39.096420+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    },
+    {
+      "id": 248645,
+      "title": "ЖК Infinity",
+      "created_by": {
+        "id": 564156,
+        "username": "+998998889958",
+        "first_name": "***",
+        "last_name": "***",
+        "full_name": "***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "435000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_22C042AF-A265-4FDC-8359-23E5BD1325B0.webp",
+      "ads_at": "2026-03-11T14:42:29.374656+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+    },
+    {
+      "id": 285073,
+      "title": "ПРОДАЕТСЯ НОВОСТРОЙКА 3/7/8",
+      "created_by": {
+        "id": 561059,
+        "username": "manzillartoshkent_1",
+        "first_name": "MANZ***",
+        "last_name": "***",
+        "full_name": "MANZ***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/391305dee3384f318633b49e9558df85.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "340000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/image_7D768732-F6EC-4A11-B538-4D43247F927F.webp",
+      "ads_at": "2026-03-28T09:06:39.137625+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Mirobod tumani"
+    },
+    {
+      "id": 297574,
+      "title": "Foyda",
+      "created_by": {
+        "id": 560855,
+        "username": "abdukarim_7",
+        "first_name": "Ab***",
+        "last_name": "Ax***",
+        "full_name": "Abdu***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/image_2B3799C4-10F9-46C2-B58F-592F16F66F94.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "68000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/image_9DFD728A-64CB-4D83-A85C-9517F8BE7007.webp",
+      "ads_at": "2026-03-29T22:32:55.163940+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Uchtepa tumani"
+    },
+    {
+      "id": 307447,
+      "title": "Sebzor  S 17/18 arentr Gofir gulom metro",
+      "created_by": {
+        "id": 532740,
+        "username": "Joymee_9syu3c2",
+        "first_name": "***",
+        "last_name": "***",
+        "full_name": "***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "96000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/image_DF88558C-34FD-4479-B459-AB5D39D7CC09.webp",
+      "ads_at": "2026-03-25T17:20:00.745235+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Olmazor tumani"
+    }
+  ]
+}

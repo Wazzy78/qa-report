@@ -1,0 +1,17 @@
+REQUEST
+METHOD: DELETE
+URL: https://api-dev.joymee.uz/api/v1/dashboard/account/user/bulk_delete/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 25
+
+BODY:
+{
+  "user_ids": [
+    999999999
+  ]
+}

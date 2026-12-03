@@ -1,0 +1,15 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dashboard/account/auth/login/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 65
+
+BODY:
+{
+  "username": "qa_no_such_user",
+  "password": "wron***"
+}

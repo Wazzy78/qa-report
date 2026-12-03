@@ -1,0 +1,16 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/plan/buy/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 46
+
+BODY:
+{
+  "plan": 999999999,
+  "announcement": 999999999
+}

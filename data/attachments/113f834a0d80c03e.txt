@@ -1,0 +1,14 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/file/999999999/rotate/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 15
+
+BODY:
+{
+  "degrees": 90
+}

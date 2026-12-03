@@ -1,0 +1,24 @@
+RESPONSE
+STATUS: 200
+TIME: 555ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:53:38 GMT
+  Content-Type: application/json
+  Content-Length: 63
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 97f092a7a4c34533
+
+BODY:
+{
+  "anon_id": "5b6f4401abfc4047900996cac00af31b%cba9c914d1fc9169"
+}

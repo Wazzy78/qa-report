@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 643ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:17:01 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6c831ee1111a47f0
+
+BODY:
+{
+  "id": 89054,
+  "name": "autotest-yojnvq",
+  "registration_id": "test-0ee93708-b1f8-4021-9edd-1cec0d47d78c",
+  "device_id": "70165ba6-f946-4691-a325-22f5e52381f9",
+  "active": true,
+  "date_created": "2026-12-03T12:17:01.344391+05:00",
+  "type": "android"
+}

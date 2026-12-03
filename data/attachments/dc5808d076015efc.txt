@@ -1,0 +1,258 @@
+RESPONSE
+STATUS: 200
+TIME: 608ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:59:57 GMT
+  Content-Type: application/json
+  Content-Length: 2061
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 7c261d9d32f04887
+
+BODY:
+{
+  "year": 2026,
+  "segments": [
+    {
+      "property_type": "apartment",
+      "metric": "price_per_m2",
+      "avg": "1761.70",
+      "currency": "USD",
+      "growth_yoy": null,
+      "count": 10099,
+      "sparkline": [
+        {
+          "month": "2026-01",
+          "avg": null
+        },
+        {
+          "month": "2026-02",
+          "avg": null
+        },
+        {
+          "month": "2026-03",
+          "avg": null
+        },
+        {
+          "month": "2026-04",
+          "avg": null
+        },
+        {
+          "month": "2026-05",
+          "avg": null
+        },
+        {
+          "month": "2026-06",
+          "avg": null
+        },
+        {
+          "month": "2026-07",
+          "avg": "1761.70"
+        },
+        {
+          "month": "2026-08",
+          "avg": null
+        },
+        {
+          "month": "2026-09",
+          "avg": null
+        },
+        {
+          "month": "2026-10",
+          "avg": null
+        },
+        {
+          "month": "2026-11",
+          "avg": null
+        },
+        {
+          "month": "2026-12",
+          "avg": null
+        }
+      ]
+    },
+    {
+      "property_type": "house",
+      "metric": "price_per_m2",
+      "avg": "485.39",
+      "currency": "USD",
+      "growth_yoy": null,
+      "count": 585,
+      "sparkline": [
+        {
+          "month": "2026-01",
+          "avg": null
+        },
+        {
+          "month": "2026-02",
+          "avg": null
+        },
+        {
+          "month": "2026-03",
+          "avg": null
+        },
+        {
+          "month": "2026-04",
+          "avg": null
+        },
+        {
+          "month": "2026-05",
+          "avg": null
+        },
+        {
+          "month": "2026-06",
+          "avg": null
+        },
+        {
+          "month": "2026-07",
+          "avg": "485.39"
+        },
+        {
+          "month": "2026-08",
+          "avg": null
+        },
+        {
+          "month": "2026-09",
+          "avg": null
+        },
+        {
+          "month": "2026-10",
+          "avg": null
+        },
+        {
+          "month": "2026-11",
+          "avg": null
+        },
+        {
+          "month": "2026-12",
+          "avg": null
+        }
+      ]
+    },
+    {
+      "property_type": "land",
+      "metric": "price_per_sotix",
+      "avg": "762850.81",
+      "currency": "USD",
+      "growth_yoy": null,
+      "count": 110,
+      "sparkline": [
+        {
+          "month": "2026-01",
+          "avg": null
+        },
+        {
+          "month": "2026-02",
+          "avg": null
+        },
+        {
+          "month": "2026-03",
+          "avg": null
+        },
+        {
+          "month": "2026-04",
+          "avg": null
+        },
+        {
+          "month": "2026-05",
+          "avg": null
+        },
+        {
+          "month": "2026-06",
+          "avg": null
+        },
+        {
+          "month": "2026-07",
+          "avg": "762850.81"
+        },
+        {
+          "month": "2026-08",
+          "avg": null
+        },
+        {
+          "month": "2026-09",
+          "avg": null
+        },
+        {
+          "month": "2026-10",
+          "avg": null
+        },
+        {
+          "month": "2026-11",
+          "avg": null
+        },
+        {
+          "month": "2026-12",
+          "avg": null
+        }
+      ]
+    },
+    {
+      "property_type": "commercial",
+      "metric": "price_per_m2",
+      "avg": "2718.76",
+      "currency": "USD",
+      "growth_yoy": null,
+      "count": 455,
+      "sparkline": [
+        {
+          "month": "2026-01",
+          "avg": null
+        },
+        {
+          "month": "2026-02",
+          "avg": null
+        },
+        {
+          "month": "2026-03",
+          "avg": null
+        },
+        {
+          "month": "2026-04",
+          "avg": null
+        },
+        {
+          "month": "2026-05",
+          "avg": null
+        },
+        {
+          "month": "2026-06",
+          "avg": null
+        },
+        {
+          "month": "2026-07",
+          "avg": "2724.52"
+        },
+        {
+          "month": "2026-08",
+          "avg": "101.60"
+        },
+        {
+          "month": "2026-09",
+          "avg": null
+        },
+        {
+          "month": "2026-10",
+          "avg": null
+        },
+        {
+          "month": "2026-11",
+          "avg": null
+        },
+        {
+          "month": "2026-12",
+          "avg": null
+        }
+      ]
+    }
+  ]
+}

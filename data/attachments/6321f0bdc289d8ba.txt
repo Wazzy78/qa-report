@@ -1,0 +1,12 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/payment/click/complete/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/x-www-form-urlencoded
+  Accept-Language: en
+  Content-Length: 202
+
+BODY:
+click_trans_id=qa-autotest-1&service_id=1&merchant_trans_id=998000000000&amount=1000&action=1&sign_time=2026-01-01+00%3A00%3A00&sign_string=00000000000000000000000000000000&merchant_prepare_id=1&error=0

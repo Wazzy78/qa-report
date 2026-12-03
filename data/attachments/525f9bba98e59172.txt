@@ -1,0 +1,883 @@
+RESPONSE
+STATUS: 200
+TIME: 201ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:54:19 GMT
+  Content-Type: application/json
+  Content-Length: 17816
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 146f834b23e64f40
+
+BODY:
+{
+  "count": 1095,
+  "next": null,
+  "previous": "https://api-dev.joymee.uz/api/v1/account/user/sessions/?page=2&page_size=500",
+  "results": [
+    {
+      "id": 964,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:20:03.448210+05:00",
+      "last_active_at": "2026-12-03T03:20:03.948592+05:00"
+    },
+    {
+      "id": 946,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:56.725774+05:00",
+      "last_active_at": "2026-12-03T03:19:57.166639+05:00"
+    },
+    {
+      "id": 940,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:54.348860+05:00",
+      "last_active_at": "2026-12-03T03:19:54.834701+05:00"
+    },
+    {
+      "id": 937,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:53.218834+05:00",
+      "last_active_at": "2026-12-03T03:19:53.703480+05:00"
+    },
+    {
+      "id": 927,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:49.492922+05:00",
+      "last_active_at": "2026-12-03T03:19:49.861376+05:00"
+    },
+    {
+      "id": 912,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:44.731056+05:00",
+      "last_active_at": "2026-12-03T03:19:45.066208+05:00"
+    },
+    {
+      "id": 900,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:41.170879+05:00",
+      "last_active_at": "2026-12-03T03:19:41.706314+05:00"
+    },
+    {
+      "id": 895,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:40.072796+05:00",
+      "last_active_at": "2026-12-03T03:19:40.222173+05:00"
+    },
+    {
+      "id": 890,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:37.734254+05:00",
+      "last_active_at": "2026-12-03T03:19:38.456843+05:00"
+    },
+    {
+      "id": 887,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:36.814641+05:00",
+      "last_active_at": "2026-12-03T03:19:37.171641+05:00"
+    },
+    {
+      "id": 888,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:36.823066+05:00",
+      "last_active_at": "2026-12-03T03:19:36.974821+05:00"
+    },
+    {
+      "id": 883,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:35.109184+05:00",
+      "last_active_at": "2026-12-03T03:19:35.272846+05:00"
+    },
+    {
+      "id": 882,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:34.954976+05:00",
+      "last_active_at": "2026-12-03T03:19:35.117933+05:00"
+    },
+    {
+      "id": 881,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:34.597243+05:00",
+      "last_active_at": "2026-12-03T03:19:34.753589+05:00"
+    },
+    {
+      "id": 878,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:33.259015+05:00",
+      "last_active_at": "2026-12-03T03:19:33.389966+05:00"
+    },
+    {
+      "id": 877,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:32.624600+05:00",
+      "last_active_at": "2026-12-03T03:19:32.891732+05:00"
+    },
+    {
+      "id": 876,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:32.111384+05:00",
+      "last_active_at": "2026-12-03T03:19:32.279789+05:00"
+    },
+    {
+      "id": 875,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:31.741974+05:00",
+      "last_active_at": "2026-12-03T03:19:32.057123+05:00"
+    },
+    {
+      "id": 874,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:31.467020+05:00",
+      "last_active_at": "2026-12-03T03:19:31.632065+05:00"
+    },
+    {
+      "id": 873,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:30.619843+05:00",
+      "last_active_at": "2026-12-03T03:19:30.788469+05:00"
+    },
+    {
+      "id": 871,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:29.793611+05:00",
+      "last_active_at": "2026-12-03T03:19:29.970009+05:00"
+    },
+    {
+      "id": 865,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:28.542904+05:00",
+      "last_active_at": "2026-12-03T03:19:28.975868+05:00"
+    },
+    {
+      "id": 818,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:08.962319+05:00",
+      "last_active_at": "2026-12-03T03:19:09.241567+05:00"
+    },
+    {
+      "id": 814,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:07.794659+05:00",
+      "last_active_at": "2026-12-03T03:19:08.134705+05:00"
+    },
+    {
+      "id": 812,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:07.488323+05:00",
+      "last_active_at": "2026-12-03T03:19:07.796267+05:00"
+    },
+    {
+      "id": 806,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:19:04.415134+05:00",
+      "last_active_at": "2026-12-03T03:19:04.684419+05:00"
+    },
+    {
+      "id": 788,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:54.554348+05:00",
+      "last_active_at": "2026-12-03T03:18:54.737146+05:00"
+    },
+    {
+      "id": 781,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:52.008641+05:00",
+      "last_active_at": "2026-12-03T03:18:52.168882+05:00"
+    },
+    {
+      "id": 765,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:44.866342+05:00",
+      "last_active_at": "2026-12-03T03:18:45.439622+05:00"
+    },
+    {
+      "id": 764,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:44.297800+05:00",
+      "last_active_at": "2026-12-03T03:18:44.443285+05:00"
+    },
+    {
+      "id": 763,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:43.574422+05:00",
+      "last_active_at": "2026-12-03T03:18:43.929691+05:00"
+    },
+    {
+      "id": 760,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:42.971234+05:00",
+      "last_active_at": "2026-12-03T03:18:43.139113+05:00"
+    },
+    {
+      "id": 761,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:42.994548+05:00",
+      "last_active_at": "2026-12-03T03:18:43.138707+05:00"
+    },
+    {
+      "id": 759,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:42.389298+05:00",
+      "last_active_at": "2026-12-03T03:18:42.671883+05:00"
+    },
+    {
+      "id": 756,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:41.107059+05:00",
+      "last_active_at": "2026-12-03T03:18:41.428367+05:00"
+    },
+    {
+      "id": 755,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:40.243365+05:00",
+      "last_active_at": "2026-12-03T03:18:40.372727+05:00"
+    },
+    {
+      "id": 750,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:38.612301+05:00",
+      "last_active_at": "2026-12-03T03:18:38.745569+05:00"
+    },
+    {
+      "id": 742,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:35.159000+05:00",
+      "last_active_at": "2026-12-03T03:18:35.492963+05:00"
+    },
+    {
+      "id": 736,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:18:32.067777+05:00",
+      "last_active_at": "2026-12-03T03:18:32.483264+05:00"
+    },
+    {
+      "id": 670,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:51.756029+05:00",
+      "last_active_at": "2026-12-03T03:17:51.919859+05:00"
+    },
+    {
+      "id": 668,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:49.473324+05:00",
+      "last_active_at": "2026-12-03T03:17:49.668189+05:00"
+    },
+    {
+      "id": 667,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:48.112933+05:00",
+      "last_active_at": "2026-12-03T03:17:48.280272+05:00"
+    },
+    {
+      "id": 666,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:47.113897+05:00",
+      "last_active_at": "2026-12-03T03:17:47.270930+05:00"
+    },
+    {
+      "id": 665,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:46.191789+05:00",
+      "last_active_at": "2026-12-03T03:17:46.366471+05:00"
+    },
+    {
+      "id": 658,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:40.265679+05:00",
+      "last_active_at": "2026-12-03T03:17:40.768618+05:00"
+    },
+    {
+      "id": 656,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:39.642892+05:00",
+      "last_active_at": "2026-12-03T03:17:40.373614+05:00"
+    },
+    {
+      "id": 657,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:39.676765+05:00",
+      "last_active_at": "2026-12-03T03:17:39.895581+05:00"
+    },
+    {
+      "id": 654,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:39.161647+05:00",
+      "last_active_at": "2026-12-03T03:17:39.331452+05:00"
+    },
+    {
+      "id": 653,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:38.601997+05:00",
+      "last_active_at": "2026-12-03T03:17:38.771903+05:00"
+    },
+    {
+      "id": 650,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:37.935488+05:00",
+      "last_active_at": "2026-12-03T03:17:38.269227+05:00"
+    },
+    {
+      "id": 646,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:32.302878+05:00",
+      "last_active_at": "2026-12-03T03:17:32.943755+05:00"
+    },
+    {
+      "id": 637,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:22.345994+05:00",
+      "last_active_at": "2026-12-03T03:17:22.512439+05:00"
+    },
+    {
+      "id": 629,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:20.454525+05:00",
+      "last_active_at": "2026-12-03T03:17:20.767678+05:00"
+    },
+    {
+      "id": 625,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:19.542975+05:00",
+      "last_active_at": "2026-12-03T03:17:19.696355+05:00"
+    },
+    {
+      "id": 616,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:17.409270+05:00",
+      "last_active_at": "2026-12-03T03:17:17.689604+05:00"
+    },
+    {
+      "id": 604,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:14.051411+05:00",
+      "last_active_at": "2026-12-03T03:17:14.354461+05:00"
+    },
+    {
+      "id": 593,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:09.303951+05:00",
+      "last_active_at": "2026-12-03T03:17:11.107436+05:00"
+    },
+    {
+      "id": 580,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:05.973030+05:00",
+      "last_active_at": "2026-12-03T03:17:06.415978+05:00"
+    },
+    {
+      "id": 574,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:03.880375+05:00",
+      "last_active_at": "2026-12-03T03:17:04.360300+05:00"
+    },
+    {
+      "id": 568,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:02.682331+05:00",
+      "last_active_at": "2026-12-03T03:17:03.152898+05:00"
+    },
+    {
+      "id": 562,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:17:01.049656+05:00",
+      "last_active_at": "2026-12-03T03:17:01.690441+05:00"
+    },
+    {
+      "id": 558,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:16:59.185515+05:00",
+      "last_active_at": "2026-12-03T03:16:59.623623+05:00"
+    },
+    {
+      "id": 544,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:16:53.918311+05:00",
+      "last_active_at": "2026-12-03T03:16:54.341260+05:00"
+    },
+    {
+      "id": 533,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:16:49.913461+05:00",
+      "last_active_at": "2026-12-03T03:16:50.574361+05:00"
+    },
+    {
+      "id": 520,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:16:45.502537+05:00",
+      "last_active_at": "2026-12-03T03:16:45.951783+05:00"
+    },
+    {
+      "id": 458,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:58.205978+05:00",
+      "last_active_at": "2026-12-03T03:14:58.521516+05:00"
+    },
+    {
+      "id": 455,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:56.549213+05:00",
+      "last_active_at": "2026-12-03T03:14:56.840921+05:00"
+    },
+    {
+      "id": 449,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:52.906406+05:00",
+      "last_active_at": "2026-12-03T03:14:53.206766+05:00"
+    },
+    {
+      "id": 448,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:52.812477+05:00",
+      "last_active_at": "2026-12-03T03:14:53.152232+05:00"
+    },
+    {
+      "id": 444,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:21.056900+05:00",
+      "last_active_at": "2026-12-03T03:14:21.204799+05:00"
+    },
+    {
+      "id": 443,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:20.454370+05:00",
+      "last_active_at": "2026-12-03T03:14:20.685969+05:00"
+    },
+    {
+      "id": 441,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:18.965332+05:00",
+      "last_active_at": "2026-12-03T03:14:19.163761+05:00"
+    },
+    {
+      "id": 440,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:18.428868+05:00",
+      "last_active_at": "2026-12-03T03:14:18.586330+05:00"
+    },
+    {
+      "id": 439,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:17.904928+05:00",
+      "last_active_at": "2026-12-03T03:14:18.072708+05:00"
+    },
+    {
+      "id": 438,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:17.197239+05:00",
+      "last_active_at": "2026-12-03T03:14:17.360678+05:00"
+    },
+    {
+      "id": 436,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:16.306352+05:00",
+      "last_active_at": "2026-12-03T03:14:16.488469+05:00"
+    },
+    {
+      "id": 434,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:15.413005+05:00",
+      "last_active_at": "2026-12-03T03:14:15.607115+05:00"
+    },
+    {
+      "id": 425,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:12.515956+05:00",
+      "last_active_at": "2026-12-03T03:14:12.890387+05:00"
+    },
+    {
+      "id": 420,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:10.735967+05:00",
+      "last_active_at": "2026-12-03T03:14:11.058740+05:00"
+    },
+    {
+      "id": 411,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T03:14:07.446636+05:00",
+      "last_active_at": "2026-12-03T03:14:07.735164+05:00"
+    },
+    {
+      "id": 342,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:53:45.610726+05:00",
+      "last_active_at": "2026-12-03T02:53:45.768369+05:00"
+    },
+    {
+      "id": 339,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:53:24.892371+05:00",
+      "last_active_at": "2026-12-03T02:53:25.177116+05:00"
+    },
+    {
+      "id": 332,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:53:07.090521+05:00",
+      "last_active_at": "2026-12-03T02:53:07.247441+05:00"
+    },
+    {
+      "id": 327,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:52:47.833357+05:00",
+      "last_active_at": "2026-12-03T02:52:47.996483+05:00"
+    },
+    {
+      "id": 322,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:52:34.449714+05:00",
+      "last_active_at": "2026-12-03T02:52:35.574163+05:00"
+    },
+    {
+      "id": 316,
+      "device_name": "autotest-pumtot",
+      "device_type": "android",
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:52:18.392316+05:00",
+      "last_active_at": "2026-12-03T02:52:18.537012+05:00"
+    },
+    {
+      "id": 314,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:52:13.987763+05:00",
+      "last_active_at": "2026-12-03T02:52:14.648114+05:00"
+    },
+    {
+      "id": 303,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:51:43.894154+05:00",
+      "last_active_at": "2026-12-03T02:51:44.120848+05:00"
+    },
+    {
+      "id": 288,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:48:02.441175+05:00",
+      "last_active_at": "2026-12-03T02:48:03.252697+05:00"
+    },
+    {
+      "id": 285,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:59.556249+05:00",
+      "last_active_at": "2026-12-03T02:48:00.408623+05:00"
+    },
+    {
+      "id": 270,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:20.623680+05:00",
+      "last_active_at": "2026-12-03T02:47:20.934762+05:00"
+    },
+    {
+      "id": 269,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:15.728171+05:00",
+      "last_active_at": "2026-12-03T02:47:16.023213+05:00"
+    },
+    {
+      "id": 268,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:13.341033+05:00",
+      "last_active_at": "2026-12-03T02:47:13.658564+05:00"
+    },
+    {
+      "id": 267,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:11.542180+05:00",
+      "last_active_at": "2026-12-03T02:47:11.886765+05:00"
+    },
+    {
+      "id": 266,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T02:47:09.846360+05:00",
+      "last_active_at": "2026-12-03T02:47:10.156372+05:00"
+    }
+  ]
+}

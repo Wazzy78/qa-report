@@ -1,0 +1,120 @@
+RESPONSE
+STATUS: 200
+TIME: 208ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:56:52 GMT
+  Content-Type: application/json
+  Content-Length: 2363
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 3f6f5c95d4b549f2
+
+BODY:
+{
+  "id": 16,
+  "slug": "demo-rejalashtirilgan",
+  "title": "Запланированная статья",
+  "summary": "Запланированная статья — краткое описание.",
+  "cover_image": null,
+  "category": {
+    "id": 6,
+    "slug": "demo-yangiliklar",
+    "name": "News"
+  },
+  "district": null,
+  "published_at": "2026-11-23T10:39:41.558849+05:00",
+  "language": "ru",
+  "url": "https://joymee.uz/ru/yangiliklar/demo-rejalashtirilgan",
+  "og_image": null,
+  "region_id": null,
+  "updated_at": "2026-11-20T10:39:41.593255+05:00",
+  "seo_title": "Запланированная статья",
+  "seo_description": "Запланированная статья — краткое описание.",
+  "alternates": {
+    "uz": "https://joymee.uz/yangiliklar/demo-rejalashtirilgan",
+    "ru": "https://joymee.uz/ru/yangiliklar/demo-rejalashtirilgan"
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Клю***"
+    },
+    {
+      "type": "paragraph",
+      "text": "Цены***"
+    },
+    {
+      "type": "stat",
+      "value": "$1 050",
+      "label": "Средняя цена за 1 м²",
+      "change": "+4.2%"
+    },
+    {
+      "type": "chart",
+      "points": [
+        {
+          "value": 980,
+          "label": "Июль"
+        },
+        {
+          "value": 1005,
+          "label": "Август"
+        },
+        {
+          "value": 1020,
+          "label": "Сентябрь"
+        },
+        {
+          "value": 1050,
+          "label": "Октябрь"
+        }
+      ],
+      "unit": "$"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Высокий спрос на новостройки",
+        "Ставки по ипотеке не изменились"
+      ]
+    },
+    {
+      "type": "cta",
+      "link": "/ru/search",
+      "title": "Смотреть объявления"
+    },
+    {
+      "type": "listings",
+      "title": "Рекомендуемые объявления",
+      "items": [
+        {
+          "id": 616107,
+          "title": "Замона 6/3/3 дуплекс",
+          "slug": "zamona-6-3-3-dupleks-299618",
+          "price": 115500.0,
+          "currency": 2,
+          "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/11/7c5c46a57dd443558ff3d750350a52a0.webp",
+          "address_line": "Toshkent shahri, Olmazor tumani"
+        },
+        {
+          "id": 615602,
+          "title": "Сдается квартира по-суточно в ЖК “GARDENS RESIDENCE”",
+          "slug": "sdaetsia-kvartira-po-sutochno-v-zhk-gardens-residence-298058",
+          "price": 130.0,
+          "currency": 2,
+          "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/10/2a97c349d3a84b9ba4fd617b0d56948f.webp",
+          "address_line": "Toshkent shahri, Shayxontoxur tumani"
+        }
+      ]
+    }
+  ]
+}

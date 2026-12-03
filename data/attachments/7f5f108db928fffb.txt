@@ -1,0 +1,9 @@
+REQUEST
+METHOD: GET
+URL: https://api-dev.joymee.uz/api/v1/dashboard/home/activity/?from=2026-01-01&to=2026-11-01
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***

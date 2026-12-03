@@ -1,0 +1,8 @@
+REQUEST
+METHOD: GET
+URL: https://api-dev.joymee.uz/api/v1/announcement/map/mini/?latitude=41.31&longitude=69.24&radius=10
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en

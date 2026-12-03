@@ -1,0 +1,28 @@
+RESPONSE
+STATUS: 401
+TIME: 568ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:13:53 GMT
+  Content-Type: application/json
+  Content-Length: 142
+  Connection: keep-alive
+  WWW-Authenticate: Token
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 2906cbf994644639
+
+BODY:
+{
+  "message": "Auth***",
+  "message_key": "not_authenticated",
+  "errors": {},
+  "exception_class": "NotAuthenticated"
+}

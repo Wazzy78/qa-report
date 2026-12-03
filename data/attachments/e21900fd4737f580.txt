@@ -1,0 +1,17 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/banner/tariffs/standard/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 61
+
+BODY:
+{
+  "price_per_day": "0.00",
+  "max_active": 5,
+  "is_active": true
+}

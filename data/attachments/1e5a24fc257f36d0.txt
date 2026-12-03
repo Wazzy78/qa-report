@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 592ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:17:04 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 068c3da8a6054a49
+
+BODY:
+{
+  "id": 89055,
+  "name": "autotest-hwgxgt",
+  "registration_id": "test-03151af2-57ac-47bd-b5c6-19a3ddf780e4",
+  "device_id": "a2b15c22-1e78-426b-9782-1ffbbd37b3f3",
+  "active": true,
+  "date_created": "2026-12-03T12:17:04.237126+05:00",
+  "type": "android"
+}

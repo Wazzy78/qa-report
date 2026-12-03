@@ -1,0 +1,9 @@
+REQUEST
+METHOD: GET
+URL: https://api-dev.joymee.uz/api/v1/business/listings/map/?bbox=55%2C37%2C73%2C46
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***

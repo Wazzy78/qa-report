@@ -1,0 +1,18 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/plan/calculate_price/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 27
+
+BODY:
+[
+  {
+    "feature": 3,
+    "days": 0
+  }
+]

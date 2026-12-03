@@ -1,0 +1,19 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/service/mortgage/application/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 153
+
+BODY:
+{
+  "full_name": "[QA ***",
+  "phone": "***",
+  "price": 1000000000,
+  "currency": 1,
+  "down_payment": 200000000,
+  "down_payment_percent": 20
+}

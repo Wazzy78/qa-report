@@ -1,0 +1,18 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/billing/payment/octo/notify/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 153
+
+BODY:
+{
+  "shop_transaction_id": "qa-autotest",
+  "octo_payment_UUID": "qa-autotest",
+  "status": "succeeded",
+  "signature": "qa-autotest-bad",
+  "total_sum": "1000.00"
+}

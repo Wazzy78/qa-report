@@ -1,0 +1,293 @@
+RESPONSE
+STATUS: 200
+TIME: 234ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:55:55 GMT
+  Content-Type: application/json
+  Content-Length: 10740
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 555dd25c708a4779
+
+BODY:
+[
+  {
+    "id": 313693,
+    "title": "NRG ZAMON✅",
+    "slug": "nrg-zamon-167720",
+    "price": 99000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/1badf7da963b49ef9a59672ee54fa0be.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 561139,
+    "title": "Квартира сотилади",
+    "slug": "kvartira-sotiladi-186388",
+    "price": 57000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/65eaf391551f4bebaf109a50b6ddf3a8.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 335941,
+    "title": "Продажа на С.Азимова 3.6.9 68м2",
+    "slug": "prodazha-na-s-azimova-3-6-9-68m2-193958",
+    "price": 148000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/17/83b36912a213430a970416c4a5947e34.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 317617,
+    "title": "KUN TAKLIFI",
+    "slug": "kun-taklifi-133639",
+    "price": 47000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/image_BA36B25D-9EAE-4CC3-B1F5-45775259793F.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 280917,
+    "title": "ПРОДАЕТСЯ 4/7/9 НОВОСТРОЙКА  ЖК New Life на: ул Махтумкули #Яшнабадский_район",
+    "slug": "prodaetsia-4-7-9-novostroika-zhk-new-life-na-ul-makhtumkuli-iashnabadskii-raion-107371",
+    "price": 265000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/photo_1_2026-03-22_12-14-31.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 296839,
+    "title": "Срочно продается коробка дешевле 3/9/10",
+    "slug": "srochno-prodaetsia-korobka-deshevle-3-9-10-113533",
+    "price": 85000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/image_C2397C8E-9398-4207-AC83-3BBEB50988A6.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 308716,
+    "title": "Продаётся квартира 2х комнатный Дубовая Авиасозлар 1 проезд",
+    "slug": "prodaetsia-kvartira-2kh-komnatnyi-dubovaia-aviasozlar-1-proezd-138979",
+    "price": 63000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/photo_3_2026-04-13_11-58-53.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 439071,
+    "title": "Яшнабад #Новостройка #ЖКBakuResidence",
+    "slug": "iashnabad-novostroika-zhkbakuresidence-250949",
+    "price": 90000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/20/027a819b899e4105b1e1e75975e7d007.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 253478,
+    "title": "ПРОДАЕТСЯ 2/5/12 НОВОСТРОЙКА  NRG zamon",
+    "slug": "prodaetsia-2-5-12-novostroika-nrg-zamon-102532",
+    "price": 68500.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-17_15-17-29.webp",
+    "address_line": "Toshkent shahri, Yashnobod tumani"
+  },
+  {
+    "id": 227582,
+    "title": "Жарарик 299 мактаб5/1/7200кв140000 Санузел 2 таМебель техникаси билан",
+    "slug": "zhararik-299-maktab-5-1-7-200kv-140000-sanuzel-2-ta-mebel-tekhnikasi-bilan-713268",
+    "price": 140000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/6284.webp",
+    "address_line": "Toshkent shahri, Shayxontoxur tumani"
+  },
+  {
+    "id": 234196,
+    "title": "ЖК Shedevr Ул. Мустакиллик 4/10/11. 144м²",
+    "slug": "zhk-shedevr-ul-mustakillik-4-10-11-144m2-815377",
+    "price": 300000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/1000015968_jNcc9Tq.webp",
+    "address_line": "Toshkent shahri, Yunusobod tumani"
+  },
+  {
+    "id": 230968,
+    "title": "V4241 TTZ AHMAD YUGNAKIY 2/7/9",
+    "slug": "v4241-ttz-ahmad-yugnakiy-2-7-9-655981",
+    "price": 78000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/1000053202.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 253187,
+    "title": "ПРОДАЕТСЯ 2/5/9 НОВОСТРОЙКА  ЖК Камфорт Хаус на: Юнусабад-9 #Юнусабадский_район Ор.р:Сетор корзинка",
+    "slug": "prodaetsia-2-5-9-novostroika-zhk-kamfort-khaus-na-iunusabad-9-iunusabadskii-raion-or-r-setor-korzinka-104154",
+    "price": 82500.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-18_16-55-58.webp",
+    "address_line": "Toshkent shahri, Yunusobod tumani"
+  },
+  {
+    "id": 241638,
+    "title": "2 х хоналик уй локация Гулобод Ориентир Версаль",
+    "slug": "2-kh-khonalik-ui-lokatsiia-gulobod-orientir-versal-866694",
+    "price": 72000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/1000014863.webp",
+    "address_line": "Toshkent shahri, Shayxontoxur tumani"
+  },
+  {
+    "id": 227736,
+    "title": "Yunusobod 10 kv 2/1/5 58 kvadrat",
+    "slug": "yunusobod-10-kv-2-1-5-58-kvadrat-699729",
+    "price": 76000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/6636.webp",
+    "address_line": "Toshkent shahri, Yunusobod tumani"
+  },
+  {
+    "id": 224351,
+    "title": "Sotiladi 3 xona, 4 xona qilinga",
+    "slug": "sotiladi-3-xona-4-xona-qilinga-547076",
+    "price": 75000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/201.webp",
+    "address_line": "Toshkent shahri, Uchtepa tumani"
+  },
+  {
+    "id": 227669,
+    "title": "2-комн. 54,7 м² у парка Yangi Uzbekiston. Скидка −30%! Дом сдан, ипотека. Комфорт и тишина для семьи.",
+    "slug": "2-komn-547-m2-u-parka-yangi-uzbekiston-skidka-30-dom-sdan-ipoteka-komfort-i-tishina-dlia-semi-693725",
+    "price": 883733200.0,
+    "currency": 1,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/1_0001_Group_2_b17818aca5_c14d4dec5a_DnuMSJc.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 246229,
+    "title": "🏗 КВАРТИРА ОТ ЗАСТРОЙЩИКА 🏢 ЖК «Shoshkent»",
+    "slug": "kvartira-ot-zastroishchika-zhk-shoshkent-904858",
+    "price": 129000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-06_15-48-32.webp",
+    "address_line": "Toshkent shahri, Yakkasaroy tumani"
+  },
+  {
+    "id": 246094,
+    "title": "🏗 КВАРТИРА ОТ ЗАСТРОЙЩИКА 🏢 ЖК «Shoshkent»",
+    "slug": "kvartira-ot-zastroishchika-zhk-shoshkent-904871",
+    "price": 125000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-06_15-50-28.webp",
+    "address_line": "Toshkent shahri, Yakkasaroy tumani"
+  },
+  {
+    "id": 230361,
+    "title": "Yunusobod 8, 3 xona",
+    "slug": "yunusobod-8-3-xona-727764",
+    "price": 84000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/1000077705.webp",
+    "address_line": "Toshkent shahri, Yunusobod tumani"
+  },
+  {
+    "id": 246250,
+    "title": "🏗 КВАРТИРА ОТ ЗАСТРОЙЩИКА 🏢 ЖК «O'zbegim»",
+    "slug": "kvartira-ot-zastroishchika-zhk-o-zbegim-904742",
+    "price": 265000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-06_15-38-09.webp",
+    "address_line": "Toshkent shahri, Yakkasaroy tumani"
+  },
+  {
+    "id": 246775,
+    "title": "🏗 КВАРТИРА ОТ ЗАСТРОЙЩИКА 🏢 ЖК «Shoshkent»",
+    "slug": "kvartira-ot-zastroishchika-zhk-shoshkent-904849",
+    "price": 125000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-06_15-45-24.webp",
+    "address_line": "Toshkent shahri, Yakkasaroy tumani"
+  },
+  {
+    "id": 248032,
+    "title": "METRON OLDIDA✅",
+    "slug": "metron-oldida-922675",
+    "price": 99000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_B22D7486-AA80-4DDC-8D2C-59C6F56EB4C1.webp",
+    "address_line": "Toshkent shahri, Chilonzor tumani"
+  },
+  {
+    "id": 248645,
+    "title": "ЖК Infinity",
+    "slug": "zhk-infinity-951045",
+    "price": 435000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_22C042AF-A265-4FDC-8359-23E5BD1325B0.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 249683,
+    "title": "Продаётся квартира Чиланзар 11 2/3/9 Ориентир: Шер кафе Площадь: 58 м²",
+    "slug": "prodaetsia-kvartira-chilanzar-11-2-3-9-orientir-sher-kafe-ploshchad-58-m2-970049",
+    "price": 81500.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-13_15-26-00.webp",
+    "address_line": "Toshkent shahri, Chilonzor tumani"
+  },
+  {
+    "id": 250423,
+    "title": "НОВОСТРОЙКА Продаётся 3-х комнатная квартира в ЖК «Oq Saroy Deluxe»",
+    "slug": "novostroika-prodaetsia-3-kh-komnatnaia-kvartira-v-zhk-oq-saroy-deluxe-988628",
+    "price": 151000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_9F01DBB8-D28E-4CBB-AD52-2081EBB47C83.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 250790,
+    "title": "Продаётся квартира Чиланзар 19. 4/3/4 Площадь 80м2",
+    "slug": "prodaetsia-kvartira-chilanzar-19-4-3-4-ploshchad-80m2-963913",
+    "price": 90000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-12_20-01-10.webp",
+    "address_line": "Toshkent shahri, Chilonzor tumani"
+  },
+  {
+    "id": 252449,
+    "title": "Продаётся уютный квартира  в Мирзо-Улугбекском районе.",
+    "slug": "prodaetsia-uiutnyi-kvartira-v-mirzo-ulugbekskom-raione-102922",
+    "price": 113000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/photo_1_2026-03-17_19-56-41.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 224042,
+    "title": "Продажа Новостройка 1 комнатная студия с ремонтом ЖК Darkhan residence",
+    "slug": "prodazha-novostroika-1-komnatnaia-studiia-s-remontom-zhk-darkhan-residence-627526",
+    "price": 55000.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/05/23/IMG_20260123_161846_500_0A1WF2R.webp",
+    "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+  },
+  {
+    "id": 245546,
+    "title": "2 комнаты -62,08 кв.м.,  6 этаж, Роскошный объект у круга Джоми, Бизнес-класс, Ипотека.",
+    "slug": "2-komnaty-6208-kv-m-6-etazh-roskoshnyi-obekt-u-kruga-dzhomi-biznes-klass-ipoteka-904538",
+    "price": 74200.0,
+    "currency": 2,
+    "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/CAM_10_NIGHT_kopiya_8afae66a0c__%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F__%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.webp",
+    "address_line": "Toshkent shahri, Olmazor tumani"
+  }
+]

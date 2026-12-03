@@ -1,0 +1,107 @@
+RESPONSE
+STATUS: 200
+TIME: 192ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 07:16:25 GMT
+  Content-Type: application/json
+  Content-Length: 828
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: b540da2467b04411
+
+BODY:
+[
+  {
+    "name": "Tashkent City",
+    "id": 491,
+    "code": null,
+    "order": 1
+  },
+  {
+    "name": "Tashkent Region",
+    "id": 501,
+    "code": null,
+    "order": 2
+  },
+  {
+    "name": "Fergana Region",
+    "id": 503,
+    "code": null,
+    "order": 3
+  },
+  {
+    "name": "Andijan Region",
+    "id": 494,
+    "code": null,
+    "order": 4
+  },
+  {
+    "name": "Namangan Region",
+    "id": 498,
+    "code": null,
+    "order": 5
+  },
+  {
+    "name": "Bukhara Region",
+    "id": 492,
+    "code": null,
+    "order": 6
+  },
+  {
+    "name": "Samarkand Region",
+    "id": 493,
+    "code": null,
+    "order": 7
+  },
+  {
+    "name": "Navoiy Region",
+    "id": 497,
+    "code": null,
+    "order": 8
+  },
+  {
+    "name": "Jizzakh Region",
+    "id": 496,
+    "code": null,
+    "order": 9
+  },
+  {
+    "name": "Kashkadarya Region",
+    "id": 495,
+    "code": null,
+    "order": 10
+  },
+  {
+    "name": "Surkhandarya Region",
+    "id": 499,
+    "code": null,
+    "order": 11
+  },
+  {
+    "name": "Sirdarya Region",
+    "id": 500,
+    "code": null,
+    "order": 12
+  },
+  {
+    "name": "Khorezm Region",
+    "id": 504,
+    "code": null,
+    "order": 13
+  },
+  {
+    "name": "Republic of Karakalpakstan",
+    "id": 502,
+    "code": null,
+    "order": 14
+  }
+]

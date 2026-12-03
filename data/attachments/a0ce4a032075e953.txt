@@ -1,0 +1,15 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/banner/89/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 40
+
+BODY:
+{
+  "ends_at": "2026-12-03T07:12:43+00:00"
+}

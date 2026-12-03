@@ -1,0 +1,140 @@
+RESPONSE
+STATUS: 200
+TIME: 201ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:56:46 GMT
+  Content-Type: application/json
+  Content-Length: 2933
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 4b66b2fe068b44d1
+
+BODY:
+{
+  "count": 7,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 16,
+      "slug": "demo-rejalashtirilgan",
+      "title": "Запланированная статья",
+      "summary": "Запланированная статья — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-23T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-rejalashtirilgan"
+    },
+    {
+      "id": 15,
+      "slug": "demo-faqat-rus",
+      "title": "Статья только на русском",
+      "summary": "Статья только на русском — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-18T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-faqat-rus"
+    },
+    {
+      "id": 19,
+      "slug": "demo-extra-2",
+      "title": "Что подготовить перед продажей квартиры",
+      "summary": "Что подготовить перед продажей квартиры — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-18T08:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-2"
+    },
+    {
+      "id": 22,
+      "slug": "demo-extra-5",
+      "title": "Рынок частных домов",
+      "summary": "Рынок частных домов — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-15T05:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-5"
+    },
+    {
+      "id": 12,
+      "slug": "demo-ipoteka-yangiliklar",
+      "title": "Новые условия по ипотеке",
+      "summary": "Новые условия по ипотеке — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-13T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-ipoteka-yangiliklar"
+    },
+    {
+      "id": 25,
+      "slug": "demo-extra-8",
+      "title": "В Юнусабаде выросли цены",
+      "summary": "В Юнусабаде выросли цены — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-12T02:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-8"
+    },
+    {
+      "id": 28,
+      "slug": "demo-extra-11",
+      "title": "Жильё в Ташкентской области",
+      "summary": "Жильё в Ташкентской области — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-08T23:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-11"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+RESPONSE
+STATUS: 429
+TIME: 575ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 03 Dec 2026 06:53:44 GMT
+  Content-Type: application/json
+  Content-Length: 123
+  Connection: keep-alive
+  Retry-After: 960
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: ffc14fd91da04c93
+
+BODY:
+{
+  "message": "too ***",
+  "message_key": "too_many_requests",
+  "errors": {},
+  "exception_class": "TooManyRequestsException"
+}
