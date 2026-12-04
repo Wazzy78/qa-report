@@ -1,0 +1,56 @@
+RESPONSE
+STATUS: 200
+TIME: 196ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:26:20 GMT
+  Content-Type: application/json
+  Content-Length: 783
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c1834ad6f88b4881
+
+BODY:
+{
+  "id": 96,
+  "title": "[QA autotest] banner lxislm",
+  "type": "standard",
+  "link": "https://example.com/qa",
+  "advertiser": "QA autotest",
+  "order": 0,
+  "starts_at": "2027-01-03T06:26:19+05:00",
+  "ends_at": "2027-01-04T06:26:19+05:00",
+  "is_active": false,
+  "status": "inactive",
+  "platforms": [],
+  "price": null,
+  "tariff_price_per_day": "0.00",
+  "calculated_price": "0.00",
+  "effective_price": "0.00",
+  "price_source": "tariff",
+  "image_mobile_uz": {
+    "id": 2073299,
+    "url": "https://dev.cdn.joymeemedia.uz/banner/image/2026/12/04/01/qa_1wyz7pS.png",
+    "width": 34,
+    "height": 10
+  },
+  "image_mobile_ru": null,
+  "image_mobile_en": null,
+  "image_desktop_uz": null,
+  "image_desktop_ru": null,
+  "image_desktop_en": null,
+  "warnings": [
+    "no_desktop_image",
+    "low_resolution"
+  ],
+  "created_at": "2026-12-04T06:26:19.822666+05:00",
+  "updated_at": "2026-12-04T06:26:19.822771+05:00"
+}

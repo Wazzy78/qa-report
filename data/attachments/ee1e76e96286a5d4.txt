@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 403
+TIME: 191ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:09:30 GMT
+  Content-Type: application/json
+  Content-Length: 180
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: PATCH, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: e5dfbaec71b2431f
+
+BODY:
+{
+  "message": "A ve***",
+  "message_key": "username_change_not_allowed_for_verified_user",
+  "errors": {},
+  "exception_class": "ActionNotAllowedException"
+}

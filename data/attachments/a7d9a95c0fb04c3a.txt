@@ -1,0 +1,256 @@
+RESPONSE
+STATUS: 200
+TIME: 691ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:14:29 GMT
+  Content-Type: application/json
+  Content-Length: 5431
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 5614083665bb46a7
+
+BODY:
+{
+  "count": 11849,
+  "next": "https://api-dev.joymee.uz/api/v1/business/listings/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 616346,
+      "title": "test2",
+      "property_type": "commercial",
+      "status": "archived",
+      "price": "5588.00",
+      "currency": "USD",
+      "area_m2": "55.00",
+      "price_per_m2": "101.60",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Bektemir District",
+      "lat": 41.15406843956854,
+      "lng": 69.44049157769868,
+      "location_source": "district",
+      "published_at": "2026-08-29T10:48:29.010931+05:00",
+      "thumbnail": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/08/29/05/image_edc449f7-f32b-4580-808a-f7646add23fb.jpg"
+    },
+    {
+      "id": 616288,
+      "title": "Jej",
+      "property_type": "land",
+      "status": "expired",
+      "price": "120000.00",
+      "currency": "USD",
+      "area_m2": null,
+      "price_per_m2": null,
+      "land_sotix": "1.20",
+      "price_per_sotix": "100000.00",
+      "region": "Surkhandarya Region",
+      "district": "Sho'rchi District",
+      "lat": 41.32939081588108,
+      "lng": 69.25111432804067,
+      "location_source": "district",
+      "published_at": "2026-07-20T13:31:27+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616284,
+      "title": "Bbsbs",
+      "property_type": "commercial",
+      "status": "expired",
+      "price": "5000.00",
+      "currency": "USD",
+      "area_m2": "58.00",
+      "price_per_m2": "86.21",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Bektemir District",
+      "lat": 41.215872273924504,
+      "lng": 69.34320208380623,
+      "location_source": "district",
+      "published_at": "2026-07-18T19:31:49.855851+05:00",
+      "thumbnail": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/18/14/image_E333DD4F-8704-4FE0-91EA-2A6FB0422DC0.webp"
+    },
+    {
+      "id": 616281,
+      "title": "Чиланзар 10 1в2/3/4  Ор-р Шухрат перекресток",
+      "property_type": "apartment",
+      "status": "expired",
+      "price": "59000.00",
+      "currency": "USD",
+      "area_m2": "33.00",
+      "price_per_m2": "1787.88",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Chilonzor District",
+      "lat": 41.27980147654299,
+      "lng": 69.19746403327447,
+      "location_source": "exact",
+      "published_at": "2026-07-18T13:40:55.480558+05:00",
+      "thumbnail": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/18/08/photo_2026-07-18_13-39-06.webp"
+    },
+    {
+      "id": 616271,
+      "title": "Web kv test",
+      "property_type": "apartment",
+      "status": "expired",
+      "price": "213123.00",
+      "currency": "USD",
+      "area_m2": "23.00",
+      "price_per_m2": "9266.22",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Bektemir District",
+      "lat": 41.24451114085668,
+      "lng": 69.38910055233141,
+      "location_source": "district",
+      "published_at": "2026-07-18T11:23:20.319129+05:00",
+      "thumbnail": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/18/06/IMG_8983.webp"
+    },
+    {
+      "id": 616264,
+      "title": "ertaroq",
+      "property_type": "apartment",
+      "status": "expired",
+      "price": "123333.00",
+      "currency": "USD",
+      "area_m2": "123.00",
+      "price_per_m2": "1002.71",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Chilonzor District",
+      "lat": 41.27159589345679,
+      "lng": 69.18468663793526,
+      "location_source": "district",
+      "published_at": "2026-07-18T10:25:21+05:00",
+      "thumbnail": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/18/05/39_M80rVOa.webp"
+    },
+    {
+      "id": 616256,
+      "title": "Test 11 y",
+      "property_type": "commercial",
+      "status": "sold",
+      "price": "12000.00",
+      "currency": "USD",
+      "area_m2": "120.00",
+      "price_per_m2": "100.00",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Andijan Region",
+      "district": "Bo'ston District",
+      "lat": 40.69226239037714,
+      "lng": 71.91295028157505,
+      "location_source": "district",
+      "published_at": "2026-07-23T16:29:56+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616237,
+      "title": "Haha6",
+      "property_type": "house",
+      "status": "sold",
+      "price": "12000.00",
+      "currency": "USD",
+      "area_m2": "120.00",
+      "price_per_m2": "100.00",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Mirzo Ulug'bek District",
+      "lat": 41.308802357596306,
+      "lng": 69.29127172270348,
+      "location_source": "district",
+      "published_at": "2026-07-16T16:10:15.126053+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616212,
+      "title": "Ios tijorat",
+      "property_type": "commercial",
+      "status": "sold",
+      "price": "55555.00",
+      "currency": "USD",
+      "area_m2": "588.00",
+      "price_per_m2": "94.48",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Mirobod District",
+      "lat": 41.27507539847507,
+      "lng": 69.30142930026024,
+      "location_source": "district",
+      "published_at": "2026-07-13T17:50:17.323079+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616211,
+      "title": "Ios uy sotuv",
+      "property_type": "house",
+      "status": "sold",
+      "price": "200000.00",
+      "currency": "USD",
+      "area_m2": "80.00",
+      "price_per_m2": "2500.00",
+      "land_sotix": null,
+      "price_per_sotix": null,
+      "region": "Tashkent City",
+      "district": "Sergeli District",
+      "lat": 41.2326795376395,
+      "lng": 69.20854875178756,
+      "location_source": "district",
+      "published_at": "2026-07-13T17:48:37.969845+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616193,
+      "title": "Yer sotaman",
+      "property_type": "land",
+      "status": "archived",
+      "price": "153000.00",
+      "currency": "USD",
+      "area_m2": null,
+      "price_per_m2": null,
+      "land_sotix": "1.53",
+      "price_per_sotix": "100000.00",
+      "region": "Tashkent City",
+      "district": "Yakkasaroy District",
+      "lat": 41.28041294797853,
+      "lng": 69.25646644330207,
+      "location_source": "district",
+      "published_at": "2026-07-13T13:20:04.062264+05:00",
+      "thumbnail": null
+    },
+    {
+      "id": 616180,
+      "title": "Yer sotaman",
+      "property_type": "land",
+      "status": "archived",
+      "price": "121800.00",
+      "currency": "USD",
+      "area_m2": null,
+      "price_per_m2": null,
+      "land_sotix": "1.20",
+      "price_per_sotix": "101500.00",
+      "region": "Tashkent City",
+      "district": "Bektemir District",
+      "lat": 41.24077699281548,
+      "lng": 69.36713843578235,
+      "location_source": "district",
+      "published_at": "2026-07-23T16:20:46.311584+05:00",
+      "thumbnail": null
+    }
+  ]
+}

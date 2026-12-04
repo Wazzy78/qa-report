@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/file/2073274/
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

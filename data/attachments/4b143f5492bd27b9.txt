@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 200
+TIME: 571ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:10:14 GMT
+  Content-Type: application/json
+  Content-Length: 164
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: e9883333898b4a03
+
+BODY:
+{
+  "price": 1000,
+  "is_free": false,
+  "free_quota_left": 0,
+  "balance": 50000000,
+  "can_publish": true,
+  "shortfall": null,
+  "active_days": 10,
+  "payer_kind": "personal",
+  "payer_note": null
+}

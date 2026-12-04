@@ -1,0 +1,10 @@
+REQUEST
+METHOD: DELETE
+URL: https://api-dev.joymee.uz/api/v1/chat/message/385847/delete/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 0

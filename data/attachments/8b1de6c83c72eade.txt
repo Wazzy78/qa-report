@@ -1,0 +1,59 @@
+RESPONSE
+STATUS: 201
+TIME: 194ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:24:45 GMT
+  Content-Type: application/json
+  Content-Length: 775
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 9848d93d3c894dba
+
+BODY:
+{
+  "id": 113,
+  "slug": "qa-autotest-zdtncsfe",
+  "title_uz": "[QA autotest] article nxigln",
+  "title_ru": null,
+  "title_en": null,
+  "status": 1,
+  "state": "draft",
+  "published_at": null,
+  "category": {
+    "id": 151,
+    "slug": "qa-autotest-tsqrmzlr",
+    "name_uz": "[QA autotest] category drcuuk"
+  },
+  "cover_image": null,
+  "languages": [
+    "uz"
+  ],
+  "created_at": "2026-12-04T06:24:45.654783+05:00",
+  "updated_at": "2026-12-04T06:24:45.654999+05:00",
+  "summary_uz": "[QA autotest] summary xriflg",
+  "summary_ru": null,
+  "summary_en": null,
+  "seo_title_uz": null,
+  "seo_title_ru": null,
+  "seo_title_en": null,
+  "seo_description_uz": null,
+  "seo_description_ru": null,
+  "seo_description_en": null,
+  "blocks_uz": [],
+  "blocks_ru": [],
+  "blocks_en": [],
+  "region": null,
+  "district": null,
+  "created_by": 567149,
+  "url": "https://joymee.uz/yangiliklar/qa-autotest-zdtncsfe",
+  "warnings": []
+}

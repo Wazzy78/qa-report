@@ -1,0 +1,25 @@
+RESPONSE
+STATUS: 200
+TIME: 559ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:11:35 GMT
+  Content-Type: application/json
+  Content-Length: 67
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: f7305a7f719242d8
+
+BODY:
+{
+  "error": "-3",
+  "error_note": "Действие не найдено."
+}

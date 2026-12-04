@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 591ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:30:40 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 372ec01bd4974f85
+
+BODY:
+{
+  "id": 89057,
+  "name": "autotest-vedmzp",
+  "registration_id": "test-1d22aa2a-309b-4080-ae2c-8f3e33e3961b",
+  "device_id": "ea1c6ad8-cc71-4d06-8799-e95bf074b3fa",
+  "active": true,
+  "date_created": "2026-12-04T06:30:40.907263+05:00",
+  "type": "android"
+}

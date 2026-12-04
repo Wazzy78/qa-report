@@ -1,0 +1,1 @@
+payload: {'registration_id': 'test-a8756114-651b-4462-b17b-87c38f267e50', 'type': 'android', 'name': 'autotest-kqtaeh', 'device_id': '8b7fea66-587d-456f-9fc6-246d6c6e0265', 'active': True}

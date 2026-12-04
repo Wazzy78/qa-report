@@ -1,0 +1,25 @@
+RESPONSE
+STATUS: 500
+TIME: 563ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:17:29 GMT
+  Content-Type: application/json
+  Content-Length: 90
+  Connection: keep-alive
+  X-Frame-Options: DENY
+  Vary: origin, Accept-Language
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: a7379f8756e14d01
+
+BODY:
+{
+  "message": "Inte***",
+  "message_key": "internal_server_error",
+  "errors": {}
+}

@@ -1,0 +1,78 @@
+RESPONSE
+STATUS: 200
+TIME: 662ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:22:41 GMT
+  Content-Type: application/json
+  Content-Length: 629
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c7bee4b6a87046bd
+
+BODY:
+[
+  {
+    "type": 1,
+    "type_display": "Active",
+    "count": 2022
+  },
+  {
+    "type": 2,
+    "type_display": "In Progress",
+    "count": 108
+  },
+  {
+    "type": 3,
+    "type_display": "In Moderation",
+    "count": 86
+  },
+  {
+    "type": 4,
+    "type_display": "Deactivated by Time",
+    "count": 221201
+  },
+  {
+    "type": 5,
+    "type_display": "Deactivated by User",
+    "count": 5
+  },
+  {
+    "type": 6,
+    "type_display": "Deactivated by Moderator",
+    "count": 11321
+  },
+  {
+    "type": 7,
+    "type_display": "Deactivated by Report",
+    "count": 1248
+  },
+  {
+    "type": 9,
+    "type_display": "Sold",
+    "count": 29534
+  },
+  {
+    "type": 10,
+    "type_display": "Block Deactive",
+    "count": 0
+  },
+  {
+    "type": 11,
+    "type_display": "Deactivated by Account Deletion",
+    "count": 0
+  },
+  {
+    "type": null,
+    "type_display": "Total",
+    "count": 265525
+  }
+]

@@ -1,0 +1,50 @@
+RESPONSE
+STATUS: 200
+TIME: 577ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:29:48 GMT
+  Content-Type: application/json
+  Content-Length: 498
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: ad35ddce54994d50
+
+BODY:
+[
+  {
+    "price_per_day": 3000,
+    "is_active": true,
+    "id": 2,
+    "name": "Top",
+    "type": 2,
+    "created_at": "2026-07-06T06:09:27.406388+05:00",
+    "updated_at": "2026-12-03T10:43:44.850221+05:00"
+  },
+  {
+    "price_per_day": 2000,
+    "is_active": true,
+    "id": 3,
+    "name": "Raise",
+    "type": 3,
+    "created_at": "2026-07-06T06:09:27.406388+05:00",
+    "updated_at": "2026-12-03T10:53:57.529601+05:00"
+  },
+  {
+    "price_per_day": 5000,
+    "is_active": true,
+    "id": 1,
+    "name": "VIP",
+    "type": 1,
+    "created_at": "2026-07-06T06:09:27.406388+05:00",
+    "updated_at": "2026-12-03T12:16:12.837087+05:00"
+  }
+]

@@ -1,0 +1,16 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/announcement/report/617523/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 52
+
+BODY:
+{
+  "reason": 3,
+  "text": "[QA ***"
+}

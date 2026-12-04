@@ -1,0 +1,21 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dictionary/saved-filter/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 85
+
+BODY:
+{
+  "name": "[QA autotest] filter",
+  "filters": {
+    "category": [
+      8
+    ],
+    "price_from": "36000"
+  }
+}

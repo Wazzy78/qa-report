@@ -1,0 +1,168 @@
+RESPONSE
+STATUS: 200
+TIME: 1858ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:27:46 GMT
+  Content-Type: application/json
+  Content-Length: 3249
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 58aac5930ec641a6
+
+BODY:
+{
+  "count": 94042,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/chat/room/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 182000,
+      "user": {
+        "id": 566863,
+        "full_name": "a***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.519866+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181999,
+      "user": {
+        "id": 566840,
+        "full_name": "Muh***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.498505+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181998,
+      "user": {
+        "id": 566838,
+        "full_name": "Ab***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.480185+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181997,
+      "user": {
+        "id": 566819,
+        "full_name": "Di***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.458505+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181996,
+      "user": {
+        "id": 566817,
+        "full_name": "mu***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.441821+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181995,
+      "user": {
+        "id": 566816,
+        "full_name": "***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.428403+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181994,
+      "user": {
+        "id": 566812,
+        "full_name": "Ixti***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.415803+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181993,
+      "user": {
+        "id": 566811,
+        "full_name": "***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.403622+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181992,
+      "user": {
+        "id": 566806,
+        "full_name": "F***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.389125+05:00"
+      },
+      "unread_count": 0
+    },
+    {
+      "id": 181991,
+      "user": {
+        "id": 566805,
+        "full_name": "***",
+        "avatar": null
+      },
+      "last_message": {
+        "message": "Ilov***",
+        "is_read": false,
+        "created_at": "2026-09-10T17:35:36.378807+05:00"
+      },
+      "unread_count": 0
+    }
+  ]
+}

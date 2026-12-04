@@ -1,0 +1,141 @@
+RESPONSE
+STATUS: 200
+TIME: 273ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:09:41 GMT
+  Content-Type: application/json
+  Content-Length: 2401
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 60d927e025254130
+
+BODY:
+{
+  "id": 548971,
+  "title": "Продаётся 2 комнатная квартира в Новостройке!!!",
+  "slug": "prodaetsia-2-komnatnaia-kvartira-v-novostroike-893035",
+  "deal_type": 3,
+  "property_type": 1,
+  "category": 8,
+  "advertiser_type": 2,
+  "advertiser_type_locked": false,
+  "description": "Продаю готовые квартиры с кадастром в Новостройке \nАдрес: Яшнабадский р-н (Лисунова) Ориентир: Дворец «Авиастроителей»\n\n2-ком 45 м2 Цена: 57 000 у.е\nНе упустите свой шанс!!!\n\n+998(93) 519-07 00",
+  "address_line": "Toshkent shahri, Yashnobod tumani",
+  "phone_number": "+99***",
+  "location": {
+    "latitude": null,
+    "longitude": null
+  },
+  "status": 1,
+  "is_liked": false,
+  "audio": null,
+  "district": {
+    "id": 2391,
+    "name": "Yashnobod District"
+  },
+  "region": {
+    "id": 491,
+    "name": "Tashkent City"
+  },
+  "country": {
+    "id": 81,
+    "name": "Uzbekistan"
+  },
+  "mortgage_available": false,
+  "media": [
+    {
+      "file": {
+        "id": 1712095,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016303.webp"
+      },
+      "order": 1,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1712096,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016302.webp"
+      },
+      "order": 1,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1712097,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016319.webp"
+      },
+      "order": 1,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1712098,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016316.webp"
+      },
+      "order": 1,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1712099,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016304.webp"
+      },
+      "order": 1,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1712100,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016298.webp"
+      },
+      "order": 1,
+      "is_cover": true
+    }
+  ],
+  "pricing": {
+    "currency": 2,
+    "price": "57000.00",
+    "price_from": null,
+    "price_to": null,
+    "currency_display": "y.e"
+  },
+  "seller": {
+    "id": 562955,
+    "first_name": "За***",
+    "last_name": "Кап***",
+    "avatar": null,
+    "bio": "",
+    "username": "zastroishchika_1",
+    "is_verified": false,
+    "rating_avg": 5.0,
+    "review_count": 1,
+    "my_review": null,
+    "agency": null
+  },
+  "detail": {
+    "area_m2": "45.00",
+    "repair": 4,
+    "room_quantity": 0,
+    "apartment_type": 2,
+    "floor_number": 2,
+    "floors_count": 3
+  },
+  "stats": {
+    "calls": 18,
+    "shares": 28,
+    "views": 4415,
+    "comments": 0,
+    "likes": 18
+  },
+  "ads_at": "2026-07-06T18:19:13.830644+05:00",
+  "previous_price": null
+}

@@ -1,0 +1,19 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/notification/device/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 181
+
+BODY:
+{
+  "registration_id": "test-1d22aa2a-309b-4080-ae2c-8f3e33e3961b",
+  "type": "android",
+  "name": "autotest-vedmzp-2",
+  "device_id": "ea1c6ad8-cc71-4d06-8799-e95bf074b3fa",
+  "active": true
+}

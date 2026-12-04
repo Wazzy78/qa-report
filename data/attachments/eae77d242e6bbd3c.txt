@@ -1,0 +1,17 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/leads/80/unlock/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 97
+
+BODY:
+{
+  "lead_id": 80,
+  "mode": "vip",
+  "idempotency_key": "qa-autotest-a6fdb39b88544178b7466ebc0a393846"
+}

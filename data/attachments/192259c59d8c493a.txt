@@ -1,0 +1,33 @@
+RESPONSE
+STATUS: 200
+TIME: 198ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:29:39 GMT
+  Content-Type: application/json
+  Content-Length: 212
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 8a01c4e4b0ae4379
+
+BODY:
+{
+  "id": 19,
+  "deal_type": 102,
+  "property_type": 5,
+  "active_days": 30,
+  "price": 0,
+  "country": null,
+  "region": null,
+  "is_active": true,
+  "created_at": "2026-07-06T16:11:51.619672+05:00",
+  "updated_at": "2026-12-04T06:29:39.186700+05:00"
+}

@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-03151af2-57ac-47bd-b5c6-19a3ddf780e4', 'type': 'android', 'name': 'autotest-hwgxgt', 'device_id': 'a2b15c22-1e78-426b-9782-1ffbbd37b3f3', 'active': True}

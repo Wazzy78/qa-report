@@ -1,3 +1,0 @@
-phone: +998888672005
-district_id: 2447
-overrides: {}

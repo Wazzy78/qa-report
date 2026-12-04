@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 201
+TIME: 563ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:25:15 GMT
+  Content-Type: application/json
+  Content-Length: 179
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 8b918c0548fe4f8c
+
+BODY:
+{
+  "id": 155,
+  "slug": "qa-autotest-clfkxzek",
+  "name_uz": "[QA autotest] category bcjnbk",
+  "name_ru": null,
+  "name_en": null,
+  "order": 999,
+  "cover_image": null,
+  "is_active": false,
+  "article_count": 0
+}

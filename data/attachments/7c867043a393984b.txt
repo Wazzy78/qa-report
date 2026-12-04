@@ -1,0 +1,33 @@
+RESPONSE
+STATUS: 200
+TIME: 267ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:28:57 GMT
+  Content-Type: application/json
+  Content-Length: 117
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 0118fc03995a4d54
+
+BODY:
+[
+  {
+    "id": 567148,
+    "moderator": "QA Moderator QA",
+    "data": {
+      "01.12.2026": 0,
+      "02.12.2026": 0,
+      "03.12.2026": 213,
+      "04.12.2026": 20
+    }
+  }
+]

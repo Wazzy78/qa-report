@@ -1,0 +1,56 @@
+RESPONSE
+STATUS: 200
+TIME: 563ms
+
+HEADERS:
+  Server: nginx
+  Date: Fri, 04 Dec 2026 01:16:11 GMT
+  Content-Type: application/json
+  Content-Length: 482
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 0437ac55a2c74564
+
+BODY:
+{
+  "count": 2,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "kind": "member",
+      "id": 17,
+      "user": {
+        "id": 567152,
+        "name": "QA Realtor QA",
+        "phone": "+99***"
+      },
+      "role": "realtor",
+      "status": "active",
+      "joined_at": "2026-12-02T21:38:38.038763Z",
+      "spent_this_month": 0,
+      "can_remove": true
+    },
+    {
+      "kind": "member",
+      "id": 16,
+      "user": {
+        "id": 567151,
+        "name": "QA Agency Admin QA",
+        "phone": "+99***"
+      },
+      "role": "agency_admin",
+      "status": "active",
+      "joined_at": "2026-12-02T21:38:38.033438Z",
+      "spent_this_month": 0,
+      "can_remove": false
+    }
+  ]
+}
