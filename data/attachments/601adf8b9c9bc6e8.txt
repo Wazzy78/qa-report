@@ -1,0 +1,15 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/617600/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 18
+
+BODY:
+{
+  "latitude": 41.3
+}

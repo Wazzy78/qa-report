@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 581ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:29:43 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 92d1bc4788b443d5
+
+BODY:
+{
+  "id": 89058,
+  "name": "autotest-gxkqje",
+  "registration_id": "test-cb65fe51-9dee-4588-8256-daa8003c6041",
+  "device_id": "ded3f930-a880-4dd9-a791-112aea3a30da",
+  "active": true,
+  "date_created": "2026-12-05T06:29:43.646683+05:00",
+  "type": "android"
+}

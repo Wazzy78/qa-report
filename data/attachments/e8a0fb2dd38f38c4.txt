@@ -1,0 +1,10 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/file/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 325
+  Content-Type: multipart/form-data; boundary=7ba42a63c3f1941cedc51ff170e7d18c

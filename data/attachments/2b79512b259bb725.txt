@@ -1,0 +1,31 @@
+RESPONSE
+STATUS: 200
+TIME: 691ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:13:48 GMT
+  Content-Type: application/json
+  Content-Length: 161
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: e3a01ff8b35e46d6
+
+BODY:
+{
+  "count": 10081,
+  "currency": "USD",
+  "excluded_other_currency": 578,
+  "median": "1562.50",
+  "p25": "1250.00",
+  "p75": "2000.00",
+  "date_from": "2026-07-01",
+  "date_to": "2026-07-18"
+}

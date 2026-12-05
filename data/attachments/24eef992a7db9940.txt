@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/dashboard/authentication/blocked_contact/63/
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

@@ -1,0 +1,18 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/notification/device/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 179
+
+BODY:
+{
+  "registration_id": "test-2618942c-0d60-443e-ac2a-6c4dcef825f9",
+  "type": "android",
+  "name": "autotest-htyade",
+  "device_id": "53e2c9cd-fe9d-4f48-b9bf-4e715ac7071d",
+  "active": true
+}

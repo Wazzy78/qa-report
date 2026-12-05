@@ -1,0 +1,485 @@
+RESPONSE
+STATUS: 200
+TIME: 208ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:23:30 GMT
+  Content-Type: application/json
+  Content-Length: 9348
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d1a048945a2d4bca
+
+BODY:
+{
+  "count": 21,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 117,
+      "slug": "qa-autotest-cgsbnjvd",
+      "title_uz": "[QA autotest] article ubjmwg",
+      "title_ru": null,
+      "title_en": null,
+      "status": 1,
+      "state": "draft",
+      "published_at": null,
+      "category": {
+        "id": 161,
+        "slug": "qa-autotest-wcwxjujr",
+        "name_uz": "[QA autotest] category iarlzb"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz"
+      ],
+      "created_at": "2026-12-05T06:23:29.968800+05:00",
+      "updated_at": "2026-12-05T06:23:29.969203+05:00"
+    },
+    {
+      "id": 28,
+      "slug": "demo-extra-11",
+      "title_uz": "Toshkent viloyatida uy-joy",
+      "title_ru": "Жильё в Ташкентской области",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-08T23:41:11.289853+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.333245+05:00",
+      "updated_at": "2026-11-20T10:41:11.333433+05:00"
+    },
+    {
+      "id": 27,
+      "slug": "demo-extra-10",
+      "title_uz": "Ko'chmas mulk soliqlari",
+      "title_ru": "Налоги на недвижимость",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-10T00:41:11.289853+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.331929+05:00",
+      "updated_at": "2026-11-20T10:41:11.332045+05:00"
+    },
+    {
+      "id": 26,
+      "slug": "demo-extra-9",
+      "title_uz": "Ijarachi bilan shartnoma tuzish",
+      "title_ru": "Как заключить договор с арендатором",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-11T01:41:11.289853+05:00",
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name_uz": "Bozor tahlili"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.330539+05:00",
+      "updated_at": "2026-11-20T10:41:11.330661+05:00"
+    },
+    {
+      "id": 25,
+      "slug": "demo-extra-8",
+      "title_uz": "Yunusobodda narxlar o'sdi",
+      "title_ru": "В Юнусабаде выросли цены",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-12T02:41:11.289853+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.329100+05:00",
+      "updated_at": "2026-11-20T10:41:11.329221+05:00"
+    },
+    {
+      "id": 24,
+      "slug": "demo-extra-7",
+      "title_uz": "Ipoteka kalkulyatori qanday ishlaydi",
+      "title_ru": "Как работает ипотечный калькулятор",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-13T03:41:11.289853+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.327284+05:00",
+      "updated_at": "2026-11-20T10:41:11.327461+05:00"
+    },
+    {
+      "id": 23,
+      "slug": "demo-extra-6",
+      "title_uz": "Tijorat ko'chmas mulki",
+      "title_ru": "Коммерческая недвижимость",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-14T04:41:11.289853+05:00",
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name_uz": "Bozor tahlili"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.325792+05:00",
+      "updated_at": "2026-11-20T10:41:11.325921+05:00"
+    },
+    {
+      "id": 22,
+      "slug": "demo-extra-5",
+      "title_uz": "Hovli uylar bozori",
+      "title_ru": "Рынок частных домов",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-15T05:41:11.289853+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.324187+05:00",
+      "updated_at": "2026-11-20T10:41:11.324309+05:00"
+    },
+    {
+      "id": 21,
+      "slug": "demo-extra-4",
+      "title_uz": "Kvartira tanlashda 5 ta xato",
+      "title_ru": "5 ошибок при выборе квартиры",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-16T06:41:11.289853+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.322057+05:00",
+      "updated_at": "2026-11-20T10:41:11.322210+05:00"
+    },
+    {
+      "id": 20,
+      "slug": "demo-extra-3",
+      "title_uz": "Yangi qurilish loyihalari",
+      "title_ru": "Новые строительные проекты",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-17T07:41:11.289853+05:00",
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name_uz": "Bozor tahlili"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.320134+05:00",
+      "updated_at": "2026-11-20T10:41:11.320276+05:00"
+    },
+    {
+      "id": 19,
+      "slug": "demo-extra-2",
+      "title_uz": "Uy sotishdan oldin nimalarni tayyorlash kerak",
+      "title_ru": "Что подготовить перед продажей квартиры",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-18T08:41:11.289853+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.318656+05:00",
+      "updated_at": "2026-11-20T10:41:11.318808+05:00"
+    },
+    {
+      "id": 18,
+      "slug": "demo-extra-1",
+      "title_uz": "Chilonzorda ijara narxlari",
+      "title_ru": "Цены аренды в Чиланзаре",
+      "title_en": null,
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-19T09:41:11.289853+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:41:11.316331+05:00",
+      "updated_at": "2026-11-20T10:41:11.316603+05:00"
+    },
+    {
+      "id": 17,
+      "slug": "demo-qoralama",
+      "title_uz": "Qoralama maqola",
+      "title_ru": "Черновик статьи",
+      "title_en": "",
+      "status": 1,
+      "state": "draft",
+      "published_at": null,
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.594417+05:00",
+      "updated_at": "2026-11-20T10:39:41.594542+05:00"
+    },
+    {
+      "id": 16,
+      "slug": "demo-rejalashtirilgan",
+      "title_uz": "Rejalashtirilgan maqola (kelajakda chiqadi)",
+      "title_ru": "Запланированная статья",
+      "title_en": "",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-23T10:39:41.558849+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.593150+05:00",
+      "updated_at": "2026-11-20T10:39:41.593255+05:00"
+    },
+    {
+      "id": 15,
+      "slug": "demo-faqat-rus",
+      "title_uz": "",
+      "title_ru": "Статья только на русском",
+      "title_en": "",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-18T10:39:41.558849+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.591903+05:00",
+      "updated_at": "2026-11-20T10:39:41.592009+05:00"
+    },
+    {
+      "id": 14,
+      "slug": "demo-samarqand-bozori",
+      "title_uz": "Samarqand ko'chmas mulk bozori",
+      "title_ru": "Рынок недвижимости Самарканда",
+      "title_en": "",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-10-30T10:39:41.558849+05:00",
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name_uz": "Bozor tahlili"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.590647+05:00",
+      "updated_at": "2026-11-20T10:39:41.590772+05:00"
+    },
+    {
+      "id": 13,
+      "slug": "demo-yangi-binolar",
+      "title_uz": "Yangi binolar: nimaga e'tibor berish kerak",
+      "title_ru": "Новостройки: на что обратить внимание",
+      "title_en": "",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-06T10:39:41.558849+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.589325+05:00",
+      "updated_at": "2026-11-20T10:39:41.589571+05:00"
+    },
+    {
+      "id": 12,
+      "slug": "demo-ipoteka-yangiliklar",
+      "title_uz": "Ipoteka bo'yicha yangi shartlar",
+      "title_ru": "Новые условия по ипотеке",
+      "title_en": "",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-13T10:39:41.558849+05:00",
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name_uz": "Yangiliklar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "created_at": "2026-11-20T10:39:41.588104+05:00",
+      "updated_at": "2026-11-20T10:39:41.588210+05:00"
+    },
+    {
+      "id": 11,
+      "slug": "demo-ijara-maslahatlar",
+      "title_uz": "Ijaraga uy olishda 7 ta maslahat",
+      "title_ru": "7 советов при аренде жилья",
+      "title_en": "7 tips for renting a home",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-17T10:39:41.558849+05:00",
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name_uz": "Maslahatlar"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru",
+        "en"
+      ],
+      "created_at": "2026-11-20T10:39:41.586880+05:00",
+      "updated_at": "2026-11-20T10:39:41.586989+05:00"
+    },
+    {
+      "id": 10,
+      "slug": "demo-toshkent-narxlar-2026",
+      "title_uz": "Toshkentda kvartira narxlari: 2026 kuzi",
+      "title_ru": "Цены на квартиры в Ташкенте: осень 2026",
+      "title_en": "Tashkent apartment prices: autumn 2026",
+      "status": 2,
+      "state": "published",
+      "published_at": "2026-11-19T10:39:41.558849+05:00",
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name_uz": "Bozor tahlili"
+      },
+      "cover_image": null,
+      "languages": [
+        "uz",
+        "ru",
+        "en"
+      ],
+      "created_at": "2026-11-20T10:39:41.585238+05:00",
+      "updated_at": "2026-11-20T10:39:41.585459+05:00"
+    },
+    {
+      "id": 1,
+      "slug": "test-yangiliklar-bloklari-dev-tekshiruv",
+      "title_uz": "Test: Yangiliklar bloklari (dev tekshiruv)",
+      "title_ru": "",
+      "title_en": "",
+      "status": 1,
+      "state": "draft",
+      "published_at": null,
+      "category": null,
+      "cover_image": null,
+      "languages": [
+        "uz"
+      ],
+      "created_at": "2026-11-19T12:53:49.678611+05:00",
+      "updated_at": "2026-11-19T14:49:26.777808+05:00"
+    }
+  ]
+}

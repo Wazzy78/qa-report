@@ -1,0 +1,29 @@
+RESPONSE
+STATUS: 400
+TIME: 562ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:20:12 GMT
+  Content-Type: application/json
+  Content-Length: 147
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d49b561159bd4236
+
+BODY:
+{
+  "message": "\"bog***",
+  "message_key": "invalid",
+  "errors": {
+    "kyc_status": "invalid_choice"
+  },
+  "exception_class": "ValidationError"
+}

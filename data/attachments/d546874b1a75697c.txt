@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 403
+TIME: 562ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:08:30 GMT
+  Content-Type: application/json
+  Content-Length: 181
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: PATCH, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d1bb21edab354962
+
+BODY:
+{
+  "message": "A ve***",
+  "message_key": "phone_change_not_allowed_for_verified_user",
+  "errors": {},
+  "exception_class": "ActionNotAllowedException"
+}

@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 200
+TIME: 564ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:17:28 GMT
+  Content-Type: application/json
+  Content-Length: 163
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: eccd577391e54426
+
+BODY:
+{
+  "id": 567148,
+  "first_name": "QA ***",
+  "last_name": "***",
+  "username": "qa_moderator",
+  "email": "***",
+  "phone": "+99***",
+  "bio": null,
+  "avatar": null,
+  "role": "moderator"
+}

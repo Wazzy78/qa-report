@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-1d22aa2a-309b-4080-ae2c-8f3e33e3961b', 'type': 'android', 'name': 'autotest-vedmzp', 'device_id': 'ea1c6ad8-cc71-4d06-8799-e95bf074b3fa', 'active': True}

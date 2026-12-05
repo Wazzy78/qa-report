@@ -1,0 +1,47 @@
+RESPONSE
+STATUS: 200
+TIME: 569ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:26:07 GMT
+  Content-Type: application/json
+  Content-Length: 324
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: dee8d629175b4e0e
+
+BODY:
+{
+  "date_from": "2026-11-06",
+  "date_to": "2026-12-05",
+  "types": [
+    {
+      "type": "premium",
+      "banner_count": 2,
+      "views": 178,
+      "clicks": 6,
+      "ctr": 3.37,
+      "revenue": 2785714.29,
+      "unspread_banner_count": 0,
+      "cpm": 15650080.28
+    },
+    {
+      "type": "standard",
+      "banner_count": 2,
+      "views": 92,
+      "clicks": 4,
+      "ctr": 4.35,
+      "revenue": 50000.0,
+      "unspread_banner_count": 0,
+      "cpm": 543478.26
+    }
+  ]
+}

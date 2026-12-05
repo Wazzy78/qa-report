@@ -1,0 +1,41 @@
+RESPONSE
+STATUS: 200
+TIME: 199ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:18:40 GMT
+  Content-Type: application/json
+  Content-Length: 265
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: b0be872c8283408f
+
+BODY:
+{
+  "pages_count": 1,
+  "items_count": 1,
+  "current_page": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 8609,
+      "user": {
+        "id": 567147,
+        "avatar": null,
+        "first_name": "QA***",
+        "last_name": "***"
+      },
+      "text": "[QA ***",
+      "created_at": "2026-12-05T06:18:40.438394+05:00"
+    }
+  ]
+}

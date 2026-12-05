@@ -1,0 +1,14 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/announcement/617554/statistic_update/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 17
+
+BODY:
+{
+  "event_type": 2
+}

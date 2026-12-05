@@ -1,0 +1,1 @@
+payload: {'registration_id': 'test-0a4152d8-0625-41a9-b1ce-43a035403b78', 'type': 'android', 'name': 'autotest-rslnqt-2', 'device_id': '516f6a78-f503-4d75-b00c-01c85db49166', 'active': True}

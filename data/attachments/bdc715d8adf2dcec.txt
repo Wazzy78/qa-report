@@ -1,1 +1,0 @@
-payload: {'name': '[QA autotest] create', 'filters': {'category': [8], 'price_from': '287000'}}

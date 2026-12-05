@@ -1,0 +1,56 @@
+RESPONSE
+STATUS: 200
+TIME: 558ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:24:15 GMT
+  Content-Type: application/json
+  Content-Length: 524
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 3fb36e29b4af4cf1
+
+BODY:
+[
+  {
+    "id": 4,
+    "slug": "demo-bozor-tahlili",
+    "name_uz": "Bozor tahlili",
+    "name_ru": "Анализ рынка",
+    "name_en": "Market analysis",
+    "order": 1,
+    "cover_image": null,
+    "is_active": true,
+    "article_count": 5
+  },
+  {
+    "id": 5,
+    "slug": "demo-maslahatlar",
+    "name_uz": "Maslahatlar",
+    "name_ru": "Советы",
+    "name_en": "Tips",
+    "order": 2,
+    "cover_image": null,
+    "is_active": true,
+    "article_count": 7
+  },
+  {
+    "id": 6,
+    "slug": "demo-yangiliklar",
+    "name_uz": "Yangiliklar",
+    "name_ru": "Новости",
+    "name_en": "News",
+    "order": 3,
+    "cover_image": null,
+    "is_active": true,
+    "article_count": 7
+  }
+]

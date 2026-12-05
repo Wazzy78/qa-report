@@ -1,0 +1,141 @@
+RESPONSE
+STATUS: 200
+TIME: 221ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:29:51 GMT
+  Content-Type: application/json
+  Content-Length: 2945
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d10ecb81afec4854
+
+BODY:
+{
+  "count": 81,
+  "next": "https://api-dev.joymee.uz/api/v1/notification/notification/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 94199,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request lkgspb» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617624,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:23:22.624379+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94198,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request ifulbe» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617623,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:23:18.304429+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94197,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request gmwyvq» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617622,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:23:12.734652+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94196,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request ebizng» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617621,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:23:05.458215+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94195,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request eflzub» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617620,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:22:55.916493+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94193,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request jemird» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617568,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-05T06:09:59.688495+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94188,
+      "title": "Yangi sharh: ★4",
+      "body": "[QA autotest] review nkqcfh",
+      "type": 23,
+      "context_id": 567153,
+      "data": {
+        "review_id": 19,
+        "seller_id": 567153
+      },
+      "image": null,
+      "created_at": "2026-12-05T06:07:01.124123+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94185,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request umwhmg» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617527,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-04T06:24:19.599816+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94184,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request rghyds» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617526,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-04T06:24:15.278723+05:00",
+      "is_read": false
+    },
+    {
+      "id": 94183,
+      "title": "Yangi shikoyat",
+      "body": "«[QA autotest] buy request iuwzps» e'loningizga shikoyat tushdi. Agar e'lon endi dolzarb bo'lmasa, uni faolsizlantiring.",
+      "type": 20,
+      "context_id": 617525,
+      "data": null,
+      "image": null,
+      "created_at": "2026-12-04T06:24:09.780759+05:00",
+      "is_read": false
+    }
+  ]
+}

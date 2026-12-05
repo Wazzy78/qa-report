@@ -1,0 +1,51 @@
+RESPONSE
+STATUS: 200
+TIME: 574ms
+
+HEADERS:
+  Server: nginx
+  Date: Sat, 05 Dec 2026 01:17:57 GMT
+  Content-Type: application/json
+  Content-Length: 558
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 89a5035482a44c58
+
+BODY:
+{
+  "id": 567153,
+  "first_name": "QA***",
+  "last_name": "***",
+  "username": "qa_user_a",
+  "avatar": null,
+  "email": "***",
+  "bio": null,
+  "phone": "+99***",
+  "balance": 50000000,
+  "is_online": false,
+  "is_verified": false,
+  "block": null,
+  "show_phone": true,
+  "announcements_count": {
+    "seller": 0,
+    "buyer": 0
+  },
+  "rating_avg": 0.0,
+  "review_count": 0,
+  "last_login": "2026-12-05T06:06:57.169248+05:00",
+  "last_activity_at": "2026-12-05T06:16:58.504384+05:00",
+  "date_joined": "2026-12-03T02:45:29.042528+05:00",
+  "is_deleted": false,
+  "deleted_at": null,
+  "deleted_by": null,
+  "deleted_reason": null,
+  "app": null,
+  "agency": null
+}
