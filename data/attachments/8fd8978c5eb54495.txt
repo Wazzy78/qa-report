@@ -1,0 +1,15 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/auth/otp/verify/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 76
+
+BODY:
+{
+  "verification_token": "f4dc***",
+  "code": "000000"
+}

@@ -1,0 +1,18 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/file/617713/reorder/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 32
+
+BODY:
+{
+  "file_ids": [
+    3042510,
+    3042509
+  ]
+}

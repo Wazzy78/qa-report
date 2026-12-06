@@ -1,0 +1,15 @@
+REQUEST
+METHOD: DELETE
+URL: https://api-dev.joymee.uz/api/v1/announcement/617697/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 13
+
+BODY:
+{
+  "status": 8
+}

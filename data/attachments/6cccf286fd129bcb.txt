@@ -1,0 +1,16 @@
+REQUEST
+METHOD: DELETE
+URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/bulk_delete/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 27
+
+BODY:
+{
+  "announcements": [
+    617704
+  ]
+}

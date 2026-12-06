@@ -1,0 +1,10 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/account/anon/register/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  X-Anon-Id: 23b894594b7845e7b622f7f63313e118%4552cdbc891e3570
+  Content-Length: 0

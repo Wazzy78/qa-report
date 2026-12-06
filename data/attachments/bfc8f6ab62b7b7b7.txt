@@ -1,0 +1,25 @@
+RESPONSE
+STATUS: 200
+TIME: 552ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:11:07 GMT
+  Content-Type: application/json
+  Content-Length: 72
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6388ac33fc7a4cbf
+
+BODY:
+{
+  "error": "-8",
+  "error_note": "Ошибка в запросе от Click."
+}

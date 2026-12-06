@@ -1,1 +1,0 @@
-payload: {'bio': '[QA autotest] bio grswlo', 'show_phone': False}

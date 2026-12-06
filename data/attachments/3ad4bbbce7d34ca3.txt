@@ -1,2 +1,0 @@
-receiver_id: 567147
-message: [QA autotest] message zllkeo

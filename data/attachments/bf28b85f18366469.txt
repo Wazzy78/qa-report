@@ -1,0 +1,17 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dashboard/article/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 80
+
+BODY:
+{
+  "status": 1,
+  "slug": "not a slug!",
+  "title_uz": "[QA autotest] article gkvjju"
+}

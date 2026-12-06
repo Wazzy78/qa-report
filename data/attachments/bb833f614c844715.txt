@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/chat/message/182319/
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

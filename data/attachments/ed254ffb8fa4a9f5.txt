@@ -1,0 +1,4097 @@
+RESPONSE
+STATUS: 200
+TIME: 1351ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:09:56 GMT
+  Content-Type: application/json
+  Content-Length: 59020
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c55e53be59a04469
+
+BODY:
+[
+  {
+    "id": 246233,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.310735941198935,
+      "longitude": 69.23953806287389
+    }
+  },
+  {
+    "id": 309547,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31088423377318,
+      "longitude": 69.23947789740635
+    }
+  },
+  {
+    "id": 245649,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.310920338689364,
+      "longitude": 69.23947119289527
+    }
+  },
+  {
+    "id": 245024,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1100000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.310910728562554,
+      "longitude": 69.23932076748154
+    }
+  },
+  {
+    "id": 391778,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 80.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31096550508941,
+      "longitude": 69.2394662211773
+    }
+  },
+  {
+    "id": 279393,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31100363341077,
+      "longitude": 69.23960363958831
+    }
+  },
+  {
+    "id": 246650,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 95.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3109363663866,
+      "longitude": 69.2393270926801
+    }
+  },
+  {
+    "id": 245590,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.311003966503144,
+      "longitude": 69.23950672683526
+    }
+  },
+  {
+    "id": 247469,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 127.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31103654507821,
+      "longitude": 69.23956023225247
+    }
+  },
+  {
+    "id": 248204,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 101.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.311033257918325,
+      "longitude": 69.23948190200099
+    }
+  },
+  {
+    "id": 245781,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 900000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.310977,
+      "longitude": 69.2392835
+    }
+  },
+  {
+    "id": 389724,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 95.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31107034096572,
+      "longitude": 69.2395634900441
+    }
+  },
+  {
+    "id": 242034,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 800000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.311047029636995,
+      "longitude": 69.23946987400794
+    }
+  },
+  {
+    "id": 390290,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31108411339561,
+      "longitude": 69.2395964840767
+    }
+  },
+  {
+    "id": 279368,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3110677740053,
+      "longitude": 69.23952300522225
+    }
+  },
+  {
+    "id": 330894,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 95.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31104396966887,
+      "longitude": 69.23943582182703
+    }
+  },
+  {
+    "id": 247581,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.310975,
+      "longitude": 69.2392456
+    }
+  },
+  {
+    "id": 253389,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 105.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31108898638589,
+      "longitude": 69.23952050241046
+    }
+  },
+  {
+    "id": 252130,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 107.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31108615653837,
+      "longitude": 69.23950357870673
+    }
+  },
+  {
+    "id": 241722,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 850000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31109459016978,
+      "longitude": 69.23953190766431
+    }
+  },
+  {
+    "id": 390808,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31110793100798,
+      "longitude": 69.2395766572199
+    }
+  },
+  {
+    "id": 253067,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1600.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31109199962434,
+      "longitude": 69.23950300000001
+    }
+  },
+  {
+    "id": 246468,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.311102318929265,
+      "longitude": 69.23953449339739
+    }
+  },
+  {
+    "id": 246719,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 95.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31106930062072,
+      "longitude": 69.23940440087303
+    }
+  },
+  {
+    "id": 243670,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31111571446478,
+      "longitude": 69.23951120299442
+    }
+  },
+  {
+    "id": 283988,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 60.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.311158506835845,
+      "longitude": 69.2396588399042
+    }
+  },
+  {
+    "id": 321981,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31114885374978,
+      "longitude": 69.23956871850574
+    }
+  },
+  {
+    "id": 235066,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 999000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31113954516751,
+      "longitude": 69.2394515372903
+    }
+  },
+  {
+    "id": 246561,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31113707629958,
+      "longitude": 69.2393994311024
+    }
+  },
+  {
+    "id": 393411,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31118496513008,
+      "longitude": 69.23946299586781
+    }
+  },
+  {
+    "id": 226358,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 80.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31117672313841,
+      "longitude": 69.2392543288342
+    }
+  },
+  {
+    "id": 227130,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 108.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31124516190248,
+      "longitude": 69.23917715371091
+    }
+  },
+  {
+    "id": 290930,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 84.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31144987854175,
+      "longitude": 69.23911789866227
+    }
+  },
+  {
+    "id": 252194,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 95.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3139381053091,
+      "longitude": 69.2430110681452
+    }
+  },
+  {
+    "id": 248058,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.313989558589874,
+      "longitude": 69.24297879450188
+    }
+  },
+  {
+    "id": 321312,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3139976590615,
+      "longitude": 69.2430250997938
+    }
+  },
+  {
+    "id": 287911,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 85.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31413550933738,
+      "longitude": 69.24303392382404
+    }
+  },
+  {
+    "id": 247551,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 116.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.313973873397686,
+      "longitude": 69.24353647516976
+    }
+  },
+  {
+    "id": 225310,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1500000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314008452878106,
+      "longitude": 69.24369361658616
+    }
+  },
+  {
+    "id": 304526,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 600.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314727783203125,
+      "longitude": 69.23823547363281
+    }
+  },
+  {
+    "id": 304559,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31479121540128,
+      "longitude": 69.23831443223229
+    }
+  },
+  {
+    "id": 247838,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 111.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314355196605156,
+      "longitude": 69.24318674699214
+    }
+  },
+  {
+    "id": 248658,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 109.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31422456846694,
+      "longitude": 69.24367108604552
+    }
+  },
+  {
+    "id": 392564,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 80.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314805491481195,
+      "longitude": 69.23784877233948
+    }
+  },
+  {
+    "id": 248748,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 118.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31425128930498,
+      "longitude": 69.2436828379899
+    }
+  },
+  {
+    "id": 330019,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3148606390204,
+      "longitude": 69.23805398962845
+    }
+  },
+  {
+    "id": 388757,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314354401214395,
+      "longitude": 69.24348891410199
+    }
+  },
+  {
+    "id": 249224,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31432155794613,
+      "longitude": 69.24374202700393
+    }
+  },
+  {
+    "id": 390218,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314464404345294,
+      "longitude": 69.24348570124809
+    }
+  },
+  {
+    "id": 247124,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 131.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31449054718773,
+      "longitude": 69.24353204688282
+    }
+  },
+  {
+    "id": 246749,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 125.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31454075385799,
+      "longitude": 69.24347535060619
+    }
+  },
+  {
+    "id": 248203,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 121.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31448594579399,
+      "longitude": 69.24379281724728
+    }
+  },
+  {
+    "id": 246968,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 133.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31455112559314,
+      "longitude": 69.24374709325768
+    }
+  },
+  {
+    "id": 234106,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 219000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31468099549331,
+      "longitude": 69.24412633142367
+    }
+  },
+  {
+    "id": 246211,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.314875575189475,
+      "longitude": 69.24382244558551
+    }
+  },
+  {
+    "id": 245277,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31484545946295,
+      "longitude": 69.24425462636576
+    }
+  },
+  {
+    "id": 546275,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31467413762702,
+      "longitude": 69.24487491835332
+    }
+  },
+  {
+    "id": 356122,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31486410893715,
+      "longitude": 69.24489226536596
+    }
+  },
+  {
+    "id": 513663,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 109.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31531227838202,
+      "longitude": 69.24446152233845
+    }
+  },
+  {
+    "id": 244635,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3157645501852,
+      "longitude": 69.24377172727755
+    }
+  },
+  {
+    "id": 215347,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 2200000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31534947615728,
+      "longitude": 69.24478834827666
+    }
+  },
+  {
+    "id": 566510,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31576183401643,
+      "longitude": 69.24394800146412
+    }
+  },
+  {
+    "id": 337289,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31582591989656,
+      "longitude": 69.24394137493351
+    }
+  },
+  {
+    "id": 246056,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3159441002449,
+      "longitude": 69.24367549316979
+    }
+  },
+  {
+    "id": 461271,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.315429116899125,
+      "longitude": 69.24497453928126
+    }
+  },
+  {
+    "id": 321169,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31590973249189,
+      "longitude": 69.24393546550233
+    }
+  },
+  {
+    "id": 513342,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31546163059158,
+      "longitude": 69.2449801165004
+    }
+  },
+  {
+    "id": 249943,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 125.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31602332584606,
+      "longitude": 69.24370796164773
+    }
+  },
+  {
+    "id": 249284,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31598303461272,
+      "longitude": 69.24392441721699
+    }
+  },
+  {
+    "id": 457890,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 300000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30895548365429,
+      "longitude": 69.23122016407056
+    }
+  },
+  {
+    "id": 392364,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 105.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31607758265563,
+      "longitude": 69.24369729658302
+    }
+  },
+  {
+    "id": 245814,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1200000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31603663999643,
+      "longitude": 69.24383254895581
+    }
+  },
+  {
+    "id": 332270,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 99.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3160034686694,
+      "longitude": 69.2439264845361
+    }
+  },
+  {
+    "id": 247121,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 111.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.316080399378265,
+      "longitude": 69.24371099567732
+    }
+  },
+  {
+    "id": 539631,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 75.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31595510656989,
+      "longitude": 69.24408463730828
+    }
+  },
+  {
+    "id": 596556,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1700.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31579879093337,
+      "longitude": 69.24448053464725
+    }
+  },
+  {
+    "id": 249967,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 117.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31609599575435,
+      "longitude": 69.24386521552044
+    }
+  },
+  {
+    "id": 382712,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 119.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31632964687909,
+      "longitude": 69.24326352273374
+    }
+  },
+  {
+    "id": 605400,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 123.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31577557176407,
+      "longitude": 69.24476535457767
+    }
+  },
+  {
+    "id": 217377,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 899000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31614167219395,
+      "longitude": 69.24392076653393
+    }
+  },
+  {
+    "id": 557545,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31580325190819,
+      "longitude": 69.24477601863634
+    }
+  },
+  {
+    "id": 564756,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.315687632910624,
+      "longitude": 69.24503573141324
+    }
+  },
+  {
+    "id": 246948,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 122.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31626411423453,
+      "longitude": 69.24371311329284
+    }
+  },
+  {
+    "id": 246928,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 119.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31641510089427,
+      "longitude": 69.24327478625865
+    }
+  },
+  {
+    "id": 603687,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.315812709445055,
+      "longitude": 69.24490405655189
+    }
+  },
+  {
+    "id": 539754,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31622655499666,
+      "longitude": 69.24395192646122
+    }
+  },
+  {
+    "id": 248573,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31623459195259,
+      "longitude": 69.24394587488909
+    }
+  },
+  {
+    "id": 247787,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 133.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31644280055503,
+      "longitude": 69.24332584182928
+    }
+  },
+  {
+    "id": 324511,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 700.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31649830425311,
+      "longitude": 69.23669655521175
+    }
+  },
+  {
+    "id": 247202,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 111.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31656626155222,
+      "longitude": 69.24319720151279
+    }
+  },
+  {
+    "id": 251964,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31623214514644,
+      "longitude": 69.24454490306974
+    }
+  },
+  {
+    "id": 546613,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31645887191572,
+      "longitude": 69.24422345840246
+    }
+  },
+  {
+    "id": 592060,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 800000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31711156226997,
+      "longitude": 69.23830704173542
+    }
+  },
+  {
+    "id": 361998,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 210.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31626755158329,
+      "longitude": 69.24479945751743
+    }
+  },
+  {
+    "id": 355841,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31626557248553,
+      "longitude": 69.24486285605093
+    }
+  },
+  {
+    "id": 366912,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 160.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31626542645605,
+      "longitude": 69.24492994137555
+    }
+  },
+  {
+    "id": 554747,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31622949472933,
+      "longitude": 69.24502183054919
+    }
+  },
+  {
+    "id": 585570,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 2200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31620840186925,
+      "longitude": 69.24509873339079
+    }
+  },
+  {
+    "id": 613831,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.316541230616465,
+      "longitude": 69.24435450260586
+    }
+  },
+  {
+    "id": 390119,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.316401248942064,
+      "longitude": 69.24473301099502
+    }
+  },
+  {
+    "id": 538546,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3163791158647,
+      "longitude": 69.24497704408883
+    }
+  },
+  {
+    "id": 608857,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31662938957739,
+      "longitude": 69.24443599076744
+    }
+  },
+  {
+    "id": 549400,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.316642877384005,
+      "longitude": 69.24458148776438
+    }
+  },
+  {
+    "id": 366819,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 260.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31637783854284,
+      "longitude": 69.24523813540212
+    }
+  },
+  {
+    "id": 242292,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31671851098851,
+      "longitude": 69.24463618091735
+    }
+  },
+  {
+    "id": 246404,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 950000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317168600428886,
+      "longitude": 69.2440043977149
+    }
+  },
+  {
+    "id": 281982,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 89.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31735315122251,
+      "longitude": 69.24357206384113
+    }
+  },
+  {
+    "id": 334168,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1300.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317058837366595,
+      "longitude": 69.24451021166992
+    }
+  },
+  {
+    "id": 247999,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 140.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31731646246307,
+      "longitude": 69.24400488348743
+    }
+  },
+  {
+    "id": 546320,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31734591480802,
+      "longitude": 69.24408578871478
+    }
+  },
+  {
+    "id": 512554,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 99.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31735542316495,
+      "longitude": 69.24411778500313
+    }
+  },
+  {
+    "id": 253220,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31758285390639,
+      "longitude": 69.2433433269716
+    }
+  },
+  {
+    "id": 308527,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31710517884044,
+      "longitude": 69.2449038072927
+    }
+  },
+  {
+    "id": 546954,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31724634946352,
+      "longitude": 69.24460922091654
+    }
+  },
+  {
+    "id": 248200,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 113.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317466190851974,
+      "longitude": 69.24401928492183
+    }
+  },
+  {
+    "id": 248288,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 131.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317593283360324,
+      "longitude": 69.24368614627595
+    }
+  },
+  {
+    "id": 538301,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317307823731696,
+      "longitude": 69.244722317349
+    }
+  },
+  {
+    "id": 249536,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31753283439398,
+      "longitude": 69.24405316324967
+    }
+  },
+  {
+    "id": 248270,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31754496737802,
+      "longitude": 69.24405852766769
+    }
+  },
+  {
+    "id": 559821,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317532698476434,
+      "longitude": 69.24424243110903
+    }
+  },
+  {
+    "id": 390813,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 115.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317300843062434,
+      "longitude": 69.24491617687164
+    }
+  },
+  {
+    "id": 294494,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31716469393147,
+      "longitude": 69.24530367828315
+    }
+  },
+  {
+    "id": 539798,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317315415168615,
+      "longitude": 69.24500128687409
+    }
+  },
+  {
+    "id": 391070,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317751940638885,
+      "longitude": 69.24380558822679
+    }
+  },
+  {
+    "id": 248293,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31770845962058,
+      "longitude": 69.24406994610135
+    }
+  },
+  {
+    "id": 615387,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3174994517513,
+      "longitude": 69.24482184066056
+    }
+  },
+  {
+    "id": 549261,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3174994517513,
+      "longitude": 69.24482184066056
+    }
+  },
+  {
+    "id": 248235,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31775931638754,
+      "longitude": 69.24407462092178
+    }
+  },
+  {
+    "id": 246885,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31777934452542,
+      "longitude": 69.24410505203076
+    }
+  },
+  {
+    "id": 248632,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 128.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317873972768886,
+      "longitude": 69.24380806752669
+    }
+  },
+  {
+    "id": 608776,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317888891484195,
+      "longitude": 69.24375821670601
+    }
+  },
+  {
+    "id": 246202,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31780888176244,
+      "longitude": 69.24405820669969
+    }
+  },
+  {
+    "id": 217243,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 55.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30312201511443,
+      "longitude": 69.23360545870025
+    }
+  },
+  {
+    "id": 247594,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31782241397805,
+      "longitude": 69.2441604516103
+    }
+  },
+  {
+    "id": 389875,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31789782938308,
+      "longitude": 69.24413175125026
+    }
+  },
+  {
+    "id": 245221,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312099634994595,
+      "longitude": 69.25123890597897
+    }
+  },
+  {
+    "id": 435539,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 70.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31211414211844,
+      "longitude": 69.25126125413392
+    }
+  },
+  {
+    "id": 545276,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31796948098841,
+      "longitude": 69.24477939826846
+    }
+  },
+  {
+    "id": 361316,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31791160512592,
+      "longitude": 69.24497143728775
+    }
+  },
+  {
+    "id": 513948,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.317891723845165,
+      "longitude": 69.2451545153132
+    }
+  },
+  {
+    "id": 294991,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31251835683075,
+      "longitude": 69.2512123560046
+    }
+  },
+  {
+    "id": 248557,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 107.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318436320573866,
+      "longitude": 69.24366447077237
+    }
+  },
+  {
+    "id": 355505,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31790628945267,
+      "longitude": 69.24539441938354
+    }
+  },
+  {
+    "id": 312260,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 85.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31209079325261,
+      "longitude": 69.25168591001982
+    }
+  },
+  {
+    "id": 497030,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 800000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31211769871096,
+      "longitude": 69.2516929660854
+    }
+  },
+  {
+    "id": 246224,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31201049045865,
+      "longitude": 69.25177079745191
+    }
+  },
+  {
+    "id": 366678,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 325.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312131235226914,
+      "longitude": 69.25173757929204
+    }
+  },
+  {
+    "id": 541053,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318161254269214,
+      "longitude": 69.24534351213816
+    }
+  },
+  {
+    "id": 223930,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1000000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31195346649189,
+      "longitude": 69.25183010067252
+    }
+  },
+  {
+    "id": 246465,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312052883870415,
+      "longitude": 69.25180400443783
+    }
+  },
+  {
+    "id": 249626,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312024224597245,
+      "longitude": 69.25182084055683
+    }
+  },
+  {
+    "id": 248842,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31199995655602,
+      "longitude": 69.25183156939288
+    }
+  },
+  {
+    "id": 247037,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 135.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31206851078689,
+      "longitude": 69.25186171994548
+    }
+  },
+  {
+    "id": 279788,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312048068452604,
+      "longitude": 69.25187727754236
+    }
+  },
+  {
+    "id": 357322,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 140.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31248730823087,
+      "longitude": 69.25175140332247
+    }
+  },
+  {
+    "id": 509449,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31195146056267,
+      "longitude": 69.25192969967873
+    }
+  },
+  {
+    "id": 247044,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 149.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31211477042175,
+      "longitude": 69.25188621400925
+    }
+  },
+  {
+    "id": 602284,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 140.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31185482440013,
+      "longitude": 69.25198485113101
+    }
+  },
+  {
+    "id": 320957,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31206338573509,
+      "longitude": 69.25193765032543
+    }
+  },
+  {
+    "id": 359517,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 135.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312082188119426,
+      "longitude": 69.25193905274884
+    }
+  },
+  {
+    "id": 320489,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.312027806516014,
+      "longitude": 69.25199576103027
+    }
+  },
+  {
+    "id": 247904,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 151.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3120060831054,
+      "longitude": 69.25200407016209
+    }
+  },
+  {
+    "id": 246919,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 143.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31204897031653,
+      "longitude": 69.25199824338623
+    }
+  },
+  {
+    "id": 248414,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 132.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31194725166544,
+      "longitude": 69.25204715592314
+    }
+  },
+  {
+    "id": 245394,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31838436585425,
+      "longitude": 69.24523687553705
+    }
+  },
+  {
+    "id": 244296,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1200000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31200467878639,
+      "longitude": 69.25208842064485
+    }
+  },
+  {
+    "id": 247201,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 146.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31193117755294,
+      "longitude": 69.25216468733622
+    }
+  },
+  {
+    "id": 392715,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31204801435002,
+      "longitude": 69.25214252667939
+    }
+  },
+  {
+    "id": 221790,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1599000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31881713243991,
+      "longitude": 69.24423296786064
+    }
+  },
+  {
+    "id": 279059,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 85.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31217725041606,
+      "longitude": 69.25217468481382
+    }
+  },
+  {
+    "id": 310832,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 680000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31205000624584,
+      "longitude": 69.25221756022896
+    }
+  },
+  {
+    "id": 249182,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 144.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31201825195165,
+      "longitude": 69.2523124170578
+    }
+  },
+  {
+    "id": 248699,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 124.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31199514038894,
+      "longitude": 69.25232681581022
+    }
+  },
+  {
+    "id": 248484,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 129.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31199388749959,
+      "longitude": 69.25232832680496
+    }
+  },
+  {
+    "id": 248619,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 117.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31192082737686,
+      "longitude": 69.25241880094029
+    }
+  },
+  {
+    "id": 248077,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31192408184849,
+      "longitude": 69.25242182272815
+    }
+  },
+  {
+    "id": 227263,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1000000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319067730050236,
+      "longitude": 69.24426478230276
+    }
+  },
+  {
+    "id": 244731,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319016729294354,
+      "longitude": 69.24451287225018
+    }
+  },
+  {
+    "id": 539317,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31888523374373,
+      "longitude": 69.2452667522821
+    }
+  },
+  {
+    "id": 610120,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 127.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318895857377235,
+      "longitude": 69.24549827946933
+    }
+  },
+  {
+    "id": 297820,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31931108207325,
+      "longitude": 69.24425248743651
+    }
+  },
+  {
+    "id": 500888,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 450000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319860207720744,
+      "longitude": 69.23941239422719
+    }
+  },
+  {
+    "id": 248266,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 128.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319080415426086,
+      "longitude": 69.24530314856706
+    }
+  },
+  {
+    "id": 287926,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31939551972953,
+      "longitude": 69.24432413555144
+    }
+  },
+  {
+    "id": 393674,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31896280680773,
+      "longitude": 69.24574607201085
+    }
+  },
+  {
+    "id": 252309,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 124.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31899483437525,
+      "longitude": 69.24574837017194
+    }
+  },
+  {
+    "id": 513908,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 160.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318925385641435,
+      "longitude": 69.24597267438692
+    }
+  },
+  {
+    "id": 234190,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318824524831335,
+      "longitude": 69.2462350744918
+    }
+  },
+  {
+    "id": 545538,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319228386546946,
+      "longitude": 69.24519037764968
+    }
+  },
+  {
+    "id": 292869,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 200.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318845350284796,
+      "longitude": 69.24626552875675
+    }
+  },
+  {
+    "id": 391832,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.3191106848463,
+      "longitude": 69.24577086546815
+    }
+  },
+  {
+    "id": 249253,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 114.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31937653664146,
+      "longitude": 69.2452199752069
+    }
+  },
+  {
+    "id": 513896,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318905954554545,
+      "longitude": 69.24681591972661
+    }
+  },
+  {
+    "id": 615602,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31920532998914,
+      "longitude": 69.24623089452167
+    }
+  },
+  {
+    "id": 516671,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 140.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31930682451988,
+      "longitude": 69.24616054716492
+    }
+  },
+  {
+    "id": 249205,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 109.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31930256509544,
+      "longitude": 69.246265650448
+    }
+  },
+  {
+    "id": 246802,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 146.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319960362574584,
+      "longitude": 69.2442874993191
+    }
+  },
+  {
+    "id": 612129,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 90.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31939511069033,
+      "longitude": 69.24622346715012
+    }
+  },
+  {
+    "id": 248715,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319726700868365,
+      "longitude": 69.24531224255847
+    }
+  },
+  {
+    "id": 295600,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1800.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31879741139358,
+      "longitude": 69.24773405118542
+    }
+  },
+  {
+    "id": 214890,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 60.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.316843752416055,
+      "longitude": 69.22921842446674
+    }
+  },
+  {
+    "id": 288075,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31896905716527,
+      "longitude": 69.24752883250852
+    }
+  },
+  {
+    "id": 249999,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 118.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319081965703504,
+      "longitude": 69.24737309309248
+    }
+  },
+  {
+    "id": 247176,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 117.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31988009871797,
+      "longitude": 69.24526242801957
+    }
+  },
+  {
+    "id": 355559,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31932924870542,
+      "longitude": 69.2468362282469
+    }
+  },
+  {
+    "id": 513374,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 105.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31984629328005,
+      "longitude": 69.24562097142464
+    }
+  },
+  {
+    "id": 248140,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 126.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319987292663185,
+      "longitude": 69.24527595530655
+    }
+  },
+  {
+    "id": 354437,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 60.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318036442265516,
+      "longitude": 69.23045545824782
+    }
+  },
+  {
+    "id": 248404,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 128.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319096384884475,
+      "longitude": 69.24783203776533
+    }
+  },
+  {
+    "id": 513603,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31872118252389,
+      "longitude": 69.24877733877337
+    }
+  },
+  {
+    "id": 330654,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 80.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31985538572839,
+      "longitude": 69.24630086613973
+    }
+  },
+  {
+    "id": 246082,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 125.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32003533447072,
+      "longitude": 69.24581722806934
+    }
+  },
+  {
+    "id": 370210,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 150.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32016129805543,
+      "longitude": 69.24572341614348
+    }
+  },
+  {
+    "id": 545411,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31886441073469,
+      "longitude": 69.2488953014204
+    }
+  },
+  {
+    "id": 607864,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 120.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31907811685871,
+      "longitude": 69.24862713176591
+    }
+  },
+  {
+    "id": 231645,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 60.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.318328180421155,
+      "longitude": 69.22990452627326
+    }
+  },
+  {
+    "id": 224346,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 680000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31875787780472,
+      "longitude": 69.24990003119446
+    }
+  },
+  {
+    "id": 247622,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 110.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32003521418473,
+      "longitude": 69.24767414541978
+    }
+  },
+  {
+    "id": 248160,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 123.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31950985562369,
+      "longitude": 69.24880224854326
+    }
+  },
+  {
+    "id": 581800,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 70.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31996001048721,
+      "longitude": 69.24794424111141
+    }
+  },
+  {
+    "id": 318293,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 91.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30876009926276,
+      "longitude": 69.2557028875786
+    }
+  },
+  {
+    "id": 580685,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 109.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.319846925247475,
+      "longitude": 69.24907123015844
+    }
+  },
+  {
+    "id": 293229,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1100000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32126358118737,
+      "longitude": 69.24546086169309
+    }
+  },
+  {
+    "id": 241680,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 50.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31879788794232,
+      "longitude": 69.22892657729336
+    }
+  },
+  {
+    "id": 248803,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 140.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31986232560325,
+      "longitude": 69.24966970892687
+    }
+  },
+  {
+    "id": 215289,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 970000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.299313059300175,
+      "longitude": 69.24815950131723
+    }
+  },
+  {
+    "id": 253544,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 115.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.298686739725525,
+      "longitude": 69.24675898408171
+    }
+  },
+  {
+    "id": 252613,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 450000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29785046139108,
+      "longitude": 69.2450776410373
+    }
+  },
+  {
+    "id": 280387,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 850000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.297829911195116,
+      "longitude": 69.24520114870803
+    }
+  },
+  {
+    "id": 295207,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1300.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29788979126939,
+      "longitude": 69.24563830942753
+    }
+  },
+  {
+    "id": 315963,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 680000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.2973068153532,
+      "longitude": 69.23614783738135
+    }
+  },
+  {
+    "id": 215302,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1200000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.296206404791,
+      "longitude": 69.24270363511214
+    }
+  },
+  {
+    "id": 314913,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 650000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.300872654235455,
+      "longitude": 69.25482966952443
+    }
+  },
+  {
+    "id": 315822,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 580000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30116962198942,
+      "longitude": 69.25756468411772
+    }
+  },
+  {
+    "id": 314497,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 900000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29419001854027,
+      "longitude": 69.24212036343766
+    }
+  },
+  {
+    "id": 314553,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 590000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29739025564847,
+      "longitude": 69.25300208541105
+    }
+  },
+  {
+    "id": 215379,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 550000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30211725368123,
+      "longitude": 69.2586079022522
+    }
+  },
+  {
+    "id": 215308,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1000000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.304182187807676,
+      "longitude": 69.2608502289886
+    }
+  },
+  {
+    "id": 215501,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1400000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30392128963228,
+      "longitude": 69.26126324919707
+    }
+  },
+  {
+    "id": 306816,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 70.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29374799962436,
+      "longitude": 69.24719099999999
+    }
+  },
+  {
+    "id": 315373,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 850000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.296853053019404,
+      "longitude": 69.2565952921585
+    }
+  },
+  {
+    "id": 315496,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1700000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29551978543294,
+      "longitude": 69.25500720651779
+    }
+  },
+  {
+    "id": 246110,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 800.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30409534337688,
+      "longitude": 69.21669276276299
+    }
+  },
+  {
+    "id": 215175,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 870000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29232125646586,
+      "longitude": 69.24803184745635
+    }
+  },
+  {
+    "id": 316443,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 820000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.298744754731096,
+      "longitude": 69.2607600735549
+    }
+  },
+  {
+    "id": 215440,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 620000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30033940552484,
+      "longitude": 69.21761782843545
+    }
+  },
+  {
+    "id": 495795,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 650000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.30412964670617,
+      "longitude": 69.21538047338441
+    }
+  },
+  {
+    "id": 242119,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 50.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32741156535968,
+      "longitude": 69.25189165087887
+    }
+  },
+  {
+    "id": 240927,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 620000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32792309274159,
+      "longitude": 69.2509770176048
+    }
+  },
+  {
+    "id": 316676,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 530000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.297758603172596,
+      "longitude": 69.26122141350548
+    }
+  },
+  {
+    "id": 232303,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 899.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.292202260151896,
+      "longitude": 69.22709581529072
+    }
+  },
+  {
+    "id": 216620,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 400000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.290697034605145,
+      "longitude": 69.2492518832789
+    }
+  },
+  {
+    "id": 241638,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 72000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32763650225854,
+      "longitude": 69.22592191197676
+    }
+  },
+  {
+    "id": 314510,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 850000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29777053975336,
+      "longitude": 69.26201362314039
+    }
+  },
+  {
+    "id": 215295,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1150000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29479814514278,
+      "longitude": 69.22149491355675
+    }
+  },
+  {
+    "id": 328067,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 350000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.329251567176094,
+      "longitude": 69.24977862478465
+    }
+  },
+  {
+    "id": 215185,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 500000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.329376463827046,
+      "longitude": 69.23027715929136
+    }
+  },
+  {
+    "id": 316022,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 430000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29760773073023,
+      "longitude": 69.26215121523994
+    }
+  },
+  {
+    "id": 288294,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 139900.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32742299911008,
+      "longitude": 69.22451743588203
+    }
+  },
+  {
+    "id": 320650,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 1300.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29215362173055,
+      "longitude": 69.22500531569229
+    }
+  },
+  {
+    "id": 390614,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 92.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.291403228586894,
+      "longitude": 69.2258588417212
+    }
+  },
+  {
+    "id": 246203,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28899864000049,
+      "longitude": 69.24643193984889
+    }
+  },
+  {
+    "id": 231349,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 800.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.331009852855104,
+      "longitude": 69.24806899942637
+    }
+  },
+  {
+    "id": 215268,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 650000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28798782775521,
+      "longitude": 69.24055231083669
+    }
+  },
+  {
+    "id": 487340,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 35.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32516041194781,
+      "longitude": 69.26151683793091
+    }
+  },
+  {
+    "id": 595346,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 40.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32514429228469,
+      "longitude": 69.26164352600321
+    }
+  },
+  {
+    "id": 493946,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 40.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.325505754734024,
+      "longitude": 69.26147398308865
+    }
+  },
+  {
+    "id": 215304,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1500000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32588503782574,
+      "longitude": 69.2617299192854
+    }
+  },
+  {
+    "id": 307447,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 96000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.331961275523284,
+      "longitude": 69.24877449570327
+    }
+  },
+  {
+    "id": 315804,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 634401.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.2963068959502,
+      "longitude": 69.26460327976223
+    }
+  },
+  {
+    "id": 215132,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 600000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.32961262590302,
+      "longitude": 69.2228170595245
+    }
+  },
+  {
+    "id": 314928,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 730000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29719884850847,
+      "longitude": 69.26629963097041
+    }
+  },
+  {
+    "id": 215464,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 590000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.31866442757771,
+      "longitude": 69.21054808112333
+    }
+  },
+  {
+    "id": 614109,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 500.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29587909622423,
+      "longitude": 69.21378953363018
+    }
+  },
+  {
+    "id": 307685,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 670000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28721145433638,
+      "longitude": 69.25183049345566
+    }
+  },
+  {
+    "id": 465696,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 60.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29270797115529,
+      "longitude": 69.26364190606108
+    }
+  },
+  {
+    "id": 311867,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.288545163477046,
+      "longitude": 69.22346478592145
+    }
+  },
+  {
+    "id": 607030,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 30000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.334501828881784,
+      "longitude": 69.23463476793569
+    }
+  },
+  {
+    "id": 545550,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 700000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.334502373758134,
+      "longitude": 69.23460061676684
+    }
+  },
+  {
+    "id": 587731,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 100.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29229870233983,
+      "longitude": 69.26353720920616
+    }
+  },
+  {
+    "id": 461926,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 80.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29211597524395,
+      "longitude": 69.26344226494966
+    }
+  },
+  {
+    "id": 590881,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1000000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29213185695381,
+      "longitude": 69.26347912026685
+    }
+  },
+  {
+    "id": 284421,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1102000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.2972402190524,
+      "longitude": 69.26909614023442
+    }
+  },
+  {
+    "id": 226729,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 500.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29864576059757,
+      "longitude": 69.20987953429861
+    }
+  },
+  {
+    "id": 253438,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 135.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.29949018140202,
+      "longitude": 69.27124539824267
+    }
+  },
+  {
+    "id": 215425,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 615000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.284202520389606,
+      "longitude": 69.24348128308098
+    }
+  },
+  {
+    "id": 320279,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 750.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28508760330663,
+      "longitude": 69.22902822566182
+    }
+  },
+  {
+    "id": 240969,
+    "pricing": {
+      "currency": 2,
+      "currency_display": "y.e",
+      "price": 130.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28394813899736,
+      "longitude": 69.2443338816357
+    }
+  },
+  {
+    "id": 215352,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 1000000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28384352651658,
+      "longitude": 69.24306043528568
+    }
+  },
+  {
+    "id": 593250,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 300000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.28589557656741,
+      "longitude": 69.22480822457536
+    }
+  },
+  {
+    "id": 215377,
+    "pricing": {
+      "currency": 1,
+      "currency_display": "so'm",
+      "price": 590000.0,
+      "price_from": null,
+      "price_to": null
+    },
+    "location": {
+      "latitude": 41.2857555827101,
+      "longitude": 69.22473080501594
+    }
+  }
+]

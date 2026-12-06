@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 401
+TIME: 562ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:14:30 GMT
+  Content-Type: application/json
+  Content-Length: 123
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 5e9ec70cd1934272
+
+BODY:
+{
+  "message": "Inva***",
+  "message_key": "invalid_credentials",
+  "errors": {},
+  "exception_class": "UnauthorizedException"
+}

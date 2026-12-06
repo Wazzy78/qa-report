@@ -1,0 +1,31 @@
+RESPONSE
+STATUS: 201
+TIME: 1031ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:26:49 GMT
+  Content-Type: application/json
+  Content-Length: 164
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 863ab339a1df4862
+
+BODY:
+{
+  "id": 2073375,
+  "url": "https://dev.cdn.joymeemedia.uz/banner/image/2026/12/06/01/qa_q4S3nW7.png",
+  "width": 34,
+  "height": 10,
+  "size": "mobile",
+  "warnings": [
+    "low_resolution"
+  ]
+}

@@ -1,0 +1,231 @@
+RESPONSE
+STATUS: 200
+TIME: 250ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:09:10 GMT
+  Content-Type: application/json
+  Content-Length: 5515
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: b8125389cc824cfe
+
+BODY:
+{
+  "page": 1,
+  "total_pages": 21,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/?category=8&page=2",
+  "previous": null,
+  "total_count": 2021,
+  "filtered_count": 126,
+  "results": [
+    {
+      "id": 548971,
+      "title": "Продаётся 2 комнатная квартира в Новостройке!!!",
+      "created_by": {
+        "id": 562955,
+        "username": "zastroishchika_1",
+        "first_name": "За***",
+        "last_name": "Кап***",
+        "full_name": "Заст***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "57000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": 3,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1000016298.webp",
+      "ads_at": "2026-07-06T18:19:13.830644+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    },
+    {
+      "id": 561139,
+      "title": "Квартира сотилади",
+      "created_by": {
+        "id": 562955,
+        "username": "zastroishchika_1",
+        "first_name": "За***",
+        "last_name": "Кап***",
+        "full_name": "Заст***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "57000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": 3,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/65eaf391551f4bebaf109a50b6ddf3a8.webp",
+      "ads_at": "2026-07-06T18:18:47.978839+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    },
+    {
+      "id": 308716,
+      "title": "Продаётся квартира 2х комнатный Дубовая Авиасозлар 1 проезд",
+      "created_by": {
+        "id": 562695,
+        "username": "jamshid_78",
+        "first_name": "J***",
+        "last_name": "O***",
+        "full_name": "Jam***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_2025-02-15_20-57-44.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "63000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/photo_3_2026-04-13_11-58-53.webp",
+      "ads_at": "2026-04-13T12:00:25.684948+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    },
+    {
+      "id": 248645,
+      "title": "ЖК Infinity",
+      "created_by": {
+        "id": 564156,
+        "username": "+998998889958",
+        "first_name": "***",
+        "last_name": "***",
+        "full_name": "***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "435000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_22C042AF-A265-4FDC-8359-23E5BD1325B0.webp",
+      "ads_at": "2026-03-11T14:42:29.374656+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+    },
+    {
+      "id": 578848,
+      "title": "Srochno sotiladi maksim gorkiyda",
+      "created_by": {
+        "id": 563532,
+        "username": "Rieltor_Nafisa_Ergasheva",
+        "first_name": "N***",
+        "last_name": "Er***",
+        "full_name": "Nafi***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_a7TGuAf.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "85000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/06/ba939f55716f4669ad2f38aa76d7c941.webp",
+      "ads_at": "2026-06-10T00:28:28.087087+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+    },
+    {
+      "id": 300576,
+      "title": "V5539 ПРОДАЕТСЯ 3/13/16 112м2  ЖК Сайрам Ор.р:Сайрам прекрёска",
+      "created_by": {
+        "id": 565733,
+        "username": "Rieltor_Sunnat",
+        "first_name": "S***",
+        "last_name": "S***",
+        "full_name": "Sun***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_2026-01-28_14-58-30.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "129000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/photo_1_2026-04-14_16-59-11.webp",
+      "ads_at": "2026-04-14T17:02:50.721253+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yunusobod tumani"
+    },
+    {
+      "id": 245546,
+      "title": "2 комнаты -62,08 кв.м.,  6 этаж, Роскошный объект у круга Джоми, Бизнес-класс, Ипотека.",
+      "created_by": {
+        "id": 564976,
+        "username": "suriya_kw",
+        "first_name": "Ha***",
+        "last_name": "***",
+        "full_name": "Ha***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/4af39f043eba4aec8f041cb3beab97f3.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "74200.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/CAM_10_NIGHT_kopiya_8afae66a0c__%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F__%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.webp",
+      "ads_at": "2026-03-06T15:13:59.630250+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Olmazor tumani"
+    },
+    {
+      "id": 280917,
+      "title": "ПРОДАЕТСЯ 4/7/9 НОВОСТРОЙКА  ЖК New Life на: ул Махтумкули #Яшнабадский_район",
+      "created_by": {
+        "id": 540760,
+        "username": "zohirbey_1",
+        "first_name": "Zo***",
+        "last_name": "***",
+        "full_name": "Zo***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "265000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/photo_1_2026-03-22_12-14-31.webp",
+      "ads_at": "2026-03-22T12:16:18.101033+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yashnobod tumani"
+    }
+  ]
+}

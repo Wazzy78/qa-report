@@ -1,0 +1,40 @@
+RESPONSE
+STATUS: 200
+TIME: 769ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:17:11 GMT
+  Content-Type: application/json
+  Content-Length: 837
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 8f8475467c394dcc
+
+BODY:
+{
+  "id": 567147,
+  "first_name": "QA***",
+  "last_name": "***",
+  "avatar": null,
+  "full_name": "QA ***",
+  "username": "qa_user_b",
+  "is_staff": false,
+  "is_superuser": false,
+  "is_moderator": false,
+  "roles": [
+    "registered",
+    "seller"
+  ],
+  "tokens": {
+    "access": "eyJh***",
+    "refresh": "eyJh***"
+  }
+}

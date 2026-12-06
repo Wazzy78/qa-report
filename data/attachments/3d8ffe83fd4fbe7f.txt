@@ -1,0 +1,233 @@
+RESPONSE
+STATUS: 200
+TIME: 1619ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:21:28 GMT
+  Content-Type: application/json
+  Content-Length: 3694
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: fdfbf37eb9964625
+
+BODY:
+{
+  "count": 266850,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/announcement/?page=2&page_size=5",
+  "previous": null,
+  "results": [
+    {
+      "id": 617688,
+      "title": "[QA autotest] buy request wpmbfw",
+      "image": null,
+      "category": {
+        "id": 16,
+        "deal_type": 102,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        }
+      },
+      "property_type": 1,
+      "deal_type": 102,
+      "status": 8,
+      "created_by": {
+        "id": 567153,
+        "username": "qa_user_a",
+        "first_name": "QA***",
+        "last_name": "***",
+        "full_name": "QA ***",
+        "avatar": null
+      },
+      "address_line": "Abu Dhabi, Abu Dhabi City",
+      "pricing": {
+        "currency": 1,
+        "price": null,
+        "price_from": "1000.00",
+        "price_to": "2000.00",
+        "currency_display": "so'm"
+      },
+      "created_at": "2026-12-06T06:19:46.317804+05:00",
+      "moderation": {
+        "decided_at": null,
+        "moderator": null
+      },
+      "ads_at": "2026-12-06T06:19:46.317952+05:00",
+      "deactivate_at": "2027-01-05T06:19:46.317374+05:00"
+    },
+    {
+      "id": 617687,
+      "title": "[QA autotest] buy request jcxdkc",
+      "image": null,
+      "category": {
+        "id": 16,
+        "deal_type": 102,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        }
+      },
+      "property_type": 1,
+      "deal_type": 102,
+      "status": 8,
+      "created_by": {
+        "id": 567153,
+        "username": "qa_user_a",
+        "first_name": "QA***",
+        "last_name": "***",
+        "full_name": "QA ***",
+        "avatar": null
+      },
+      "address_line": "Abu Dhabi, Abu Dhabi City",
+      "pricing": {
+        "currency": 1,
+        "price": null,
+        "price_from": "1000.00",
+        "price_to": "2000.00",
+        "currency_display": "so'm"
+      },
+      "created_at": "2026-12-06T06:19:44.968925+05:00",
+      "moderation": {
+        "decided_at": null,
+        "moderator": null
+      },
+      "ads_at": "2026-12-06T06:19:44.969037+05:00",
+      "deactivate_at": "2027-01-05T06:19:44.968604+05:00"
+    },
+    {
+      "id": 617686,
+      "title": "[QA autotest] buy request yyzifb",
+      "image": null,
+      "category": {
+        "id": 16,
+        "deal_type": 102,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        }
+      },
+      "property_type": 1,
+      "deal_type": 102,
+      "status": 8,
+      "created_by": {
+        "id": 567153,
+        "username": "qa_user_a",
+        "first_name": "QA***",
+        "last_name": "***",
+        "full_name": "QA ***",
+        "avatar": null
+      },
+      "address_line": "Abu Dhabi, Abu Dhabi City",
+      "pricing": {
+        "currency": 1,
+        "price": null,
+        "price_from": "1000.00",
+        "price_to": "2000.00",
+        "currency_display": "so'm"
+      },
+      "created_at": "2026-12-06T06:19:41.863840+05:00",
+      "moderation": {
+        "decided_at": null,
+        "moderator": null
+      },
+      "ads_at": "2026-12-06T06:19:41.863951+05:00",
+      "deactivate_at": "2027-01-05T06:19:41.863518+05:00"
+    },
+    {
+      "id": 617685,
+      "title": "[QA autotest] buy request arotot",
+      "image": null,
+      "category": {
+        "id": 16,
+        "deal_type": 102,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        }
+      },
+      "property_type": 1,
+      "deal_type": 102,
+      "status": 8,
+      "created_by": {
+        "id": 567153,
+        "username": "qa_user_a",
+        "first_name": "QA***",
+        "last_name": "***",
+        "full_name": "QA ***",
+        "avatar": null
+      },
+      "address_line": "Abu Dhabi, Abu Dhabi City",
+      "pricing": {
+        "currency": 1,
+        "price": null,
+        "price_from": "1000.00",
+        "price_to": "2000.00",
+        "currency_display": "so'm"
+      },
+      "created_at": "2026-12-06T06:19:40.088867+05:00",
+      "moderation": {
+        "decided_at": null,
+        "moderator": null
+      },
+      "ads_at": "2026-12-06T06:19:40.088976+05:00",
+      "deactivate_at": "2027-01-05T06:19:40.088544+05:00"
+    },
+    {
+      "id": 617684,
+      "title": "[QA autotest] buy request rplgyc",
+      "image": null,
+      "category": {
+        "id": 16,
+        "deal_type": 102,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        }
+      },
+      "property_type": 1,
+      "deal_type": 102,
+      "status": 8,
+      "created_by": {
+        "id": 567153,
+        "username": "qa_user_a",
+        "first_name": "QA***",
+        "last_name": "***",
+        "full_name": "QA ***",
+        "avatar": null
+      },
+      "address_line": "Abu Dhabi, Abu Dhabi City",
+      "pricing": {
+        "currency": 1,
+        "price": null,
+        "price_from": "1000.00",
+        "price_to": "2000.00",
+        "currency_display": "so'm"
+      },
+      "created_at": "2026-12-06T06:19:38.731154+05:00",
+      "moderation": {
+        "decided_at": null,
+        "moderator": null
+      },
+      "ads_at": "2026-12-06T06:19:38.731271+05:00",
+      "deactivate_at": "2027-01-05T06:19:38.730775+05:00"
+    }
+  ]
+}

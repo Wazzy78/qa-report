@@ -1,0 +1,29 @@
+RESPONSE
+STATUS: 400
+TIME: 563ms
+
+HEADERS:
+  Server: nginx
+  Date: Sun, 06 Dec 2026 01:17:00 GMT
+  Content-Type: application/json
+  Content-Length: 129
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 1cad98fbb11c4829
+
+BODY:
+{
+  "message": "This***",
+  "message_key": "invalid",
+  "errors": {
+    "message": "re***"
+  },
+  "exception_class": "ValidationError"
+}
