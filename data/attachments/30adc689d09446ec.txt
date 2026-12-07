@@ -1,0 +1,25 @@
+RESPONSE
+STATUS: 201
+TIME: 1240ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:24:54 GMT
+  Content-Type: application/json
+  Content-Length: 88
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: ddbc9fb3f2b8471a
+
+BODY:
+{
+  "id": 2073397,
+  "url": "https://dev.cdn.joymeemedia.uz/article/image/2026/12/07/01/qa.png"
+}

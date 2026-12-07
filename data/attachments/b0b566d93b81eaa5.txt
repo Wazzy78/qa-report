@@ -1,0 +1,159 @@
+RESPONSE
+STATUS: 200
+TIME: 202ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:10:46 GMT
+  Content-Type: application/json
+  Content-Length: 3552
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 88da6ad48daa43ba
+
+BODY:
+{
+  "count": 18,
+  "next": null,
+  "previous": "https://api-dev.joymee.uz/api/v1/article/",
+  "results": [
+    {
+      "id": 12,
+      "slug": "demo-ipoteka-yangiliklar",
+      "title": "Новые условия по ипотеке",
+      "summary": "Новые условия по ипотеке — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-13T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-ipoteka-yangiliklar"
+    },
+    {
+      "id": 24,
+      "slug": "demo-extra-7",
+      "title": "Как работает ипотечный калькулятор",
+      "summary": "Как работает ипотечный калькулятор — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name": "Tips"
+      },
+      "district": null,
+      "published_at": "2026-11-13T03:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-7"
+    },
+    {
+      "id": 25,
+      "slug": "demo-extra-8",
+      "title": "В Юнусабаде выросли цены",
+      "summary": "В Юнусабаде выросли цены — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-12T02:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-8"
+    },
+    {
+      "id": 26,
+      "slug": "demo-extra-9",
+      "title": "Как заключить договор с арендатором",
+      "summary": "Как заключить договор с арендатором — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name": "Market analysis"
+      },
+      "district": null,
+      "published_at": "2026-11-11T01:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-9"
+    },
+    {
+      "id": 27,
+      "slug": "demo-extra-10",
+      "title": "Налоги на недвижимость",
+      "summary": "Налоги на недвижимость — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name": "Tips"
+      },
+      "district": null,
+      "published_at": "2026-11-10T00:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-10"
+    },
+    {
+      "id": 28,
+      "slug": "demo-extra-11",
+      "title": "Жильё в Ташкентской области",
+      "summary": "Жильё в Ташкентской области — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 6,
+        "slug": "demo-yangiliklar",
+        "name": "News"
+      },
+      "district": null,
+      "published_at": "2026-11-08T23:41:11.289853+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-extra-11"
+    },
+    {
+      "id": 13,
+      "slug": "demo-yangi-binolar",
+      "title": "Новостройки: на что обратить внимание",
+      "summary": "Новостройки: на что обратить внимание — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 5,
+        "slug": "demo-maslahatlar",
+        "name": "Tips"
+      },
+      "district": null,
+      "published_at": "2026-11-06T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-yangi-binolar"
+    },
+    {
+      "id": 14,
+      "slug": "demo-samarqand-bozori",
+      "title": "Рынок недвижимости Самарканда",
+      "summary": "Рынок недвижимости Самарканда — краткое описание.",
+      "cover_image": null,
+      "category": {
+        "id": 4,
+        "slug": "demo-bozor-tahlili",
+        "name": "Market analysis"
+      },
+      "district": {
+        "id": 2239,
+        "name": "Chilonzor District"
+      },
+      "published_at": "2026-10-30T10:39:41.558849+05:00",
+      "language": "ru",
+      "url": "https://joymee.uz/ru/yangiliklar/demo-samarqand-bozori"
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/dashboard/announcement/reported/?search=%5BQA+autotest%5D+buy+request+soposm
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

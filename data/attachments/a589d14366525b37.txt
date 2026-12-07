@@ -1,9 +1,0 @@
-REQUEST
-METHOD: DELETE
-URL: https://api-dev.joymee.uz/api/v1/announcement/comment/617659/1/
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Content-Length: 0

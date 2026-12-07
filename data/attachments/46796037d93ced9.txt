@@ -1,0 +1,46 @@
+RESPONSE
+STATUS: 200
+TIME: 191ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:24:48 GMT
+  Content-Type: application/json
+  Content-Length: 599
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c78004cab4f74185
+
+BODY:
+{
+  "id": 140,
+  "slug": "qa-autotest-cnksqibk",
+  "title": "[QA autotest] article ljjsjy",
+  "summary": "[QA autotest] summary cyzzxx",
+  "cover_image": null,
+  "category": {
+    "id": 196,
+    "slug": "qa-autotest-xicgrmrw",
+    "name": "[QA autotest] category xqsilb"
+  },
+  "district": null,
+  "published_at": null,
+  "language": "uz",
+  "url": "https://joymee.uz/yangiliklar/qa-autotest-cnksqibk",
+  "og_image": null,
+  "region_id": null,
+  "updated_at": "2026-12-07T06:24:48.093168+05:00",
+  "seo_title": "[QA autotest] article ljjsjy",
+  "seo_description": "[QA autotest] summary cyzzxx",
+  "alternates": {
+    "uz": "https://joymee.uz/yangiliklar/qa-autotest-cnksqibk"
+  },
+  "blocks": []
+}

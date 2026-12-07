@@ -1,0 +1,320 @@
+RESPONSE
+STATUS: 200
+TIME: 617ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:19:09 GMT
+  Content-Type: application/json
+  Content-Length: 3646
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 9480590e56734005
+
+BODY:
+{
+  "pages_count": 127,
+  "items_count": 1264,
+  "current_page": 1,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/account/user/567153/announcement/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 617768,
+      "slug": "",
+      "title": "[QA autotest] buy request gumilz",
+      "status": 3,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:19:08.944348+05:00",
+      "ads_at": "2026-12-07T06:19:08.944553+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617766,
+      "slug": "",
+      "title": "[QA autotest] buy request fuuhro",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:11:47.177804+05:00",
+      "ads_at": "2026-12-07T06:11:47.177963+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617763,
+      "slug": "",
+      "title": "[QA autotest] buy request pjybcp",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:41.365436+05:00",
+      "ads_at": "2026-12-07T06:10:41.365581+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617762,
+      "slug": "",
+      "title": "[QA autotest] buy request gokfdh",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:37.246802+05:00",
+      "ads_at": "2026-12-07T06:10:37.246974+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617761,
+      "slug": "",
+      "title": "[QA autotest] buy request tbjdov",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:33.299813+05:00",
+      "ads_at": "2026-12-07T06:10:33.299981+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617760,
+      "slug": "",
+      "title": "[QA autotest] buy request cpgdfn",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:29.484435+05:00",
+      "ads_at": "2026-12-07T06:10:29.484582+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617759,
+      "slug": "",
+      "title": "[QA autotest] buy request qyesdc",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:23.838029+05:00",
+      "ads_at": "2026-12-07T06:10:23.838143+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617758,
+      "slug": "",
+      "title": "[QA autotest] buy request vsvecs",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:20.459738+05:00",
+      "ads_at": "2026-12-07T06:10:20.459853+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617757,
+      "slug": "",
+      "title": "[QA autotest] buy request djrqzp",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:17.060519+05:00",
+      "ads_at": "2026-12-07T06:10:17.060640+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 617756,
+      "slug": "",
+      "title": "[QA autotest] buy request beeykw",
+      "status": 8,
+      "advertiser_type": null,
+      "created_at": "2026-12-07T06:10:13.420127+05:00",
+      "ads_at": "2026-12-07T06:10:13.420345+05:00",
+      "cover_image": null,
+      "total_comments": 0,
+      "statistics": [
+        {
+          "key": "like",
+          "value": 0
+        },
+        {
+          "key": "share",
+          "value": 0
+        },
+        {
+          "key": "view",
+          "value": 0
+        },
+        {
+          "key": "call",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

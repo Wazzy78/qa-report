@@ -1,0 +1,1515 @@
+RESPONSE
+STATUS: 200
+TIME: 740ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:29:48 GMT
+  Content-Type: application/json
+  Content-Length: 12913
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 1991dedf51c944f2
+
+BODY:
+[
+  {
+    "name": "Abu Dhabi City",
+    "id": 2447
+  },
+  {
+    "name": "Admiralteysky",
+    "id": 2503
+  },
+  {
+    "name": "Ajman City",
+    "id": 2469
+  },
+  {
+    "name": "Aktau",
+    "id": 2548
+  },
+  {
+    "name": "Aktobe",
+    "id": 2546
+  },
+  {
+    "name": "Alanya",
+    "id": 2529
+  },
+  {
+    "name": "Al Barsha",
+    "id": 2461
+  },
+  {
+    "name": "Al Faseel",
+    "id": 2480
+  },
+  {
+    "name": "Al Hamra Village",
+    "id": 2476
+  },
+  {
+    "name": "Al Jazirah Al Hamra",
+    "id": 2477
+  },
+  {
+    "name": "Al Jurf",
+    "id": 2472
+  },
+  {
+    "name": "Al Khan",
+    "id": 2467
+  },
+  {
+    "name": "Al Majaz",
+    "id": 2465
+  },
+  {
+    "name": "Almaty",
+    "id": 2533
+  },
+  {
+    "name": "Al Nahda",
+    "id": 2466
+  },
+  {
+    "name": "Al Nuaimiya",
+    "id": 2470
+  },
+  {
+    "name": "Al Quoz",
+    "id": 2462
+  },
+  {
+    "name": "Al Raha Beach",
+    "id": 2452
+  },
+  {
+    "name": "Al Rashidiya",
+    "id": 2471
+  },
+  {
+    "name": "Al Reem Island",
+    "id": 2448
+  },
+  {
+    "name": "Al Salamah",
+    "id": 2474
+  },
+  {
+    "name": "Altındağ",
+    "id": 2523
+  },
+  {
+    "name": "Amudarya District",
+    "id": 2244
+  },
+  {
+    "name": "Anau",
+    "id": 2584
+  },
+  {
+    "name": "Andijan",
+    "id": 2276
+  },
+  {
+    "name": "Andijan District",
+    "id": 2265
+  },
+  {
+    "name": "Angor District",
+    "id": 2357
+  },
+  {
+    "name": "Angren",
+    "id": 2401
+  },
+  {
+    "name": "Arnasoy District",
+    "id": 2290
+  },
+  {
+    "name": "Asaka District",
+    "id": 2272
+  },
+  {
+    "name": "Ashgabat City",
+    "id": 2583
+  },
+  {
+    "name": "Astana City",
+    "id": 2536
+  },
+  {
+    "name": "At-Bashy",
+    "id": 2561
+  },
+  {
+    "name": "Atyrau",
+    "id": 2544
+  },
+  {
+    "name": "Babadayhan",
+    "id": 2585
+  },
+  {
+    "name": "Balikchi District",
+    "id": 2266
+  },
+  {
+    "name": "Balkanabat",
+    "id": 2593
+  },
+  {
+    "name": "Balkh Town",
+    "id": 2600
+  },
+  {
+    "name": "Balykchy",
+    "id": 2558
+  },
+  {
+    "name": "Bamyan",
+    "id": 2607
+  },
+  {
+    "name": "Bandixon District",
+    "id": 2442
+  },
+  {
+    "name": "Batken",
+    "id": 2562
+  },
+  {
+    "name": "Baxmal District",
+    "id": 2291
+  },
+  {
+    "name": "Bayramaly",
+    "id": 2587
+  },
+  {
+    "name": "Bekabad",
+    "id": 2402
+  },
+  {
+    "name": "Bekobod District",
+    "id": 2382
+  },
+  {
+    "name": "Bektemir District",
+    "id": 2242
+  },
+  {
+    "name": "Berdsk",
+    "id": 2512
+  },
+  {
+    "name": "Beruniy District",
+    "id": 2249
+  },
+  {
+    "name": "Beshariq District",
+    "id": 2409
+  },
+  {
+    "name": "Beşiktaş",
+    "id": 2519
+  },
+  {
+    "name": "Beyoğlu",
+    "id": 2516
+  },
+  {
+    "name": "Bishkek City",
+    "id": 2552
+  },
+  {
+    "name": "Bog'dod District",
+    "id": 2407
+  },
+  {
+    "name": "Bog'ot District",
+    "id": 2424
+  },
+  {
+    "name": "Bo'ka District",
+    "id": 2384
+  },
+  {
+    "name": "Bokhtar",
+    "id": 2573
+  },
+  {
+    "name": "Bornova",
+    "id": 2526
+  },
+  {
+    "name": "Bo'stonliq District",
+    "id": 2383
+  },
+  {
+    "name": "Bo'ston District",
+    "id": 2443
+  },
+  {
+    "name": "Boyovut District",
+    "id": 2371
+  },
+  {
+    "name": "Boysun District",
+    "id": 2358
+  },
+  {
+    "name": "Bo'zatov District",
+    "id": 2250
+  },
+  {
+    "name": "Buloqboshi District",
+    "id": 2267
+  },
+  {
+    "name": "Bulung'ur District",
+    "id": 2342
+  },
+  {
+    "name": "Bur Dubai",
+    "id": 2459
+  },
+  {
+    "name": "Business Bay",
+    "id": 2455
+  },
+  {
+    "name": "Buvayda District",
+    "id": 2408
+  },
+  {
+    "name": "Bukhara",
+    "id": 2288
+  },
+  {
+    "name": "Bukhara District",
+    "id": 2279
+  },
+  {
+    "name": "Çankaya",
+    "id": 2520
+  },
+  {
+    "name": "Central District",
+    "id": 2499
+  },
+  {
+    "name": "Chaoyang",
+    "id": 2481
+  },
+  {
+    "name": "Chilonzor District",
+    "id": 2239
+  },
+  {
+    "name": "Chimboy District",
+    "id": 2261
+  },
+  {
+    "name": "Chinoz District",
+    "id": 2396
+  },
+  {
+    "name": "Chirchiq",
+    "id": 2404
+  },
+  {
+    "name": "Chiroqchi District",
+    "id": 2312
+  },
+  {
+    "name": "Cholpon-Ata",
+    "id": 2557
+  },
+  {
+    "name": "Chortoq District",
+    "id": 2337
+  },
+  {
+    "name": "Chust District",
+    "id": 2338
+  },
+  {
+    "name": "Dang'ara District",
+    "id": 2417
+  },
+  {
+    "name": "Danghara",
+    "id": 2576
+  },
+  {
+    "name": "Dashoguz",
+    "id": 2591
+  },
+  {
+    "name": "Davlatobod District",
+    "id": 2340
+  },
+  {
+    "name": "Deira",
+    "id": 2458
+  },
+  {
+    "name": "Denov District",
+    "id": 2360
+  },
+  {
+    "name": "Dexqonobod District",
+    "id": 2303
+  },
+  {
+    "name": "Dibba Al Fujairah",
+    "id": 2479
+  },
+  {
+    "name": "Dongcheng",
+    "id": 2483
+  },
+  {
+    "name": "Dongguan",
+    "id": 2491
+  },
+  {
+    "name": "Do'stlik District",
+    "id": 2293
+  },
+  {
+    "name": "Downtown Dubai",
+    "id": 2454
+  },
+  {
+    "name": "Dubai Marina",
+    "id": 2456
+  },
+  {
+    "name": "Dushanbe City",
+    "id": 2567
+  },
+  {
+    "name": "Ekibastuz",
+    "id": 2551
+  },
+  {
+    "name": "Ellikqal'a District",
+    "id": 2263
+  },
+  {
+    "name": "Fergana",
+    "id": 2420
+  },
+  {
+    "name": "Fergana District",
+    "id": 2416
+  },
+  {
+    "name": "Fatih",
+    "id": 2515
+  },
+  {
+    "name": "Forish District",
+    "id": 2299
+  },
+  {
+    "name": "Foshan",
+    "id": 2492
+  },
+  {
+    "name": "Fujairah City",
+    "id": 2478
+  },
+  {
+    "name": "Furqat District",
+    "id": 2418
+  },
+  {
+    "name": "G'allaorol District",
+    "id": 2292
+  },
+  {
+    "name": "G'ijduvon District",
+    "id": 2281
+  },
+  {
+    "name": "G'ozg'on City",
+    "id": 2322
+  },
+  {
+    "name": "Guangzhou",
+    "id": 2489
+  },
+  {
+    "name": "Gulistan",
+    "id": 2445
+  },
+  {
+    "name": "Gulistan District",
+    "id": 2373
+  },
+  {
+    "name": "Gurlan District",
+    "id": 2425
+  },
+  {
+    "name": "G'uzor District",
+    "id": 2302
+  },
+  {
+    "name": "Haidian",
+    "id": 2482
+  },
+  {
+    "name": "Hangzhou",
+    "id": 2493
+  },
+  {
+    "name": "Herat City",
+    "id": 2597
+  },
+  {
+    "name": "Hisor",
+    "id": 2582
+  },
+  {
+    "name": "Xo'jaobod District",
+    "id": 2275
+  },
+  {
+    "name": "Huangpu",
+    "id": 2486
+  },
+  {
+    "name": "Imam Sahib",
+    "id": 2606
+  },
+  {
+    "name": "Isfana",
+    "id": 2563
+  },
+  {
+    "name": "Isfara",
+    "id": 2571
+  },
+  {
+    "name": "Ishtixon District",
+    "id": 2344
+  },
+  {
+    "name": "Istaravshan",
+    "id": 2569
+  },
+  {
+    "name": "Izboskan District",
+    "id": 2269
+  },
+  {
+    "name": "Jalalabad",
+    "id": 2603
+  },
+  {
+    "name": "Jalal-Abad",
+    "id": 2554
+  },
+  {
+    "name": "Jalaquduq District",
+    "id": 2268
+  },
+  {
+    "name": "Jarqo'rg'on District",
+    "id": 2361
+  },
+  {
+    "name": "Jingan",
+    "id": 2487
+  },
+  {
+    "name": "Jizzakh",
+    "id": 2301
+  },
+  {
+    "name": "Jomboy District",
+    "id": 2343
+  },
+  {
+    "name": "Jondor District",
+    "id": 2286
+  },
+  {
+    "name": "Jumeirah",
+    "id": 2460
+  },
+  {
+    "name": "Kabul City",
+    "id": 2596
+  },
+  {
+    "name": "Kadıköy",
+    "id": 2517
+  },
+  {
+    "name": "Kandahar City",
+    "id": 2601
+  },
+  {
+    "name": "Kant",
+    "id": 2566
+  },
+  {
+    "name": "Karaganda",
+    "id": 2538
+  },
+  {
+    "name": "Karakol",
+    "id": 2556
+  },
+  {
+    "name": "Karmana District",
+    "id": 2320
+  },
+  {
+    "name": "Karşıyaka",
+    "id": 2525
+  },
+  {
+    "name": "Kasbi District",
+    "id": 2310
+  },
+  {
+    "name": "Kaskelen",
+    "id": 2535
+  },
+  {
+    "name": "Kattaqo'rg'on",
+    "id": 2355
+  },
+  {
+    "name": "Kattaqo'rg'on District",
+    "id": 2345
+  },
+  {
+    "name": "Kazan",
+    "id": 2507
+  },
+  {
+    "name": "Keçiören",
+    "id": 2522
+  },
+  {
+    "name": "Kegeyli District",
+    "id": 2252
+  },
+  {
+    "name": "Kerki",
+    "id": 2590
+  },
+  {
+    "name": "Khalifa City",
+    "id": 2451
+  },
+  {
+    "name": "Khorugh",
+    "id": 2577
+  },
+  {
+    "name": "Khromtau",
+    "id": 2547
+  },
+  {
+    "name": "Khujand",
+    "id": 2568
+  },
+  {
+    "name": "Kitob District",
+    "id": 2306
+  },
+  {
+    "name": "Kızılay",
+    "id": 2521
+  },
+  {
+    "name": "Kagan",
+    "id": 2289
+  },
+  {
+    "name": "Kogon District",
+    "id": 2245
+  },
+  {
+    "name": "Ko'kdala District",
+    "id": 2311
+  },
+  {
+    "name": "Konak",
+    "id": 2524
+  },
+  {
+    "name": "Konibodom",
+    "id": 2570
+  },
+  {
+    "name": "Konimex District",
+    "id": 2317
+  },
+  {
+    "name": "Konyaaltı",
+    "id": 2528
+  },
+  {
+    "name": "Kosonsoy District",
+    "id": 2329
+  },
+  {
+    "name": "Koson District",
+    "id": 2305
+  },
+  {
+    "name": "Krasnodar",
+    "id": 2513
+  },
+  {
+    "name": "Kulob",
+    "id": 2574
+  },
+  {
+    "name": "Kulsary",
+    "id": 2545
+  },
+  {
+    "name": "Kunduz City",
+    "id": 2605
+  },
+  {
+    "name": "Kunya-Urgench",
+    "id": 2592
+  },
+  {
+    "name": "Lashkar Gah",
+    "id": 2609
+  },
+  {
+    "name": "Marg'ilon",
+    "id": 2423
+  },
+  {
+    "name": "Marxamat District",
+    "id": 2273
+  },
+  {
+    "name": "Mary",
+    "id": 2586
+  },
+  {
+    "name": "Mazar-i-Sharif",
+    "id": 2599
+  },
+  {
+    "name": "Mingbuloq District",
+    "id": 2328
+  },
+  {
+    "name": "Mirdif",
+    "id": 2463
+  },
+  {
+    "name": "Mirishkor District",
+    "id": 2307
+  },
+  {
+    "name": "Mirobod District",
+    "id": 2438
+  },
+  {
+    "name": "Mirzacho'l District",
+    "id": 2296
+  },
+  {
+    "name": "Mirzaobod District",
+    "id": 2375
+  },
+  {
+    "name": "Mirzo Ulug'bek District",
+    "id": 2390
+  },
+  {
+    "name": "Muborak District",
+    "id": 2308
+  },
+  {
+    "name": "Muratpaşa",
+    "id": 2527
+  },
+  {
+    "name": "Murghab",
+    "id": 2578
+  },
+  {
+    "name": "Musaffah",
+    "id": 2453
+  },
+  {
+    "name": "Muwailih",
+    "id": 2468
+  },
+  {
+    "name": "Muynoq District",
+    "id": 2255
+  },
+  {
+    "name": "Muzrabot District",
+    "id": 2359
+  },
+  {
+    "name": "Naberezhnye Chelny",
+    "id": 2508
+  },
+  {
+    "name": "Namangan",
+    "id": 2341
+  },
+  {
+    "name": "Namangan District",
+    "id": 2330
+  },
+  {
+    "name": "Nanjing",
+    "id": 2496
+  },
+  {
+    "name": "Narpay District",
+    "id": 2347
+  },
+  {
+    "name": "Naryn",
+    "id": 2560
+  },
+  {
+    "name": "Navbahor District",
+    "id": 2319
+  },
+  {
+    "name": "Navoiy",
+    "id": 2326
+  },
+  {
+    "name": "Nevsky",
+    "id": 2506
+  },
+  {
+    "name": "Nilüfer",
+    "id": 2532
+  },
+  {
+    "name": "Ningbo",
+    "id": 2494
+  },
+  {
+    "name": "Nishon District",
+    "id": 2309
+  },
+  {
+    "name": "Nizhny Tagil",
+    "id": 2510
+  },
+  {
+    "name": "Norak",
+    "id": 2575
+  },
+  {
+    "name": "Norin District",
+    "id": 2332
+  },
+  {
+    "name": "Northern District",
+    "id": 2500
+  },
+  {
+    "name": "Novosibirsk",
+    "id": 2511
+  },
+  {
+    "name": "Nukus",
+    "id": 2243
+  },
+  {
+    "name": "Nukus District",
+    "id": 2256
+  },
+  {
+    "name": "Nurafshon",
+    "id": 2395
+  },
+  {
+    "name": "Nurobod District",
+    "id": 2351
+  },
+  {
+    "name": "Nurota District",
+    "id": 2321
+  },
+  {
+    "name": "Ohangaron",
+    "id": 2403
+  },
+  {
+    "name": "Olmaliq",
+    "id": 2400
+  },
+  {
+    "name": "Olmazor District",
+    "id": 2440
+  },
+  {
+    "name": "Olot District",
+    "id": 2278
+  },
+  {
+    "name": "Oltiariq District",
+    "id": 2405
+  },
+  {
+    "name": "Oltinkol District",
+    "id": 2264
+  },
+  {
+    "name": "Oltinsoy District",
+    "id": 2356
+  },
+  {
+    "name": "Oqdaryo District",
+    "id": 2246
+  },
+  {
+    "name": "Oqoltin District",
+    "id": 2370
+  },
+  {
+    "name": "Oqqo'rg'on District",
+    "id": 2380
+  },
+  {
+    "name": "O'rtachirchiq District",
+    "id": 2394
+  },
+  {
+    "name": "Osh City",
+    "id": 2553
+  },
+  {
+    "name": "Oskemen",
+    "id": 2541
+  },
+  {
+    "name": "Osmangazi",
+    "id": 2530
+  },
+  {
+    "name": "Others",
+    "id": 2611
+  },
+  {
+    "name": "Oxongaron District",
+    "id": 2381
+  },
+  {
+    "name": "O'zbekiston District",
+    "id": 2415
+  },
+  {
+    "name": "Palm Jumeirah",
+    "id": 2457
+  },
+  {
+    "name": "Panjakent",
+    "id": 2572
+  },
+  {
+    "name": "Parkent District",
+    "id": 2392
+  },
+  {
+    "name": "Pastdarg'om District",
+    "id": 2349
+  },
+  {
+    "name": "Pavlodar",
+    "id": 2550
+  },
+  {
+    "name": "Paxtachi District",
+    "id": 2444
+  },
+  {
+    "name": "Paxtakor District",
+    "id": 2298
+  },
+  {
+    "name": "Paxtaobod District",
+    "id": 2274
+  },
+  {
+    "name": "Payariq District",
+    "id": 2348
+  },
+  {
+    "name": "Peshku District",
+    "id": 2284
+  },
+  {
+    "name": "Petrogradsky",
+    "id": 2504
+  },
+  {
+    "name": "Pop District",
+    "id": 2333
+  },
+  {
+    "name": "Pskent District",
+    "id": 2393
+  },
+  {
+    "name": "Pudong",
+    "id": 2485
+  },
+  {
+    "name": "Qamashi District",
+    "id": 2248
+  },
+  {
+    "name": "Karshi",
+    "id": 2315
+  },
+  {
+    "name": "Qarshi District",
+    "id": 2304
+  },
+  {
+    "name": "Qibray District",
+    "id": 2389
+  },
+  {
+    "name": "Qiziltepa District",
+    "id": 2318
+  },
+  {
+    "name": "Qiziriq District",
+    "id": 2363
+  },
+  {
+    "name": "Qo'ng'irot District",
+    "id": 2253
+  },
+  {
+    "name": "Qanliko'l District",
+    "id": 2254
+  },
+  {
+    "name": "Kokand",
+    "id": 2421
+  },
+  {
+    "name": "Qorako'l District",
+    "id": 2282
+  },
+  {
+    "name": "Qorao'zak District",
+    "id": 2251
+  },
+  {
+    "name": "Qo'rg'ontepa District",
+    "id": 2271
+  },
+  {
+    "name": "Qorovulbozor District",
+    "id": 2283
+  },
+  {
+    "name": "Qo'shko'pir District",
+    "id": 2426
+  },
+  {
+    "name": "Qo'shrabod District",
+    "id": 2346
+  },
+  {
+    "name": "Qo'shtepa District",
+    "id": 2406
+  },
+  {
+    "name": "Qumqo'rg'on District",
+    "id": 2362
+  },
+  {
+    "name": "Quvasoy",
+    "id": 2422
+  },
+  {
+    "name": "Quva District",
+    "id": 2410
+  },
+  {
+    "name": "Quyichirchiq District",
+    "id": 2385
+  },
+  {
+    "name": "RAK City",
+    "id": 2475
+  },
+  {
+    "name": "Ridder",
+    "id": 2543
+  },
+  {
+    "name": "Rishton District",
+    "id": 2412
+  },
+  {
+    "name": "Roghun",
+    "id": 2581
+  },
+  {
+    "name": "Romitan District",
+    "id": 2285
+  },
+  {
+    "name": "Saadiyat Island",
+    "id": 2449
+  },
+  {
+    "name": "Samarkand",
+    "id": 2354
+  },
+  {
+    "name": "Samarkand District",
+    "id": 2350
+  },
+  {
+    "name": "Sangin",
+    "id": 2610
+  },
+  {
+    "name": "Sardoba District",
+    "id": 2374
+  },
+  {
+    "name": "Sariosiyo District",
+    "id": 2364
+  },
+  {
+    "name": "Sayxunobod District",
+    "id": 2372
+  },
+  {
+    "name": "Semey",
+    "id": 2542
+  },
+  {
+    "name": "Serdar",
+    "id": 2595
+  },
+  {
+    "name": "Sergeli District",
+    "id": 2240
+  },
+  {
+    "name": "Sharjah City",
+    "id": 2464
+  },
+  {
+    "name": "Sh.Rashidov District",
+    "id": 2446
+  },
+  {
+    "name": "Shaxrisabz City",
+    "id": 2316
+  },
+  {
+    "name": "Shaxrisabz District",
+    "id": 2313
+  },
+  {
+    "name": "Shaxrixon District",
+    "id": 2247
+  },
+  {
+    "name": "Shayxontoxur District",
+    "id": 2439
+  },
+  {
+    "name": "Shenzhen",
+    "id": 2490
+  },
+  {
+    "name": "Sherobod District",
+    "id": 2367
+  },
+  {
+    "name": "Shindand",
+    "id": 2598
+  },
+  {
+    "name": "Shirin",
+    "id": 2378
+  },
+  {
+    "name": "Shofirkon District",
+    "id": 2287
+  },
+  {
+    "name": "Sho'manay District",
+    "id": 2262
+  },
+  {
+    "name": "Sho'rchi District",
+    "id": 2368
+  },
+  {
+    "name": "Shovot District",
+    "id": 2431
+  },
+  {
+    "name": "Shymkent City",
+    "id": 2537
+  },
+  {
+    "name": "Sirdarya District",
+    "id": 2376
+  },
+  {
+    "name": "Sochi",
+    "id": 2514
+  },
+  {
+    "name": "Southern District",
+    "id": 2501
+  },
+  {
+    "name": "So'x District",
+    "id": 2413
+  },
+  {
+    "name": "Spin Boldak",
+    "id": 2602
+  },
+  {
+    "name": "Sulukta",
+    "id": 2564
+  },
+  {
+    "name": "Surkhrod",
+    "id": 2604
+  },
+  {
+    "name": "Suzhou",
+    "id": 2497
+  },
+  {
+    "name": "Talas",
+    "id": 2559
+  },
+  {
+    "name": "Taldykorgan",
+    "id": 2534
+  },
+  {
+    "name": "Taxiatosh",
+    "id": 2257
+  },
+  {
+    "name": "Taxtako'pir District",
+    "id": 2258
+  },
+  {
+    "name": "Tayloq District",
+    "id": 2353
+  },
+  {
+    "name": "Temirtau",
+    "id": 2539
+  },
+  {
+    "name": "Termez",
+    "id": 2369
+  },
+  {
+    "name": "Termiz District",
+    "id": 2365
+  },
+  {
+    "name": "Tokmok",
+    "id": 2565
+  },
+  {
+    "name": "Tomdi District",
+    "id": 2323
+  },
+  {
+    "name": "To'raqo'rg'on District",
+    "id": 2334
+  },
+  {
+    "name": "To'rtko'l District",
+    "id": 2259
+  },
+  {
+    "name": "Tashkent District",
+    "id": 2399
+  },
+  {
+    "name": "Toshloq District",
+    "id": 2414
+  },
+  {
+    "name": "Tuproqqal'a District",
+    "id": 2441
+  },
+  {
+    "name": "Turkmenabat",
+    "id": 2589
+  },
+  {
+    "name": "Turkmenbashi",
+    "id": 2594
+  },
+  {
+    "name": "Tursunzoda",
+    "id": 2579
+  },
+  {
+    "name": "UAQ City",
+    "id": 2473
+  },
+  {
+    "name": "Uchko'prik District",
+    "id": 2411
+  },
+  {
+    "name": "Uchqo'rg'on District",
+    "id": 2336
+  },
+  {
+    "name": "Uchquduq District",
+    "id": 2324
+  },
+  {
+    "name": "Uchtepa District",
+    "id": 2436
+  },
+  {
+    "name": "Ulug'nor District",
+    "id": 2270
+  },
+  {
+    "name": "Urgench",
+    "id": 2434
+  },
+  {
+    "name": "Urgench District",
+    "id": 2427
+  },
+  {
+    "name": "Urgut District",
+    "id": 2352
+  },
+  {
+    "name": "Üsküdar",
+    "id": 2518
+  },
+  {
+    "name": "Uychi District",
+    "id": 2335
+  },
+  {
+    "name": "Uzgen",
+    "id": 2555
+  },
+  {
+    "name": "Uzun District",
+    "id": 2366
+  },
+  {
+    "name": "Vahdat",
+    "id": 2580
+  },
+  {
+    "name": "Vasileostrovsky",
+    "id": 2505
+  },
+  {
+    "name": "Vobkent District",
+    "id": 2280
+  },
+  {
+    "name": "Wenzhou",
+    "id": 2495
+  },
+  {
+    "name": "Wuxi",
+    "id": 2498
+  },
+  {
+    "name": "Xatirchi District",
+    "id": 2325
+  },
+  {
+    "name": "Xicheng",
+    "id": 2484
+  },
+  {
+    "name": "Khiva",
+    "id": 2435
+  },
+  {
+    "name": "Khiva District",
+    "id": 2430
+  },
+  {
+    "name": "Xo'jayli District",
+    "id": 2260
+  },
+  {
+    "name": "Khanabad",
+    "id": 2277
+  },
+  {
+    "name": "Xonqa District",
+    "id": 2429
+  },
+  {
+    "name": "Xovos District",
+    "id": 2377
+  },
+  {
+    "name": "Xozarasp District",
+    "id": 2428
+  },
+  {
+    "name": "Xuhui",
+    "id": 2488
+  },
+  {
+    "name": "Yakawlang",
+    "id": 2608
+  },
+  {
+    "name": "Yakkabog' District",
+    "id": 2314
+  },
+  {
+    "name": "Yakkasaroy District",
+    "id": 2241
+  },
+  {
+    "name": "Yangiariq District",
+    "id": 2432
+  },
+  {
+    "name": "Yangibozor District",
+    "id": 2433
+  },
+  {
+    "name": "Yangihayot District",
+    "id": 2387
+  },
+  {
+    "name": "Yangi Namangan District",
+    "id": 2331
+  },
+  {
+    "name": "Yangiobod District",
+    "id": 2300
+  },
+  {
+    "name": "Yangiqo'rg'on District",
+    "id": 2339
+  },
+  {
+    "name": "Yangiyer",
+    "id": 2379
+  },
+  {
+    "name": "Yangiyo'l",
+    "id": 2398
+  },
+  {
+    "name": "Yangiyo'l District",
+    "id": 2397
+  },
+  {
+    "name": "Yashnobod District",
+    "id": 2391
+  },
+  {
+    "name": "Yas Island",
+    "id": 2450
+  },
+  {
+    "name": "Yekaterinburg",
+    "id": 2509
+  },
+  {
+    "name": "Yıldırım",
+    "id": 2531
+  },
+  {
+    "name": "Yoloten",
+    "id": 2588
+  },
+  {
+    "name": "Yozyovon District",
+    "id": 2419
+  },
+  {
+    "name": "Yunusobod District",
+    "id": 2437
+  },
+  {
+    "name": "Yuqorichirchiq District",
+    "id": 2388
+  },
+  {
+    "name": "Zafarobod District",
+    "id": 2297
+  },
+  {
+    "name": "Zangiota District",
+    "id": 2386
+  },
+  {
+    "name": "Zarafshan",
+    "id": 2327
+  },
+  {
+    "name": "Zarbdor District",
+    "id": 2295
+  },
+  {
+    "name": "Zelenograd",
+    "id": 2502
+  },
+  {
+    "name": "Zhanaozen",
+    "id": 2549
+  },
+  {
+    "name": "Zhezkazgan",
+    "id": 2540
+  },
+  {
+    "name": "Zomin District",
+    "id": 2294
+  }
+]

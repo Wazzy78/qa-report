@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 589ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:30:24 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: fe5d8e09a8c64d76
+
+BODY:
+{
+  "id": 89062,
+  "name": "autotest-puxlga",
+  "registration_id": "test-d66e8f7f-3ab4-4a48-b18c-4e714119a465",
+  "device_id": "cb719c7f-4f3b-489e-991e-7ab0383be946",
+  "active": true,
+  "date_created": "2026-12-07T06:30:24.291464+05:00",
+  "type": "android"
+}

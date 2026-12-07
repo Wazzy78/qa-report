@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-adbfe360-8c6c-4a07-9cd6-8835a5c58bd8', 'type': 'android', 'name': 'autotest-jurwwf', 'device_id': '4fa25999-de37-4342-85e2-4b11693ba1fe', 'active': True}

@@ -1,0 +1,1 @@
+payload: {'registration_id': 'test-db61cec7-71c6-4b4c-b774-65e53cfcb7e9', 'type': 'android', 'name': 'autotest-bvfywg', 'device_id': '728c9f71-984b-4497-8934-3f62eda30337', 'active': True}

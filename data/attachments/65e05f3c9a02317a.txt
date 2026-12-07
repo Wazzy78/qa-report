@@ -1,0 +1,181 @@
+RESPONSE
+STATUS: 200
+TIME: 236ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:09:13 GMT
+  Content-Type: application/json
+  Content-Length: 4206
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: ba09cc0e8dd349c5
+
+BODY:
+{
+  "page": 2,
+  "total_pages": 337,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/?page=3",
+  "previous": "https://api-dev.joymee.uz/api/v1/announcement/",
+  "total_count": 2020,
+  "filtered_count": 2020,
+  "results": [
+    {
+      "id": 571963,
+      "title": "Dream house super skidka",
+      "created_by": {
+        "id": 560222,
+        "username": "dachala_egasi",
+        "first_name": "d***",
+        "last_name": "bo***",
+        "full_name": "doni***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/3c0eb1799ee84ff3af240e3812d82d35.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "300.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/05/c9c6d4d0a85d473b8614e8de30ed9d29.webp",
+      "ads_at": "2026-06-05T14:07:19.247674+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 542158,
+      "title": "Dacha",
+      "created_by": {
+        "id": 546174,
+        "username": "shayhali_1",
+        "first_name": "Sh***",
+        "last_name": "***",
+        "full_name": "Sh***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 1,
+        "price": "2500000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "so'm"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/c57a05befed64422b40b252b66289755.webp",
+      "ads_at": "2026-07-04T14:08:21.464644+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 388192,
+      "title": "Суточная аренда новостройка 3 комнатная Юнусабад 11 квартал Мега Планет метро Юнусабад",
+      "created_by": {
+        "id": 550386,
+        "username": "agentstvo",
+        "first_name": "А***",
+        "last_name": "Прод***",
+        "full_name": "Арен***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "60.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/19/d338336882fe434a8fe351e8a2cf962c.webp",
+      "ads_at": "2026-05-31T15:05:23.777797+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yunusobod tumani"
+    },
+    {
+      "id": 295600,
+      "title": "Ташкент сити Гарденс 3 ком",
+      "created_by": {
+        "id": 563336,
+        "username": "kamron_mk_home",
+        "first_name": "Ka***",
+        "last_name": "***",
+        "full_name": "Ka***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/image_BEF5E46E-1284-4C50-92E5-CC4F2C166B55.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "1800.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/photo_1_2026-04-09_12-54-12.webp",
+      "ads_at": "2026-04-09T12:56:57.219854+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    },
+    {
+      "id": 248140,
+      "title": "Посуточная Квартиры Gardens Residence",
+      "created_by": {
+        "id": 565529,
+        "username": "staylux_rent",
+        "first_name": "По***",
+        "last_name": "Dail***",
+        "full_name": "Посу***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/image_B97648DB-6051-4AB5-81EB-9C630F7ADAAF.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "126.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_8C46A554-7995-4F90-9030-2AD1A3013BF5.webp",
+      "ads_at": "2026-03-10T15:44:48.876861+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    },
+    {
+      "id": 308527,
+      "title": "Toshkent city boulevard kunlik ijara",
+      "created_by": {
+        "id": 519539,
+        "username": "ulmas_001",
+        "first_name": "PR***",
+        "last_name": "AP***",
+        "full_name": "PRES***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_PPJO9D2.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "150.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/4875.webp",
+      "ads_at": "2026-03-11T13:32:52.398822+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    }
+  ]
+}

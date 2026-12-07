@@ -1,0 +1,38 @@
+RESPONSE
+STATUS: 200
+TIME: 992ms
+
+HEADERS:
+  Server: nginx
+  Date: Mon, 07 Dec 2026 01:28:14 GMT
+  Content-Type: application/json
+  Content-Length: 392
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 64636e2b33e24d19
+
+BODY:
+{
+  "visitor_count": 2266,
+  "online_user_count": 9,
+  "users_count": 94037,
+  "users_verify_count": 0,
+  "active_announcements_count": 2023,
+  "moderation_announcements_count": 58,
+  "monthly_announcements_count": 148,
+  "reported_announcements_count": 139,
+  "report_count": 6,
+  "active_client_count": 0,
+  "moderation_client_count": 29,
+  "unread_message_count": 0,
+  "total_message_count": 0,
+  "transactions_count": 0,
+  "transactions_amount": 0
+}
