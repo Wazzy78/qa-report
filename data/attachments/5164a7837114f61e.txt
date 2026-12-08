@@ -1,0 +1,71 @@
+RESPONSE
+STATUS: 200
+TIME: 193ms
+
+HEADERS:
+  Server: nginx
+  Date: Tue, 08 Dec 2026 01:30:04 GMT
+  Content-Type: application/json
+  Content-Length: 482
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: e7359113068045f4
+
+BODY:
+[
+  {
+    "name": "Bektemir District",
+    "id": 2242
+  },
+  {
+    "name": "Chilonzor District",
+    "id": 2239
+  },
+  {
+    "name": "Mirobod District",
+    "id": 2438
+  },
+  {
+    "name": "Mirzo Ulug'bek District",
+    "id": 2390
+  },
+  {
+    "name": "Olmazor District",
+    "id": 2440
+  },
+  {
+    "name": "Sergeli District",
+    "id": 2240
+  },
+  {
+    "name": "Shayxontoxur District",
+    "id": 2439
+  },
+  {
+    "name": "Uchtepa District",
+    "id": 2436
+  },
+  {
+    "name": "Yakkasaroy District",
+    "id": 2241
+  },
+  {
+    "name": "Yangihayot District",
+    "id": 2387
+  },
+  {
+    "name": "Yashnobod District",
+    "id": 2391
+  },
+  {
+    "name": "Yunusobod District",
+    "id": 2437
+  }
+]

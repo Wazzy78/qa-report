@@ -1,0 +1,19 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dashboard/article/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 152
+
+BODY:
+{
+  "status": 1,
+  "category": 210,
+  "slug": "qa-autotest-bpqqpbvn",
+  "title_uz": "[QA autotest] article wwxigo",
+  "summary_uz": "[QA autotest] summary hyyuvj"
+}

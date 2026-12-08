@@ -1,0 +1,34 @@
+RESPONSE
+STATUS: 200
+TIME: 209ms
+
+HEADERS:
+  Server: nginx
+  Date: Tue, 08 Dec 2026 01:07:40 GMT
+  Content-Type: application/json
+  Content-Length: 237
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: PATCH, DELETE, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d4700a5be3a6405e
+
+BODY:
+{
+  "id": 31,
+  "rating": 5,
+  "text": "[QA ***",
+  "created_at": "2026-12-08T06:07:36.988648+05:00",
+  "updated_at": "2026-12-08T06:07:40.462446+05:00",
+  "author": {
+    "id": 567147,
+    "full_name": "QA ***",
+    "avatar": null
+  },
+  "reply": null
+}

@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/dashboard/banner/129/report/?period=7
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

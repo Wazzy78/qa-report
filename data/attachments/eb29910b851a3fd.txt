@@ -1,0 +1,267 @@
+RESPONSE
+STATUS: 200
+TIME: 584ms
+
+HEADERS:
+  Server: nginx
+  Date: Tue, 08 Dec 2026 01:20:24 GMT
+  Content-Type: application/json
+  Content-Length: 4284
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 0adc06c6adb14762
+
+BODY:
+{
+  "count": 8,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 13,
+      "kind": "solo",
+      "name": "Sinov 0008 (yakka)",
+      "stir": "***",
+      "legal_name": "",
+      "master": {
+        "id": 567143,
+        "name": "Sherzod Joymee",
+        "phone": "+99***"
+      },
+      "members_count": 1,
+      "wallet_balance": null,
+      "kyc_status": "verified",
+      "kyc_verified_by": {
+        "id": 1,
+        "name": "Shavkat Khoshimov"
+      },
+      "kyc_verified_at": "2026-12-05T05:10:47.198173Z",
+      "kyc_note": "Dev sinov 05.12, 9.2-ssenariy",
+      "status": "active",
+      "frozen_reason": null,
+      "frozen_reasons": [],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-12-05T05:10:47.198386Z"
+    },
+    {
+      "id": 12,
+      "kind": "agency",
+      "name": "QA Agency",
+      "stir": "***",
+      "legal_name": "QA Agency LLC",
+      "master": {
+        "id": 567151,
+        "name": "QA Agency Admin QA",
+        "phone": "+99***"
+      },
+      "members_count": 2,
+      "wallet_balance": 39019,
+      "kyc_status": "verified",
+      "kyc_verified_by": null,
+      "kyc_verified_at": "2026-12-02T21:38:37.594018Z",
+      "kyc_note": "",
+      "status": "active",
+      "frozen_reason": null,
+      "frozen_reasons": [],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-12-02T21:38:37.595304Z"
+    },
+    {
+      "id": 11,
+      "kind": "agency",
+      "name": "iOS Test Agentlik",
+      "stir": "***",
+      "legal_name": "",
+      "master": {
+        "id": 567134,
+        "name": "Test Analyst",
+        "phone": "+99***"
+      },
+      "members_count": 2,
+      "wallet_balance": 0,
+      "kyc_status": "verified",
+      "kyc_verified_by": {
+        "id": 1,
+        "name": "Shavkat Khoshimov"
+      },
+      "kyc_verified_at": "2026-12-02T06:36:54.766314Z",
+      "kyc_note": "",
+      "status": "active",
+      "frozen_reason": null,
+      "frozen_reasons": [],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-12-02T06:36:54.766398Z"
+    },
+    {
+      "id": 10,
+      "kind": "agency",
+      "name": "Integ Test Agency (edited)",
+      "stir": "***",
+      "legal_name": "",
+      "master": null,
+      "members_count": 0,
+      "wallet_balance": 0,
+      "kyc_status": "verified",
+      "kyc_verified_by": {
+        "id": 1,
+        "name": "Shavkat Khoshimov"
+      },
+      "kyc_verified_at": "2026-12-01T13:18:20.643845Z",
+      "kyc_note": "",
+      "status": "closed",
+      "frozen_reason": "no_master",
+      "frozen_reasons": [
+        "no_master"
+      ],
+      "blocked_at": null,
+      "block_note": "Integ test — block",
+      "is_active": false,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-12-01T13:18:20.644030Z"
+    },
+    {
+      "id": 9,
+      "kind": "agency",
+      "name": "QA Test Agentlik (edited)",
+      "stir": "12***",
+      "legal_name": "QA Test MChJ",
+      "master": null,
+      "members_count": 0,
+      "wallet_balance": 0,
+      "kyc_status": "verified",
+      "kyc_verified_by": {
+        "id": 1,
+        "name": "Shavkat Khoshimov"
+      },
+      "kyc_verified_at": "2026-11-30T09:58:24.891825Z",
+      "kyc_note": "",
+      "status": "closed",
+      "frozen_reason": "no_master",
+      "frozen_reasons": [
+        "no_master"
+      ],
+      "blocked_at": null,
+      "block_note": "QA test — bloklash sinovi",
+      "is_active": false,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-11-30T09:58:24.891946Z"
+    },
+    {
+      "id": 6,
+      "kind": "agency",
+      "name": "Solo Agency",
+      "stir": "***",
+      "legal_name": "",
+      "master": null,
+      "members_count": 1,
+      "wallet_balance": 500000,
+      "kyc_status": "unverified",
+      "kyc_verified_by": null,
+      "kyc_verified_at": null,
+      "kyc_note": "",
+      "status": "frozen",
+      "frozen_reason": "kyc_revoked",
+      "frozen_reasons": [
+        "kyc_revoked",
+        "no_master"
+      ],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-10-12T16:04:48.091774Z"
+    },
+    {
+      "id": 5,
+      "kind": "agency",
+      "name": "Star Estate",
+      "stir": "***",
+      "legal_name": "",
+      "master": {
+        "id": 567141,
+        "name": "Malika Ergasheva",
+        "phone": "+99***"
+      },
+      "members_count": 2,
+      "wallet_balance": 495000,
+      "kyc_status": "verified",
+      "kyc_verified_by": null,
+      "kyc_verified_at": null,
+      "kyc_note": "",
+      "status": "active",
+      "frozen_reason": null,
+      "frozen_reasons": [],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-10-12T16:04:48.087451Z"
+    },
+    {
+      "id": 4,
+      "kind": "agency",
+      "name": "Dream Realty",
+      "stir": "***",
+      "legal_name": "",
+      "master": {
+        "id": 567140,
+        "name": "Jasur Umarov",
+        "phone": "+99***"
+      },
+      "members_count": 2,
+      "wallet_balance": 495000,
+      "kyc_status": "verified",
+      "kyc_verified_by": null,
+      "kyc_verified_at": null,
+      "kyc_note": "",
+      "status": "active",
+      "frozen_reason": null,
+      "frozen_reasons": [],
+      "blocked_at": null,
+      "block_note": "",
+      "is_active": true,
+      "closed_at": null,
+      "closed_by": null,
+      "close_note": "",
+      "unified_payer": true,
+      "created_at": "2026-10-12T16:04:48.084093Z"
+    }
+  ]
+}

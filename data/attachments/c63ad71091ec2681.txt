@@ -1,2 +1,0 @@
-features: [{'feature': 3, 'days': 2}, {'feature': 2, 'days': 1}]
-name: [QA autotest] plan yzbtmq

@@ -1,0 +1,16 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/account/user/update/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 56
+
+BODY:
+{
+  "bio": "[QA autotest] bio mkxwyb",
+  "show_phone": false
+}

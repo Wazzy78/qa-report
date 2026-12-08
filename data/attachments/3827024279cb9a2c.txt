@@ -1,0 +1,2 @@
+verification_token: ooi9***
+security_code: 5***

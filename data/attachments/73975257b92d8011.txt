@@ -1,0 +1,173 @@
+RESPONSE
+STATUS: 200
+TIME: 302ms
+
+HEADERS:
+  Server: nginx
+  Date: Tue, 08 Dec 2026 01:09:13 GMT
+  Content-Type: application/json
+  Content-Length: 3486
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 5c39a2f110164f6f
+
+BODY:
+{
+  "id": 561139,
+  "title": "Квартира сотилади",
+  "slug": "kvartira-sotiladi-186388",
+  "deal_type": 3,
+  "property_type": 1,
+  "category": 8,
+  "advertiser_type": 2,
+  "advertiser_type_locked": false,
+  "description": "Квартира сотилади\n  45 м² (новостройка)\n  2 хона, 2- қават  3 каватли бино\n  Евроремонт \n  Хоналар алоҳида \n  Ғиштли дом \n  Автотураргоҳ бор \n  Сув, Свет, Газ узлуксиз \n Хужжатлари жойида\n Уй атрофида барча инфраструктура мавжуд \n Метрога яқин 5 минут \n Транспорт қатнови шаҳар бўйлаб бор\n\n Нархи: 57.000 у.е \n\n   +998935190700\n\n Тошкент шаҳар, Яшнобод тумани, Лусинова  кўчаси \n Мўлжал: Оқ Тепа лаваш",
+  "address_line": "Toshkent shahri, Yashnobod tumani",
+  "phone_number": "+99***",
+  "location": {
+    "latitude": null,
+    "longitude": null
+  },
+  "status": 1,
+  "is_liked": false,
+  "audio": null,
+  "district": {
+    "id": 2391,
+    "name": "Yashnobod District"
+  },
+  "region": {
+    "id": 491,
+    "name": "Tashkent City"
+  },
+  "country": {
+    "id": 81,
+    "name": "Uzbekistan"
+  },
+  "mortgage_available": false,
+  "media": [
+    {
+      "file": {
+        "id": 1718455,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/65eaf391551f4bebaf109a50b6ddf3a8.webp"
+      },
+      "order": 1,
+      "is_cover": true
+    },
+    {
+      "file": {
+        "id": 1718456,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/e0b63385b6b34f1ba2a05d3d95898d6b.webp"
+      },
+      "order": 2,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718457,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/6612756939834172a597f8baaf5af211.webp"
+      },
+      "order": 3,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718458,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/7a07c1f09a6d47f6b072d4ee310886b8.webp"
+      },
+      "order": 4,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718459,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/50cbf78e2b3a47d8ae967ef9f5797aba.webp"
+      },
+      "order": 5,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718460,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/9a347b8be7194d1698f284aea8f9c6a2.webp"
+      },
+      "order": 6,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718461,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/f0bf1ded46ba4d8ba61126d708d61190.webp"
+      },
+      "order": 7,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718462,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/4718655917c14ab6ba884d8eb317d1e3.webp"
+      },
+      "order": 8,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718463,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/1d9a99b38f2a41bc82e0cf24ea8a7d8b.webp"
+      },
+      "order": 9,
+      "is_cover": false
+    },
+    {
+      "file": {
+        "id": 1718464,
+        "url": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/41e99aadfb9441e0ae4ef4ea911b290a.webp"
+      },
+      "order": 10,
+      "is_cover": false
+    }
+  ],
+  "pricing": {
+    "currency": 2,
+    "price": "57000.00",
+    "price_from": null,
+    "price_to": null,
+    "currency_display": "y.e"
+  },
+  "seller": {
+    "id": 562955,
+    "first_name": "За***",
+    "last_name": "Кап***",
+    "avatar": null,
+    "bio": "",
+    "username": "zastroishchika_1",
+    "is_verified": false,
+    "rating_avg": 5.0,
+    "review_count": 1,
+    "my_review": null,
+    "agency": null
+  },
+  "detail": {
+    "area_m2": "46.00",
+    "repair": 4,
+    "room_quantity": 0,
+    "apartment_type": 2,
+    "floor_number": 2,
+    "floors_count": 3
+  },
+  "stats": {
+    "calls": 21,
+    "shares": 39,
+    "views": 4564,
+    "comments": 0,
+    "likes": 36
+  },
+  "ads_at": "2026-07-06T18:18:47.978839+05:00",
+  "previous_price": null
+}

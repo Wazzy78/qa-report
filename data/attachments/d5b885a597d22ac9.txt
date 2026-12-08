@@ -1,0 +1,18 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dashboard/article/categories/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 110
+
+BODY:
+{
+  "name_uz": "[QA autotest] category ssbknh",
+  "slug": "qa-autotest-uqpnhzxk",
+  "is_active": false,
+  "order": 999
+}

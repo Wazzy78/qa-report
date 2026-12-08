@@ -1,0 +1,168 @@
+RESPONSE
+STATUS: 200
+TIME: 236ms
+
+HEADERS:
+  Server: nginx
+  Date: Tue, 08 Dec 2026 01:10:30 GMT
+  Content-Type: application/json
+  Content-Length: 2380
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 58970fc638d84843
+
+BODY:
+{
+  "count": 86,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/report/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 4090,
+      "announcement": {
+        "id": 617856,
+        "title": "[QA autotest] buy request cfeigt",
+        "price": 0,
+        "currency": 1,
+        "status": 1,
+        "image": null
+      },
+      "created_at": "2026-12-08T06:10:29.857261+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4089,
+      "announcement": {
+        "id": 617816,
+        "title": "[QA autotest] buy request ttstpz",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:24:07.282718+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4088,
+      "announcement": {
+        "id": 617815,
+        "title": "[QA autotest] buy request ndznng",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:24:02.570822+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4087,
+      "announcement": {
+        "id": 617814,
+        "title": "[QA autotest] buy request pgdlum",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:23:57.043425+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4086,
+      "announcement": {
+        "id": 617813,
+        "title": "[QA autotest] buy request tqlkro",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:23:49.874798+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4085,
+      "announcement": {
+        "id": 617812,
+        "title": "[QA autotest] buy request yokieq",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:23:40.249775+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4083,
+      "announcement": {
+        "id": 617760,
+        "title": "[QA autotest] buy request cpgdfn",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-07T06:10:30.897337+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4082,
+      "announcement": {
+        "id": 617720,
+        "title": "[QA autotest] buy request ciojyk",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-06T06:23:57.880025+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4081,
+      "announcement": {
+        "id": 617719,
+        "title": "[QA autotest] buy request didpmh",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-06T06:23:53.538464+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    },
+    {
+      "id": 4080,
+      "announcement": {
+        "id": 617718,
+        "title": "[QA autotest] buy request bjdsxf",
+        "price": 0,
+        "currency": 1,
+        "status": 8,
+        "image": null
+      },
+      "created_at": "2026-12-06T06:23:48.043904+05:00",
+      "reason": 3,
+      "text": "[QA ***"
+    }
+  ]
+}

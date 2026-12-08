@@ -1,2 +1,0 @@
-moderator_api: <api.api_facade.ApiFacade object at 0x78a00f8866c0>
-ann_id: 617819
