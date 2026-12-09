@@ -1,0 +1,31 @@
+RESPONSE
+STATUS: 403
+TIME: 562ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:08:45 GMT
+  Content-Type: application/json
+  Content-Length: 291
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 43af625ae9f7499d
+
+BODY:
+{
+  "message": "For ***",
+  "message_key": "session_too_young",
+  "errors": {},
+  "exception_class": "ActionNotAllowedException",
+  "data": {
+    "available_at": "2026-12-10T01:08:43.930587+00:00",
+    "retry_after_seconds": 86398
+  }
+}

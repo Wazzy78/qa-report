@@ -1,0 +1,29 @@
+RESPONSE
+STATUS: 400
+TIME: 577ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:14:47 GMT
+  Content-Type: application/json
+  Content-Length: 161
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 963d8a7206e74847
+
+BODY:
+{
+  "message": "Ente***",
+  "message_key": "invalid_phone_number",
+  "errors": {
+    "phone": "inva***"
+  },
+  "exception_class": "InvalidDataException"
+}

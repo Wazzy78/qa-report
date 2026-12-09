@@ -1,0 +1,18 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/announcement/bulk_status/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 30
+
+BODY:
+{
+  "ids": [
+    617938
+  ],
+  "status": 9
+}

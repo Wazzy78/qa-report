@@ -1,0 +1,180 @@
+RESPONSE
+STATUS: 200
+TIME: 667ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:28:51 GMT
+  Content-Type: application/json
+  Content-Length: 1318
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c0ba620bdd2a4136
+
+BODY:
+{
+  "visitors": [
+    {
+      "day": "03-12-2026",
+      "count": 12371
+    },
+    {
+      "day": "04-12-2026",
+      "count": 12515
+    },
+    {
+      "day": "05-12-2026",
+      "count": 19954
+    },
+    {
+      "day": "06-12-2026",
+      "count": 18143
+    },
+    {
+      "day": "07-12-2026",
+      "count": 17602
+    },
+    {
+      "day": "08-12-2026",
+      "count": 17544
+    },
+    {
+      "day": "09-12-2026",
+      "count": 2174
+    }
+  ],
+  "users": [
+    {
+      "day": "03-12-2026",
+      "count": 7
+    },
+    {
+      "day": "04-12-2026",
+      "count": 0
+    },
+    {
+      "day": "05-12-2026",
+      "count": 0
+    },
+    {
+      "day": "06-12-2026",
+      "count": 0
+    },
+    {
+      "day": "07-12-2026",
+      "count": 0
+    },
+    {
+      "day": "08-12-2026",
+      "count": 0
+    },
+    {
+      "day": "09-12-2026",
+      "count": 0
+    }
+  ],
+  "announcements": [
+    {
+      "day": "03-12-2026",
+      "count": 107
+    },
+    {
+      "day": "04-12-2026",
+      "count": 10
+    },
+    {
+      "day": "05-12-2026",
+      "count": 10
+    },
+    {
+      "day": "06-12-2026",
+      "count": 10
+    },
+    {
+      "day": "07-12-2026",
+      "count": 10
+    },
+    {
+      "day": "08-12-2026",
+      "count": 11
+    },
+    {
+      "day": "09-12-2026",
+      "count": 10
+    }
+  ],
+  "clients": [
+    {
+      "day": "03-12-2026",
+      "count": 947
+    },
+    {
+      "day": "04-12-2026",
+      "count": 86
+    },
+    {
+      "day": "05-12-2026",
+      "count": 87
+    },
+    {
+      "day": "06-12-2026",
+      "count": 86
+    },
+    {
+      "day": "07-12-2026",
+      "count": 86
+    },
+    {
+      "day": "08-12-2026",
+      "count": 86
+    },
+    {
+      "day": "09-12-2026",
+      "count": 86
+    }
+  ],
+  "transactions": [
+    {
+      "day": "03-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "04-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "05-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "06-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "07-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "08-12-2026",
+      "count": 0,
+      "total_amount": 0
+    },
+    {
+      "day": "09-12-2026",
+      "count": 0,
+      "total_amount": 0
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+RESPONSE
+STATUS: 200
+TIME: 568ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:30:15 GMT
+  Content-Type: application/json
+  Content-Length: 4020
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c85b43fa94a84bc9
+
+BODY:
+[
+  {
+    "deal_type": 1,
+    "key": "Посуточная аренда",
+    "order": 1,
+    "name": {
+      "uz": "Kunlik ijaraga beraman",
+      "ru": "Сдаю посуточно",
+      "en": "I rent out daily"
+    },
+    "items": [
+      {
+        "id": 1,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        },
+        "order": 1,
+        "group": null
+      },
+      {
+        "id": 2,
+        "property_type": 2,
+        "name": {
+          "en": "House / cottage",
+          "ru": "Дом / дача",
+          "uz": "Uy / dacha"
+        },
+        "order": 2,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "property_type": 3,
+        "name": {
+          "en": "Hotel",
+          "ru": "Гостиница",
+          "uz": "Mehmonxona"
+        },
+        "order": 3,
+        "group": null
+      }
+    ]
+  },
+  {
+    "deal_type": 2,
+    "key": "Аренда",
+    "order": 2,
+    "name": {
+      "uz": "Ijaraga beraman",
+      "ru": "Сдаю в аренду",
+      "en": "I rent out"
+    },
+    "items": [
+      {
+        "id": 4,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        },
+        "order": 1,
+        "group": null
+      },
+      {
+        "id": 5,
+        "property_type": 2,
+        "name": {
+          "en": "House / cottage",
+          "ru": "Дом / дача",
+          "uz": "Uy / dacha"
+        },
+        "order": 2,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      },
+      {
+        "id": 6,
+        "property_type": 4,
+        "name": {
+          "en": "Commercial",
+          "ru": "Коммерческая",
+          "uz": "Tijorat"
+        },
+        "order": 3,
+        "group": null
+      },
+      {
+        "id": 7,
+        "property_type": 5,
+        "name": {
+          "en": "Land",
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        "order": 4,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "deal_type": 3,
+    "key": "Продажа",
+    "order": 3,
+    "name": {
+      "uz": "Sotaman",
+      "ru": "Продаю",
+      "en": "I sell"
+    },
+    "items": [
+      {
+        "id": 8,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        },
+        "order": 1,
+        "group": null
+      },
+      {
+        "id": 9,
+        "property_type": 2,
+        "name": {
+          "en": "House / cottage",
+          "ru": "Дом / дача",
+          "uz": "Uy / dacha"
+        },
+        "order": 2,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      },
+      {
+        "id": 10,
+        "property_type": 4,
+        "name": {
+          "en": "Commercial",
+          "ru": "Коммерческая",
+          "uz": "Tijorat"
+        },
+        "order": 3,
+        "group": null
+      },
+      {
+        "id": 11,
+        "property_type": 5,
+        "name": {
+          "en": "Land",
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        "order": 4,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "deal_type": 101,
+    "key": "Запрос на аренду",
+    "order": 101,
+    "name": {
+      "uz": "Ijaraga olaman",
+      "ru": "Снимаю",
+      "en": "I rent"
+    },
+    "items": [
+      {
+        "id": 12,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        },
+        "order": 1,
+        "group": null
+      },
+      {
+        "id": 13,
+        "property_type": 2,
+        "name": {
+          "en": "House / cottage",
+          "ru": "Дом / дача",
+          "uz": "Uy / dacha"
+        },
+        "order": 2,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      },
+      {
+        "id": 14,
+        "property_type": 4,
+        "name": {
+          "en": "Commercial",
+          "ru": "Коммерческая",
+          "uz": "Tijorat"
+        },
+        "order": 3,
+        "group": null
+      },
+      {
+        "id": 15,
+        "property_type": 5,
+        "name": {
+          "en": "Land",
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        "order": 4,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "deal_type": 102,
+    "key": "Покупка",
+    "order": 102,
+    "name": {
+      "uz": "Sotib olaman",
+      "ru": "Покупаю",
+      "en": "I buy"
+    },
+    "items": [
+      {
+        "id": 16,
+        "property_type": 1,
+        "name": {
+          "en": "Apartment",
+          "ru": "Квартира",
+          "uz": "Kvartira"
+        },
+        "order": 1,
+        "group": null
+      },
+      {
+        "id": 17,
+        "property_type": 2,
+        "name": {
+          "en": "House / cottage",
+          "ru": "Дом / дача",
+          "uz": "Uy / dacha"
+        },
+        "order": 2,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      },
+      {
+        "id": 18,
+        "property_type": 4,
+        "name": {
+          "en": "Commercial",
+          "ru": "Коммерческая",
+          "uz": "Tijorat"
+        },
+        "order": 3,
+        "group": null
+      },
+      {
+        "id": 19,
+        "property_type": 5,
+        "name": {
+          "en": "Land",
+          "ru": "Земля",
+          "uz": "Yer"
+        },
+        "order": 4,
+        "group": {
+          "key": "house_land",
+          "name": {
+            "uz": "Hovli, dacha va yer",
+            "ru": "Дом, дача и земля",
+            "en": "House, cottage and land"
+          }
+        }
+      }
+    ]
+  }
+]

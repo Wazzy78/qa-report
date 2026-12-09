@@ -1,0 +1,9 @@
+REQUEST
+METHOD: GET
+URL: https://api-dev.joymee.uz/api/v1/dashboard/account/user/567153/announcement/617963/comment/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***

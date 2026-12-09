@@ -1,0 +1,26 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/announcement/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 322
+
+BODY:
+{
+  "category": 16,
+  "title": "[QA autotest] buy request uoclqo",
+  "description": "[QA autotest] created by the API autotests; closed at the end of the test.",
+  "district": 2447,
+  "pricing": {
+    "currency": 1,
+    "price_from": "1000",
+    "price_to": "2000"
+  },
+  "latitude": 41.311081,
+  "longitude": 69.240562,
+  "phone_number": "+99***"
+}

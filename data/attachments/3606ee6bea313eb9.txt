@@ -1,0 +1,118 @@
+RESPONSE
+STATUS: 200
+TIME: 571ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:08:19 GMT
+  Content-Type: application/json
+  Content-Length: 1684
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: f4e6c1340a8449d5
+
+BODY:
+{
+  "count": 1095,
+  "next": "https://api-dev.joymee.uz/api/v1/account/user/sessions/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 8369,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-05T06:16:54.166389+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5852,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:36:06.555843+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5850,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:36:05.622320+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5848,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:36:04.643182+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5844,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:36:01.986038+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5842,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:36:00.989964+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5801,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:35:31.526377+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5797,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:35:30.416492+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5792,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:35:29.330347+05:00",
+      "last_active_at": null
+    },
+    {
+      "id": 5781,
+      "device_name": null,
+      "device_type": null,
+      "ip_address": "N***",
+      "is_current": false,
+      "created_at": "2026-12-03T10:35:26.164178+05:00",
+      "last_active_at": null
+    }
+  ]
+}

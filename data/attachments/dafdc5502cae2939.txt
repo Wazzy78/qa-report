@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 409
+TIME: 194ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:16:49 GMT
+  Content-Type: application/json
+  Content-Length: 162
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d5e518f5062a47b3
+
+BODY:
+{
+  "message": "This***",
+  "message_key": "idempotency_key_reused",
+  "errors": {},
+  "exception_class": "ConflictException"
+}

@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-b92bb174-1538-4621-bf99-aa29f286b5f3', 'type': 'android', 'name': 'autotest-tbtlap', 'device_id': 'd97d0014-d41a-4a64-9ae1-fe3f48bf5815', 'active': True}

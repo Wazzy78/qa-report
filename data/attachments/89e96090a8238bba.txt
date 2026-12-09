@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 200
+TIME: 205ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:31:01 GMT
+  Content-Type: application/json
+  Content-Length: 233
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6c404d8990c34150
+
+BODY:
+{
+  "id": 89077,
+  "name": "autotest-ajvwcl-2",
+  "registration_id": "test-9af5cb35-6b2b-4eb5-9f04-3a4185f643f3",
+  "device_id": "722e3816-069a-4242-9452-b8da8dc46896",
+  "active": true,
+  "date_created": "2026-12-09T06:31:01.050137+05:00",
+  "type": "android"
+}

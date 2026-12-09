@@ -1,0 +1,38 @@
+RESPONSE
+STATUS: 200
+TIME: 201ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:31:11 GMT
+  Content-Type: application/json
+  Content-Length: 308
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c5c5a75a3da94022
+
+BODY:
+{
+  "id": 94253,
+  "title": "Yangi sharh: ★5",
+  "body": "[QA autotest] review vwwktb",
+  "type": 23,
+  "context_id": 567153,
+  "data": {
+    "review_id": 37,
+    "seller_id": 567153
+  },
+  "image": null,
+  "created_at": "2026-12-09T06:31:10.425151+05:00",
+  "announcement": null,
+  "chat_room": null,
+  "is_read": true,
+  "read_at": "2026-12-09T06:31:11.405950+05:00"
+}

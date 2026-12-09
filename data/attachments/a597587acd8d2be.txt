@@ -1,0 +1,48 @@
+RESPONSE
+STATUS: 200
+TIME: 201ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:17:26 GMT
+  Content-Type: application/json
+  Content-Length: 379
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 1db5124f4db049a2
+
+BODY:
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 182396,
+      "room_type": 1,
+      "created_at": "2026-12-09T06:17:25.037934+05:00",
+      "user": {
+        "id": 567153,
+        "avatar": null,
+        "phone": "N***",
+        "first_name": "QA***",
+        "last_name": "***"
+      },
+      "last_message": {
+        "id": 385951,
+        "message": "[QA ***",
+        "is_read": true,
+        "created_at": "2026-12-09T06:17:25.240771+05:00",
+        "sender": 567153
+      },
+      "unread_count": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 200
+TIME: 197ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:25:33 GMT
+  Content-Type: application/json
+  Content-Length: 187
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 245e198d52784f47
+
+BODY:
+{
+  "id": 228,
+  "slug": "qa-autotest-npgyhqza",
+  "name_uz": "[QA autotest] renamed category ijebss",
+  "name_ru": null,
+  "name_en": null,
+  "order": 999,
+  "cover_image": null,
+  "is_active": false,
+  "article_count": 0
+}

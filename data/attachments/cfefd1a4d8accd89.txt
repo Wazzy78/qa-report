@@ -1,0 +1,143 @@
+RESPONSE
+STATUS: 200
+TIME: 590ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:07:57 GMT
+  Content-Type: application/json
+  Content-Length: 2565
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: a0c613f5e0164e87
+
+BODY:
+[
+  {
+    "id": 565529,
+    "username": "staylux_rent",
+    "full_name": "Посу***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/image_B97648DB-6051-4AB5-81EB-9C630F7ADAAF.webp",
+    "announcement_count": 74,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 563061,
+    "username": "dachauz",
+    "full_name": "Jaho***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/d9c6ea74860f422caf7d184c671006c7.webp",
+    "announcement_count": 55,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 550472,
+    "username": "rieltorboss",
+    "full_name": "Посу***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/dbd4ebbf06ef4cdaaf3f8d9189ced34f.webp",
+    "announcement_count": 54,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 547875,
+    "username": "abror_124",
+    "full_name": "a***",
+    "avatar": null,
+    "announcement_count": 45,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 542647,
+    "username": "baxtiyor_92",
+    "full_name": "Ba***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/de09499391aa4a41a2cf453dd3500151.webp",
+    "announcement_count": 40,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 549332,
+    "username": "domx_estate",
+    "full_name": "DOM***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/58485.webp",
+    "announcement_count": 36,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 565053,
+    "username": "dacha_1",
+    "full_name": "Dach***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/c1511991f9034f52b105b31642418d93.webp",
+    "announcement_count": 34,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 540508,
+    "username": "Mehmonxonalar",
+    "full_name": "***",
+    "avatar": null,
+    "announcement_count": 27,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 563190,
+    "username": "oyatulloh_aosada",
+    "full_name": "Oy***",
+    "avatar": null,
+    "announcement_count": 27,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  },
+  {
+    "id": 553819,
+    "username": "amr",
+    "full_name": "Dach***",
+    "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/9c44c51da62d4fae9afd5039ba5f0c6e.webp",
+    "announcement_count": 26,
+    "is_top": true,
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "agency": null
+  }
+]

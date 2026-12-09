@@ -1,0 +1,1 @@
+payload: {'filters': {'price_from': '356000', 'category': ['8']}}

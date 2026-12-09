@@ -1,0 +1,28 @@
+RESPONSE
+STATUS: 200
+TIME: 209ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:09:42 GMT
+  Content-Type: application/json
+  Content-Length: 127
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: PATCH, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6823623b759d44cb
+
+BODY:
+{
+  "message": "2 an***",
+  "updated_count": 2,
+  "cashback_total": 0,
+  "cashback_by_announcement": {},
+  "cashback_reasons": {}
+}

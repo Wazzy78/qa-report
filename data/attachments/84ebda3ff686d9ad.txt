@@ -1,0 +1,41 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/announcement/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 468
+
+BODY:
+{
+  "category": 11,
+  "title": "[QA autotest] land with photos gfrwjq",
+  "description": "[QA autotest] created by the API autotests; closed at the end of the test.",
+  "district": 2447,
+  "pricing": {
+    "currency": 1,
+    "price": "50000"
+  },
+  "latitude": 41.311081,
+  "longitude": 69.240562,
+  "phone_number": "+99***",
+  "advertiser_type": 1,
+  "land_detail": {
+    "area_m2": 100
+  },
+  "media": [
+    {
+      "file": 2073452,
+      "order": 1,
+      "is_cover": true
+    },
+    {
+      "file": 2073453,
+      "order": 2,
+      "is_cover": false
+    }
+  ]
+}

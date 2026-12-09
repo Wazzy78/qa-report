@@ -1,0 +1,85 @@
+RESPONSE
+STATUS: 200
+TIME: 218ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:19:53 GMT
+  Content-Type: application/json
+  Content-Length: 1052
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, PATCH, DELETE, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: d63e065a43d54bf8
+
+BODY:
+{
+  "id": 617972,
+  "title": "[QA autotest] buy request ljuaiv",
+  "slug": "",
+  "deal_type": 102,
+  "property_type": 1,
+  "category": 16,
+  "advertiser_type": null,
+  "advertiser_type_locked": false,
+  "description": "[QA autotest] created by the API autotests; closed at the end of the test.",
+  "address_line": "Abu Dhabi, Abu Dhabi City",
+  "phone_number": "+99***",
+  "location": {
+    "latitude": 41.311081,
+    "longitude": 69.240562
+  },
+  "status": 1,
+  "is_liked": false,
+  "audio": null,
+  "district": {
+    "id": 2447,
+    "name": "Abu Dhabi City"
+  },
+  "region": {
+    "id": 490,
+    "name": "Abu Dhabi"
+  },
+  "country": {
+    "id": 90,
+    "name": "United Arab Emirates"
+  },
+  "mortgage_available": false,
+  "media": [],
+  "pricing": {
+    "currency": 1,
+    "price": null,
+    "price_from": "1000.00",
+    "price_to": "2000.00",
+    "currency_display": "so'm"
+  },
+  "seller": {
+    "id": 567153,
+    "first_name": "QA***",
+    "last_name": "***",
+    "avatar": null,
+    "bio": null,
+    "username": "qa_user_a",
+    "is_verified": false,
+    "rating_avg": 0.0,
+    "review_count": 0,
+    "my_review": null,
+    "agency": null
+  },
+  "detail": {},
+  "stats": {
+    "calls": 0,
+    "shares": 0,
+    "views": 0,
+    "comments": 0,
+    "likes": 0
+  },
+  "ads_at": "2026-12-09T06:19:52.767247+05:00",
+  "previous_price": null
+}

@@ -1,0 +1,43 @@
+RESPONSE
+STATUS: 200
+TIME: 295ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:16:06 GMT
+  Content-Type: application/json
+  Content-Length: 242
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: fd95e8169bb047cc
+
+BODY:
+{
+  "member": {
+    "id": 16,
+    "name": "QA Agency Admin QA",
+    "status": "active",
+    "periods": [
+      {
+        "started_at": "2026-12-02T21:38:38.033438Z",
+        "ended_at": null
+      }
+    ]
+  },
+  "totals": {
+    "listings_placed": 0,
+    "listings_active": 0,
+    "views": 0,
+    "saves": 0,
+    "calls": 0,
+    "spent": 0
+  },
+  "series": []
+}

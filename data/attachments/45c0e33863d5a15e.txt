@@ -1,0 +1,15 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/auth/select-membership/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Content-Length: 75
+
+BODY:
+{
+  "selection_token": "9630a713d09a4c19bb227448b6921781",
+  "membership_id": 1
+}

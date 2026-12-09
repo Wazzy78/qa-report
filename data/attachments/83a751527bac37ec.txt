@@ -1,0 +1,181 @@
+RESPONSE
+STATUS: 200
+TIME: 244ms
+
+HEADERS:
+  Server: nginx
+  Date: Wed, 09 Dec 2026 01:09:13 GMT
+  Content-Type: application/json
+  Content-Length: 3589
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 9e11c8948850498f
+
+BODY:
+{
+  "page": 2,
+  "total_pages": 314,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/?page=3",
+  "previous": "https://api-dev.joymee.uz/api/v1/announcement/",
+  "total_count": 1885,
+  "filtered_count": 1885,
+  "results": [
+    {
+      "id": 582667,
+      "title": "Dacha luna",
+      "created_by": {
+        "id": 556789,
+        "username": "shaxzod_132",
+        "first_name": "S***",
+        "last_name": "Ba***",
+        "full_name": "Shax***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "600.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/06/7a78a6b6a795449bb83c7eefed5a7809.webp",
+      "ads_at": "2026-06-13T03:06:47.921556+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 367367,
+      "title": "Dacha Oqtoshda tog’ yon bag’rida",
+      "created_by": {
+        "id": 546329,
+        "username": "baxodir_32",
+        "first_name": "B***",
+        "last_name": "Abd***",
+        "full_name": "Baxo***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "250.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/18/61d03d5eeca9490da60a4575df5df6e7.webp",
+      "ads_at": "2026-05-22T12:08:37.154331+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 548656,
+      "title": "717",
+      "created_by": {
+        "id": 540425,
+        "username": "dacha_uzb",
+        "first_name": "Il***",
+        "last_name": "***",
+        "full_name": "Il***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/a7b003e725c44aee9836349a3d099fba.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "210.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/23/3c5ab80cb7884fdaaef2255270292655.webp",
+      "ads_at": "2026-07-06T12:17:36.514239+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 307525,
+      "title": "OILA HOTEL",
+      "created_by": {
+        "id": 540508,
+        "username": "Mehmonxonalar",
+        "first_name": "***",
+        "last_name": "***",
+        "full_name": "***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 1,
+        "price": "200000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "so'm"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/8474708B-FDAD-448B-A0CE-8A59D3A8F1FD.webp",
+      "ads_at": "2025-12-13T13:21:57.192513+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Yunusobod tumani"
+    },
+    {
+      "id": 419184,
+      "title": "Сдается своя дача",
+      "created_by": {
+        "id": 552060,
+        "username": "shokhrukh_20",
+        "first_name": "Ш***",
+        "last_name": "***",
+        "full_name": "Ш***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 1,
+        "price": "1000000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "so'm"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/19/37e315556a3748eb832eae60ea180b55.webp",
+      "ads_at": "2026-06-05T18:04:39.162827+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    },
+    {
+      "id": 422491,
+      "title": "Dacha nomi shashka",
+      "created_by": {
+        "id": 550028,
+        "username": "rustam_85",
+        "first_name": "R***",
+        "last_name": "Rri***",
+        "full_name": "Rust***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 1,
+        "price": "3000000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "so'm"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/20/953735e6c68a4bd4823067c5347f82f0.webp",
+      "ads_at": "2026-06-06T20:16:32.436217+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent viloyati, Bo‘stonliq tumani"
+    }
+  ]
+}

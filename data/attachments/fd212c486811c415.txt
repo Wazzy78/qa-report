@@ -1,3 +1,0 @@
-author_api: <api.api_facade.ApiFacade object at 0x7e4b0d30e4e0>
-author_id: 567147
-seller_id: 567153
