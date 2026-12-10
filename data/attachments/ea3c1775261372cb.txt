@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-bdd21b71-63f1-4bd7-8ac4-6d8cd3b07dbb', 'type': 'android', 'name': 'autotest-lderhf', 'device_id': '7ec1e467-3d68-4ed2-8b16-64639e31ec58', 'active': True}

@@ -1,0 +1,148 @@
+RESPONSE
+STATUS: 200
+TIME: 577ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:16:37 GMT
+  Content-Type: application/json
+  Content-Length: 2831
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 304abefabd934343
+
+BODY:
+{
+  "count": 43,
+  "next": "https://api-dev.joymee.uz/api/v1/business/me/personal-history/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 717,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49957000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-10T06:16:25.825941+05:00"
+    },
+    {
+      "id": 716,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49958000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-10T06:16:23.649124+05:00"
+    },
+    {
+      "id": 712,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49959000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-09T06:16:49.650995+05:00"
+    },
+    {
+      "id": 711,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49960000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-09T06:16:47.449604+05:00"
+    },
+    {
+      "id": 706,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49961000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-08T06:16:42.935794+05:00"
+    },
+    {
+      "id": 705,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49962000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-08T06:16:40.722179+05:00"
+    },
+    {
+      "id": 701,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49963000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-07T06:16:40.653657+05:00"
+    },
+    {
+      "id": 700,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49964000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-07T06:16:38.484695+05:00"
+    },
+    {
+      "id": 696,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49965000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-06T06:16:38.122312+05:00"
+    },
+    {
+      "id": 695,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49966000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-06T06:16:35.953868+05:00"
+    },
+    {
+      "id": 691,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49967000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-05T06:16:06.829042+05:00"
+    },
+    {
+      "id": 690,
+      "operation": "top_down",
+      "source_type": "agency_transfer",
+      "amount": 1000,
+      "bonus_delta": 0,
+      "balance_after": 49968000,
+      "description": "Transfer to the agency wallet: QA Agency",
+      "created_at": "2026-12-05T06:16:04.671221+05:00"
+    }
+  ]
+}

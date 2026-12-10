@@ -1,0 +1,248 @@
+RESPONSE
+STATUS: 200
+TIME: 200ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:21:01 GMT
+  Content-Type: application/json
+  Content-Length: 3535
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 26ac129cbc08427d
+
+BODY:
+{
+  "count": 64,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/agencies/12/ledger/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 75,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 43021,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 45,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-10T06:16:25.830444+05:00"
+    },
+    {
+      "id": 74,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 42021,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 44,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-10T06:16:23.656658+05:00"
+    },
+    {
+      "id": 73,
+      "direction": "credit",
+      "amount": 1,
+      "reason": "topup",
+      "balance_after": 41021,
+      "reference": {
+        "type": "topup"
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-10T06:16:20.100916+05:00"
+    },
+    {
+      "id": 72,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 41020,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 43,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-09T06:16:49.655381+05:00"
+    },
+    {
+      "id": 71,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 40020,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 42,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-09T06:16:47.458026+05:00"
+    },
+    {
+      "id": 70,
+      "direction": "credit",
+      "amount": 1,
+      "reason": "topup",
+      "balance_after": 39020,
+      "reference": {
+        "type": "topup"
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-09T06:16:43.898340+05:00"
+    },
+    {
+      "id": 66,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 39019,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 40,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-08T06:16:42.939933+05:00"
+    },
+    {
+      "id": 65,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 38019,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 39,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-08T06:16:40.728447+05:00"
+    },
+    {
+      "id": 64,
+      "direction": "credit",
+      "amount": 1,
+      "reason": "topup",
+      "balance_after": 37019,
+      "reference": {
+        "type": "topup"
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-08T06:16:37.216090+05:00"
+    },
+    {
+      "id": 63,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 37018,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 38,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-07T06:16:40.657559+05:00"
+    },
+    {
+      "id": 62,
+      "direction": "credit",
+      "amount": 1000,
+      "reason": "transfer_in",
+      "balance_after": 36018,
+      "reference": {
+        "type": "transfer",
+        "transfer_id": 37,
+        "reversed": false
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-07T06:16:38.491778+05:00"
+    },
+    {
+      "id": 61,
+      "direction": "credit",
+      "amount": 1,
+      "reason": "topup",
+      "balance_after": 35018,
+      "reference": {
+        "type": "topup"
+      },
+      "member": {
+        "id": 16,
+        "username": "qa_agency_admin",
+        "name": "QA Agency Admin QA"
+      },
+      "announcement": null,
+      "created_at": "2026-12-07T06:16:34.972034+05:00"
+    }
+  ]
+}

@@ -1,1 +1,0 @@
-payload: {'registration_id': 'test-9af5cb35-6b2b-4eb5-9f04-3a4185f643f3', 'type': 'android', 'name': 'autotest-ajvwcl', 'device_id': '722e3816-069a-4242-9452-b8da8dc46896', 'active': True}

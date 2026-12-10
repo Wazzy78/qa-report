@@ -1,0 +1,29 @@
+RESPONSE
+STATUS: 400
+TIME: 560ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:28:19 GMT
+  Content-Type: application/json
+  Content-Length: 120
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: c8e72fb63d584f20
+
+BODY:
+{
+  "message": "Ente***",
+  "message_key": "invalid",
+  "errors": {
+    "to": "invalid"
+  },
+  "exception_class": "ValidationError"
+}

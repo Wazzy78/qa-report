@@ -1,0 +1,31 @@
+RESPONSE
+STATUS: 200
+TIME: 193ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:17:31 GMT
+  Content-Type: application/json
+  Content-Length: 163
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 246f469b369c4f21
+
+BODY:
+{
+  "id": 182419,
+  "last_message": {
+    "id": 385977,
+    "message": "[QA ***",
+    "is_read": false,
+    "created_at": "2026-12-10T06:17:30.433452+05:00",
+    "sender": 567153
+  }
+}

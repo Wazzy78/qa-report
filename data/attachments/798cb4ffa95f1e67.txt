@@ -1,0 +1,26 @@
+RESPONSE
+STATUS: 201
+TIME: 603ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:09:52 GMT
+  Content-Type: application/json
+  Content-Length: 39
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 084ae7d6e4a74f58
+
+BODY:
+{
+  "id": 618046,
+  "status": 3,
+  "payment": null
+}

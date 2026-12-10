@@ -1,0 +1,1 @@
+payload: {'registration_id': 'test-a243393c-3723-4982-bca4-8087bd043347', 'type': 'android', 'name': 'autotest-rzprvk-2', 'device_id': '85be2d9c-d3be-4850-b936-af59a812f3e7', 'active': True}

@@ -1,0 +1,181 @@
+RESPONSE
+STATUS: 200
+TIME: 236ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:08:51 GMT
+  Content-Type: application/json
+  Content-Length: 3826
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 9fa2d0b314b04451
+
+BODY:
+{
+  "page": 2,
+  "total_pages": 314,
+  "next": "https://api-dev.joymee.uz/api/v1/announcement/?page=3",
+  "previous": "https://api-dev.joymee.uz/api/v1/announcement/",
+  "total_count": 1885,
+  "filtered_count": 1885,
+  "results": [
+    {
+      "id": 367007,
+      "title": "Срочно сотилади",
+      "created_by": {
+        "id": 544623,
+        "username": "beslan_1",
+        "first_name": "B***",
+        "last_name": "***",
+        "full_name": "B***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "72000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/18/7412eeafce4a4f3dacab0e6eb2b35f92.webp",
+      "ads_at": "2026-05-21T13:21:33.138262+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Uchtepa tumani"
+    },
+    {
+      "id": 248658,
+      "title": "Посуточная Квартиры Boulevard Residence",
+      "created_by": {
+        "id": 565529,
+        "username": "staylux_rent",
+        "first_name": "По***",
+        "last_name": "Dail***",
+        "full_name": "Посу***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/image_B97648DB-6051-4AB5-81EB-9C630F7ADAAF.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "109.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/00/image_102B4279-8104-4102-8B53-D4AEC5760D44.webp",
+      "ads_at": "2026-03-10T21:58:36.659542+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    },
+    {
+      "id": 292869,
+      "title": "Kunlik ijara bron orqali qo’yiladi",
+      "created_by": {
+        "id": 563190,
+        "username": "oyatulloh_aosada",
+        "first_name": "Oy***",
+        "last_name": "***",
+        "full_name": "Oy***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "200.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/15/image_E461B490-243F-4657-A5F9-2613688A21C0.webp",
+      "ads_at": "2026-04-06T22:54:00.411821+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    },
+    {
+      "id": 613590,
+      "title": "Chilonzor metroda arzon kvartira",
+      "created_by": {
+        "id": 564498,
+        "username": "shahzoda_reltor",
+        "first_name": "Sh***",
+        "last_name": "r***",
+        "full_name": "Sha***",
+        "avatar": "https://dev.cdn.joymeemedia.uz/user/avatar/2026/07/05/23/photo_d1IguFU.webp"
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "480.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/07/10/1000830372.webp",
+      "ads_at": "2026-07-05T16:24:54.497562+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Chilonzor tumani"
+    },
+    {
+      "id": 318269,
+      "title": "Kunlik va oylik ijaraga arzon joy 35 000 сум",
+      "created_by": {
+        "id": 540099,
+        "username": "rakhimov_14",
+        "first_name": "Ra***",
+        "last_name": "A***",
+        "full_name": "Rakh***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 1,
+        "price": "35000.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "so'm"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/16/e3e2701cce8a4800b9a9116eac6f7bc2.webp",
+      "ads_at": "2026-05-02T12:34:18.329392+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Mirzo Ulug‘bek tumani"
+    },
+    {
+      "id": 366819,
+      "title": "🏠 Уютная квартира в аренду | Tashkent city",
+      "created_by": {
+        "id": 542530,
+        "username": "ali_146",
+        "first_name": "***",
+        "last_name": "***",
+        "full_name": "A***",
+        "avatar": null
+      },
+      "pricing": {
+        "currency": 2,
+        "price": "260.00",
+        "price_from": null,
+        "price_to": null,
+        "currency_display": "y.e"
+      },
+      "status": 1,
+      "subscription": null,
+      "image": "https://dev.cdn.joymeemedia.uz/announcement/file/image/2026/07/06/18/8de04ea60e8841e0ada6daae1e044fce.webp",
+      "ads_at": "2026-05-22T15:36:04.758862+05:00",
+      "is_liked": false,
+      "address_line": "Toshkent shahri, Shayxontoxur tumani"
+    }
+  ]
+}

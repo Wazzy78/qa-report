@@ -1,0 +1,276 @@
+RESPONSE
+STATUS: 200
+TIME: 198ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:14:50 GMT
+  Content-Type: application/json
+  Content-Length: 2303
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: eb5796e44bf04711
+
+BODY:
+{
+  "countries": [
+    {
+      "name": "Uzbekistan",
+      "regions": [
+        {
+          "name": "Andijan Region",
+          "districts": [
+            {
+              "name": "Andijan District"
+            },
+            {
+              "name": "Balikchi District"
+            },
+            {
+              "name": "Buloqboshi District"
+            },
+            {
+              "name": "Jalaquduq District"
+            },
+            {
+              "name": "Oltinkol District"
+            },
+            {
+              "name": "Shaxrixon District"
+            }
+          ]
+        },
+        {
+          "name": "Bukhara Region",
+          "districts": [
+            {
+              "name": "Kogon District"
+            }
+          ]
+        },
+        {
+          "name": "Kashkadarya Region",
+          "districts": [
+            {
+              "name": "Qamashi District"
+            }
+          ]
+        },
+        {
+          "name": "Republic of Karakalpakstan",
+          "districts": [
+            {
+              "name": "Amudarya District"
+            },
+            {
+              "name": "Beruniy District"
+            },
+            {
+              "name": "Bo'zatov District"
+            },
+            {
+              "name": "Chimboy District"
+            },
+            {
+              "name": "Ellikqal'a District"
+            },
+            {
+              "name": "Kegeyli District"
+            },
+            {
+              "name": "Muynoq District"
+            },
+            {
+              "name": "Nukus"
+            },
+            {
+              "name": "Nukus District"
+            },
+            {
+              "name": "Qanliko'l District"
+            },
+            {
+              "name": "Qo'ng'irot District"
+            },
+            {
+              "name": "Qorao'zak District"
+            },
+            {
+              "name": "Sho'manay District"
+            },
+            {
+              "name": "Taxiatosh"
+            },
+            {
+              "name": "Taxtako'pir District"
+            },
+            {
+              "name": "To'rtko'l District"
+            },
+            {
+              "name": "Xo'jayli District"
+            }
+          ]
+        },
+        {
+          "name": "Samarkand Region",
+          "districts": [
+            {
+              "name": "Oqdaryo District"
+            }
+          ]
+        },
+        {
+          "name": "Tashkent City",
+          "districts": [
+            {
+              "name": "Bektemir District"
+            },
+            {
+              "name": "Sergeli District"
+            },
+            {
+              "name": "Yakkasaroy District"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "name": "Andijan Region",
+      "districts": [
+        {
+          "name": "Andijan District"
+        },
+        {
+          "name": "Balikchi District"
+        },
+        {
+          "name": "Buloqboshi District"
+        },
+        {
+          "name": "Jalaquduq District"
+        },
+        {
+          "name": "Oltinkol District"
+        },
+        {
+          "name": "Shaxrixon District"
+        }
+      ]
+    },
+    {
+      "name": "Bukhara Region",
+      "districts": [
+        {
+          "name": "Kogon District"
+        }
+      ]
+    },
+    {
+      "name": "Kashkadarya Region",
+      "districts": [
+        {
+          "name": "Qamashi District"
+        }
+      ]
+    },
+    {
+      "name": "Republic of Karakalpakstan",
+      "districts": [
+        {
+          "name": "Amudarya District"
+        },
+        {
+          "name": "Beruniy District"
+        },
+        {
+          "name": "Bo'zatov District"
+        },
+        {
+          "name": "Chimboy District"
+        },
+        {
+          "name": "Ellikqal'a District"
+        },
+        {
+          "name": "Kegeyli District"
+        },
+        {
+          "name": "Muynoq District"
+        },
+        {
+          "name": "Nukus"
+        },
+        {
+          "name": "Nukus District"
+        },
+        {
+          "name": "Qanliko'l District"
+        },
+        {
+          "name": "Qo'ng'irot District"
+        },
+        {
+          "name": "Qorao'zak District"
+        },
+        {
+          "name": "Sho'manay District"
+        },
+        {
+          "name": "Taxiatosh"
+        },
+        {
+          "name": "Taxtako'pir District"
+        },
+        {
+          "name": "To'rtko'l District"
+        },
+        {
+          "name": "Xo'jayli District"
+        }
+      ]
+    },
+    {
+      "name": "Samarkand Region",
+      "districts": [
+        {
+          "name": "Oqdaryo District"
+        }
+      ]
+    },
+    {
+      "name": "Tashkent City",
+      "districts": [
+        {
+          "name": "Bektemir District"
+        },
+        {
+          "name": "Sergeli District"
+        },
+        {
+          "name": "Yakkasaroy District"
+        }
+      ]
+    }
+  ],
+  "lead_types": [
+    "mortgage",
+    "consultation"
+  ],
+  "goals": [
+    "buy",
+    "sell",
+    "rent",
+    "rent_out"
+  ]
+}

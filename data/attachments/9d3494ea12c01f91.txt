@@ -1,0 +1,20 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/dictionary/saved-filter/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 54
+
+BODY:
+{
+  "filters": {
+    "category": [
+      8
+    ],
+    "price_from": "687000"
+  }
+}

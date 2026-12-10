@@ -1,0 +1,16 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/business/wallet/transfer/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 82
+
+BODY:
+{
+  "amount": 999,
+  "idempotency_key": "qa-autotest-60b110ad164d47648738d9408aa767c2"
+}

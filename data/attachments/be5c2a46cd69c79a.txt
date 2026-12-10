@@ -1,0 +1,31 @@
+RESPONSE
+STATUS: 400
+TIME: 854ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:11:15 GMT
+  Content-Type: application/json
+  Content-Length: 156
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: bc2ce97c2db84729
+
+BODY:
+{
+  "message": "Obje***",
+  "message_key": "invalid",
+  "errors": {
+    "0": {
+      "feature": "does_not_exist"
+    }
+  },
+  "exception_class": "ValidationError"
+}

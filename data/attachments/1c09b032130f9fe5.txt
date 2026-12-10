@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 777ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:30:19 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: da6c92a21bde4c25
+
+BODY:
+{
+  "id": 89080,
+  "name": "autotest-rzprvk",
+  "registration_id": "test-a243393c-3723-4982-bca4-8087bd043347",
+  "device_id": "85be2d9c-d3be-4850-b936-af59a812f3e7",
+  "active": true,
+  "date_created": "2026-12-10T06:30:19.224155+05:00",
+  "type": "android"
+}

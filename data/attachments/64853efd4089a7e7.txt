@@ -1,0 +1,138 @@
+RESPONSE
+STATUS: 200
+TIME: 575ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:25:35 GMT
+  Content-Type: application/json
+  Content-Length: 2540
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: fec9efcf4631425f
+
+BODY:
+{
+  "count": 358,
+  "next": "https://api-dev.joymee.uz/api/v1/dashboard/authentication/verification/history/?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 358,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 2,
+      "platform": 2,
+      "is_verified": true,
+      "verified_at": "2026-12-09T19:21:27.948512+05:00",
+      "created_at": "2026-12-09T19:21:24.462766+05:00",
+      "updated_at": "2026-12-09T19:21:24.463756+05:00"
+    },
+    {
+      "id": 357,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": 2,
+      "is_verified": true,
+      "verified_at": "2026-12-09T11:00:49.826261+05:00",
+      "created_at": "2026-12-09T11:00:33.956097+05:00",
+      "updated_at": "2026-12-09T11:00:33.956210+05:00"
+    },
+    {
+      "id": 356,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 2,
+      "platform": 3,
+      "is_verified": false,
+      "verified_at": null,
+      "created_at": "2026-12-09T06:31:38.507165+05:00",
+      "updated_at": "2026-12-09T06:31:38.507209+05:00"
+    },
+    {
+      "id": 355,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 2,
+      "platform": 3,
+      "is_verified": true,
+      "verified_at": "2026-12-09T06:31:37.917948+05:00",
+      "created_at": "2026-12-09T06:31:37.704293+05:00",
+      "updated_at": "2026-12-09T06:31:37.704353+05:00"
+    },
+    {
+      "id": 354,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": null,
+      "is_verified": true,
+      "verified_at": "2026-12-08T13:08:59.763590+05:00",
+      "created_at": "2026-12-08T13:08:57.145405+05:00",
+      "updated_at": "2026-12-08T13:08:57.145476+05:00"
+    },
+    {
+      "id": 353,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": null,
+      "is_verified": true,
+      "verified_at": "2026-12-08T13:06:30.977169+05:00",
+      "created_at": "2026-12-08T13:06:27.616769+05:00",
+      "updated_at": "2026-12-08T13:06:27.616924+05:00"
+    },
+    {
+      "id": 352,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": 1,
+      "is_verified": true,
+      "verified_at": "2026-12-08T11:57:37.716608+05:00",
+      "created_at": "2026-12-08T11:57:26.652644+05:00",
+      "updated_at": "2026-12-08T11:57:26.652699+05:00"
+    },
+    {
+      "id": 351,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": 1,
+      "is_verified": true,
+      "verified_at": "2026-12-08T11:56:00.361629+05:00",
+      "created_at": "2026-12-08T11:55:49.294722+05:00",
+      "updated_at": "2026-12-08T11:55:49.294777+05:00"
+    },
+    {
+      "id": 350,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": null,
+      "is_verified": true,
+      "verified_at": "2026-12-08T11:53:44.493433+05:00",
+      "created_at": "2026-12-08T11:53:40.470524+05:00",
+      "updated_at": "2026-12-08T11:53:40.470590+05:00"
+    },
+    {
+      "id": 349,
+      "contact": "+99***",
+      "contact_type": 1,
+      "method": 1,
+      "platform": null,
+      "is_verified": true,
+      "verified_at": "2026-12-08T11:53:00.446547+05:00",
+      "created_at": "2026-12-08T11:52:56.326217+05:00",
+      "updated_at": "2026-12-08T11:52:56.326280+05:00"
+    }
+  ]
+}

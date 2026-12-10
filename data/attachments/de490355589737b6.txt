@@ -1,0 +1,19 @@
+REQUEST
+METHOD: POST
+URL: https://api-dev.joymee.uz/api/v1/notification/device/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 179
+
+BODY:
+{
+  "registration_id": "test-4f94083d-c196-48ae-a595-ef4c5497421b",
+  "type": "android",
+  "name": "autotest-xzrhlb",
+  "device_id": "c05ffec3-93c3-4013-9585-dc75dee2569c",
+  "active": true
+}

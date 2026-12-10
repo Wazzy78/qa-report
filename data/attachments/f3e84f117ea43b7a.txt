@@ -1,0 +1,16 @@
+REQUEST
+METHOD: PATCH
+URL: https://api-dev.joymee.uz/api/v1/account/seller/reviews/39/
+
+HEADERS:
+  Accept: application/json, text/plain, */*
+  Content-Type: application/json
+  Accept-Language: en
+  Authorization: Bear***
+  Content-Length: 59
+
+BODY:
+{
+  "rating": 5,
+  "text": "[QA ***"
+}

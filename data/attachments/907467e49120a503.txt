@@ -1,9 +1,0 @@
-REQUEST
-METHOD: GET
-URL: https://api-dev.joymee.uz/api/v1/dashboard/banner/price-preview/?type=standard&starts_at=2027-01-08T00%3A00%3A00Z&ends_at=2027-01-18T00%3A00%3A00Z
-
-HEADERS:
-  Accept: application/json, text/plain, */*
-  Content-Type: application/json
-  Accept-Language: en
-  Authorization: Bear***

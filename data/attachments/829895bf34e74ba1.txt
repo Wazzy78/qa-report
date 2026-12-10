@@ -1,0 +1,32 @@
+RESPONSE
+STATUS: 201
+TIME: 565ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:25:25 GMT
+  Content-Type: application/json
+  Content-Length: 244
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 28314cd4f8094968
+
+BODY:
+{
+  "id": 94,
+  "contact": "+99***",
+  "contact_type": 1,
+  "type": null,
+  "reason": "[QA autotest] blocked contact yceosz",
+  "blocked_at": null,
+  "blocked_by": null,
+  "created_at": "2026-12-10T06:25:25.590476+05:00",
+  "updated_at": "2026-12-10T06:25:25.590540+05:00"
+}

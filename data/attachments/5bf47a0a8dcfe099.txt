@@ -1,0 +1,49 @@
+RESPONSE
+STATUS: 200
+TIME: 212ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:29:39 GMT
+  Content-Type: application/json
+  Content-Length: 348
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, POST, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 2f4a547dbbf9424f
+
+BODY:
+[
+  {
+    "id": 403,
+    "name": "[QA autotest] filter",
+    "summary": "Apartment",
+    "new_count": 0,
+    "filters": {
+      "category": [
+        8
+      ],
+      "price_from": "94000"
+    },
+    "created_at": "2026-12-10T06:29:39.664094+05:00"
+  },
+  {
+    "id": 383,
+    "name": "[QA autotest] filter",
+    "summary": "Apartment",
+    "new_count": 0,
+    "filters": {
+      "category": [
+        8
+      ],
+      "price_from": "584000"
+    },
+    "created_at": "2026-12-08T06:30:16.119411+05:00"
+  }
+]

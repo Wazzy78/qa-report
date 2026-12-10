@@ -1,2 +1,0 @@
-receiver_id: 567153
-message: [QA autotest] reply glnenk

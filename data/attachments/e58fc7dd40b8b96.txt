@@ -1,0 +1,27 @@
+RESPONSE
+STATUS: 403
+TIME: 571ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:27:59 GMT
+  Content-Type: application/json
+  Content-Length: 147
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 754853327c29423a
+
+BODY:
+{
+  "message": "You ***",
+  "message_key": "permission_denied",
+  "errors": {},
+  "exception_class": "PermissionDenied"
+}

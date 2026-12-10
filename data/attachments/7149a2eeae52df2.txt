@@ -1,0 +1,34 @@
+RESPONSE
+STATUS: 200
+TIME: 574ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:28:39 GMT
+  Content-Type: application/json
+  Content-Length: 121
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6780191953e144de
+
+BODY:
+{
+  "total": 94,
+  "by_type": {
+    "mortgage": 7,
+    "consultation": 87
+  },
+  "by_status": {
+    "new": 94,
+    "in_progress": 0,
+    "completed": 1,
+    "rejected": 0
+  }
+}

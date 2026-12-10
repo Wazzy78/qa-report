@@ -1,5 +1,0 @@
-type_: 23
-data_key: review_id
-data_value: 37
-timeout: 20
-interval: 1

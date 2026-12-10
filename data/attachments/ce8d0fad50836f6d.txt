@@ -1,0 +1,36 @@
+RESPONSE
+STATUS: 200
+TIME: 203ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:27:48 GMT
+  Content-Type: application/json
+  Content-Length: 288
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: PATCH, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 5836f63e31324533
+
+BODY:
+{
+  "id": 385984,
+  "sender": {
+    "id": 567148,
+    "avatar": null,
+    "phone": "N***",
+    "first_name": "QA ***",
+    "last_name": "***"
+  },
+  "message": "[QA ***",
+  "is_read": false,
+  "announcement": null,
+  "created_at": "2026-12-10T06:27:48.761169+05:00",
+  "updated_at": "2026-12-10T06:27:48.964329+05:00"
+}

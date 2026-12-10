@@ -1,0 +1,53 @@
+RESPONSE
+STATUS: 200
+TIME: 574ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:28:21 GMT
+  Content-Type: application/json
+  Content-Length: 277
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: GET, HEAD, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 1fac93cf9d734f10
+
+BODY:
+[
+  {
+    "region": {
+      "id": 491,
+      "name": "Toshkent shahri"
+    },
+    "views": 3610,
+    "calls": 5,
+    "shares": 1,
+    "total": 3616
+  },
+  {
+    "region": {
+      "id": 501,
+      "name": "Toshkent viloyati"
+    },
+    "views": 125,
+    "calls": 0,
+    "shares": 0,
+    "total": 125
+  },
+  {
+    "region": {
+      "id": 496,
+      "name": "Jizzax viloyati"
+    },
+    "views": 3,
+    "calls": 0,
+    "shares": 0,
+    "total": 3
+  }
+]

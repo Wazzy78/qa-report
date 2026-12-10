@@ -1,0 +1,30 @@
+RESPONSE
+STATUS: 201
+TIME: 589ms
+
+HEADERS:
+  Server: nginx
+  Date: Thu, 10 Dec 2026 01:30:12 GMT
+  Content-Type: application/json
+  Content-Length: 231
+  Connection: keep-alive
+  Vary: Accept, origin, Accept-Language
+  Allow: POST, OPTIONS
+  X-Frame-Options: DENY
+  Content-Language: en
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+  X-Request-Id: 6bb287f83f81416e
+
+BODY:
+{
+  "id": 89079,
+  "name": "autotest-xzrhlb",
+  "registration_id": "test-4f94083d-c196-48ae-a595-ef4c5497421b",
+  "device_id": "c05ffec3-93c3-4013-9585-dc75dee2569c",
+  "active": true,
+  "date_created": "2026-12-10T06:30:12.152736+05:00",
+  "type": "android"
+}
